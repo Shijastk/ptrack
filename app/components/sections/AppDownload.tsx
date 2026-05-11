@@ -1,4 +1,5 @@
 // components/sections/AppDownload.tsx
+import Image from 'next/image'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { CheckCircleIcon, AppleIcon } from '@/components/ui/Icons'
 
@@ -50,46 +51,15 @@ export const AppDownload = () => {
               </div>
 
               {/* Screen */}
-              <div className="relative aspect-[9/18] overflow-hidden rounded-[36px] border border-white/15 bg-black shadow-[0_20px_35px_-10px_rgba(0,0,0,0.3)]">
-                {/* Dynamic Island */}
-                <div className="absolute left-1/2 top-2.5 z-50 flex h-[30px] w-[100px] -translate-x-1/2 items-center justify-between rounded-[20px] border border-white/10 bg-[#0a0a0a] px-3.5 backdrop-blur-md">
-                  <div className="h-2 w-2 rounded-full bg-[#34c759] shadow-[0_0_3px_#34c759]" />
-                  <span className="text-[13px] font-semibold text-white">
-                    9:41
-                  </span>
-                </div>
-
-                {/* Screen content */}
-                <div className="h-full overflow-y-auto bg-[linear-gradient(180deg,#f8f9fa_0%,#e9ecef_100%)] px-3.5 pb-3.5 pt-[52px]">
-                  <div className="mb-3.5 text-xl font-bold tracking-[-0.5px] text-navy">
-                    My Shipments
-                  </div>
-
-                  <PhoneCard
-                    id="1Z999AA101234567"
-                    carrier="FedEx — Updated 2h ago"
-                    status="Delivered"
-                    transit={false}
-                    width="100%"
-                  />
-                  <PhoneCard
-                    id="DHL-90443778596"
-                    carrier="DHL — Updated 30m ago"
-                    status="In Transit"
-                    transit
-                    width="65%"
-                  />
-                  <PhoneCard
-                    id="BD-44219876543"
-                    carrier="Bluedart — Updated 1h ago"
-                    status="Out for Delivery"
-                    transit
-                    width="90%"
-                  />
-                </div>
-
-                {/* Home bar */}
-                <div className="absolute bottom-1.5 left-1/2 z-50 h-1 w-[110px] -translate-x-1/2 rounded-full bg-white/90" />
+              <div className="relative aspect-[8/16] overflow-hidden rounded-[36px] border border-white/15 bg-white shadow-[0_20px_35px_-10px_rgba(0,0,0,0.3)]">
+                <Image
+                  src="/parcelmobile.png"
+                  alt="Parceler iOS app showing My Shipments screen"
+                  fill
+                  sizes="300px"
+                  className="object-contain"
+                  priority
+                />
               </div>
             </div>
           </div>
@@ -98,38 +68,3 @@ export const AppDownload = () => {
     </section>
   )
 }
-
-interface PhoneCardProps {
-  id: string
-  carrier: string
-  status: string
-  transit: boolean
-  width: string
-}
-
-const PhoneCard = ({ id, carrier, status, transit, width }: PhoneCardProps) => (
-  <div className="mb-2.5 rounded-2xl bg-white p-3 shadow-[0_2px_6px_rgba(0,0,0,0.04)]">
-    <div className="mb-2.5 flex items-start justify-between">
-      <div>
-        <div className="mb-0.5 font-mono text-xs font-semibold leading-snug text-navy">
-          {id}
-        </div>
-        <div className="text-[10px] text-muted">{carrier}</div>
-      </div>
-      <span
-        className={
-          'whitespace-nowrap rounded-[10px] px-2 py-[3px] text-[9px] font-semibold ' +
-          (transit ? 'bg-[#ffc107] text-navy' : 'bg-[#28a745] text-white')
-        }
-      >
-        {status}
-      </span>
-    </div>
-    <div className="h-[3px] overflow-hidden rounded-md bg-[#e9ecef]">
-      <div
-        className="h-full rounded-md bg-[linear-gradient(90deg,#007aff,#0051d5)]"
-        style={{ width }}
-      />
-    </div>
-  </div>
-)
