@@ -29,7 +29,7 @@ export const CarrierTracking = () => {
               role="listitem"
             >
               <div className="mb-3.5 flex items-center gap-3.5">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-border bg-white">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl">
                   {carrier.logo}
                 </div>
                 <h3 className="text-[15px] font-bold leading-snug">
