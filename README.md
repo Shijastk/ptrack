@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Parceler Web
 
-## Getting Started
+Parceler is a parcel tracking web app that lets you follow shipments from more than three thousand couriers in one place. This repository contains the marketing and tracking website built with Next.js, React and Tailwind CSS.
 
-First, run the development server:
+## What this app does
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Track a parcel by tracking number across more than three thousand carriers such as FedEx, UPS, DHL, USPS, Bluedart and Delhivery
+- Browse a searchable directory of supported carriers
+- Read carrier specific tracking tips and frequently asked questions
+- Learn how the service works step by step
+- Promote the Parceler mobile app for iOS and Android
+
+## Pages
+
+- Home with hero, tracking form, features overview, carriers grid and call to action
+- How it works walkthrough
+- Features page with detailed feature rows
+- Carriers directory with per carrier detail pages
+- Tracking results page
+
+## Tech stack
+
+- Next.js sixteen with the App Router
+- React nineteen
+- TypeScript
+- Tailwind CSS four
+- Plus Jakarta Sans from Google Fonts
+
+## Project structure
+
+```
+app
+  carriers        carrier directory and detail pages
+  components      reusable layout, section and ui components
+  data            static data such as carriers, features, steps and faqs
+  features        features page
+  how-it-works    how it works page
+  lib             utility helpers
+  tracking        tracking results page
+  globals.css     global styles
+  layout.tsx      root layout with navbar, faq and footer
+  page.tsx        home page
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Install dependencies
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+npm install
+```
 
-## Learn More
+Run the development server
 
-To learn more about Next.js, take a look at the following resources:
+```
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open http://localhost:3000 in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Build for production
 
-## Deploy on Vercel
+```
+npm run build
+npm run start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Lint
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+npm run lint
+```
+
+## Scripts
+
+- dev starts the next dev server
+- build creates a production build
+- start runs the production build
+- lint runs eslint
+
+## License
+
+Private project. All rights reserved.
