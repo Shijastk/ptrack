@@ -10,7 +10,7 @@ import {
   isLightColor,
   type DirectoryCarrier,
 } from '@/data/carriersDirectory'
-import { popularCarriers } from '@/data/carriers'
+import { BrandLogo } from '@/data/brandLogo'
 import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
 import { cn } from '@/lib/utils'
@@ -23,10 +23,6 @@ import {
   ChevronRightIcon,
   ArrowRightIcon,
 } from '@/components/ui/Icons'
-
-const LOGO_MAP: Record<string, React.ReactNode> = Object.fromEntries(
-  popularCarriers.filter((c) => c.logo).map((c) => [c.id, c.logo]),
-)
 
 const PER_PAGE = 20
 
@@ -255,16 +251,15 @@ function FilterSelect({
 }
 
 function CarrierCard({ carrier }: { carrier: DirectoryCarrier }) {
-  const svgLogo = LOGO_MAP[carrier.id]
   const light = isLightColor(carrier.color)
   return (
     <Link
       href={`/carriers/${carrier.id}`}
       className="flex items-center gap-4 rounded-none px-3 py-3.5 text-inherit no-underline transition-colors hover:rounded-xl hover:bg-black/[0.04]"
     >
-      {svgLogo ? (
-        <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center overflow-hidden rounded-[10px] border border-border bg-white p-1.5 shadow-[0_1px_3px_rgba(15,23,42,0.06)] [&_svg]:block [&_svg]:h-full [&_svg]:w-full">
-          {svgLogo}
+      {carrier.domain ? (
+        <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center overflow-hidden rounded-[10px] border border-border bg-white p-1.5 shadow-[0_1px_3px_rgba(15,23,42,0.06)]">
+          <BrandLogo domain={carrier.domain} name={carrier.name} />
         </div>
       ) : (
         <div

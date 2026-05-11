@@ -9,7 +9,7 @@ import {
   isLightColor,
   type DirectoryCarrier,
 } from '@/data/carriersDirectory'
-import { popularCarriers } from '@/data/carriers'
+import { BrandLogo } from '@/data/brandLogo'
 import { TrackingBox } from './TrackingBox'
 import { CarrierFAQ, type CarrierFAQItem } from './CarrierFAQ'
 import {
@@ -22,10 +22,6 @@ import {
   HelpCircleIcon,
   CheckIcon,
 } from '@/components/ui/Icons'
-
-const LOGO_MAP: Record<string, React.ReactNode> = Object.fromEntries(
-  popularCarriers.filter((c) => c.logo).map((c) => [c.id, c.logo]),
-)
 
 interface PageProps {
   params: Promise<{ id: string }>
@@ -134,7 +130,6 @@ export default async function CarrierDetailPage({ params }: PageProps) {
 
   const initials = getInitials(carrier.name)
   const light = isLightColor(carrier.color)
-  const heroLogo = LOGO_MAP[carrier.id]
   const faqItems = buildFAQ(carrier)
 
   const related = CARRIER_DIRECTORY
@@ -154,8 +149,10 @@ export default async function CarrierDetailPage({ params }: PageProps) {
 
       <section className="border-y border-border bg-bg py-16">
         <div className="mx-auto flex max-w-[1160px] flex-col items-center justify-center gap-5 px-6 text-center md:flex-row md:text-left">
-          {heroLogo ? (
-            <div className="flex h-20 w-20 shrink-0 items-center justify-center">{heroLogo}</div>
+          {carrier.domain ? (
+            <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-border bg-white p-2">
+              <BrandLogo domain={carrier.domain} name={carrier.name} />
+            </div>
           ) : (
             <div
               className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold"
@@ -475,36 +472,33 @@ export default async function CarrierDetailPage({ params }: PageProps) {
             </div>
 
             <div className="mt-8 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {related.map((c) => {
-                const svgLogo = LOGO_MAP[c.id]
-                return (
-                  <Link
-                    key={c.id}
-                    href={`/carriers/${c.id}`}
-                    className="flex items-center gap-3 rounded-lg px-3 py-3 no-underline transition hover:bg-white"
-                  >
-                    {svgLogo ? (
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white p-1.5 shadow-sm">
-                        {svgLogo}
-                      </div>
-                    ) : (
-                      <div
-                        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-sm font-bold"
-                        style={{
-                          background: c.color,
-                          color: isLightColor(c.color) ? '#0F172A' : '#fff',
-                        }}
-                      >
-                        {getInitials(c.name)}
-                      </div>
-                    )}
-                    <div className="min-w-0">
-                      <div className="truncate font-semibold text-navy">{c.name}</div>
-                      <div className="truncate text-xs text-muted">{c.country}</div>
+              {related.map((c) => (
+                <Link
+                  key={c.id}
+                  href={`/carriers/${c.id}`}
+                  className="flex items-center gap-3 rounded-lg px-3 py-3 no-underline transition hover:bg-white"
+                >
+                  {c.domain ? (
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border bg-white p-1.5 shadow-sm">
+                      <BrandLogo domain={c.domain} name={c.name} />
                     </div>
-                  </Link>
-                )
-              })}
+                  ) : (
+                    <div
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-sm font-bold"
+                      style={{
+                        background: c.color,
+                        color: isLightColor(c.color) ? '#0F172A' : '#fff',
+                      }}
+                    >
+                      {getInitials(c.name)}
+                    </div>
+                  )}
+                  <div className="min-w-0">
+                    <div className="truncate font-semibold text-navy">{c.name}</div>
+                    <div className="truncate text-xs text-muted">{c.country}</div>
+                  </div>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
