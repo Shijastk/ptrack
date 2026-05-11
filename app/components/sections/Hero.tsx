@@ -14,8 +14,10 @@ interface HeroProps {
 export const Hero = ({ onTrackClick }: HeroProps) => {
   const [trackingNumber, setTrackingNumber] = useState('')
 
+  const hasInput = trackingNumber.trim().length > 0
+
   const handleTrack = () => {
-    if (trackingNumber.trim()) onTrackClick(trackingNumber)
+    if (hasInput) onTrackClick(trackingNumber)
   }
 
   return (
@@ -39,7 +41,11 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
         a delivery update again.
       </p>
 
-      <div
+      <form
+        onSubmit={(e) => {
+          e.preventDefault()
+          handleTrack()
+        }}
         className="mx-auto mb-14 w-full max-w-[640px] rounded-[20px] border border-border bg-white p-7 shadow-[0_12px_40px_rgba(0,0,0,.12)]"
         role="search"
         aria-label="Track a parcel"
@@ -59,7 +65,15 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
             spellCheck="false"
             className="bg-bg"
           />
-          <Button onClick={handleTrack} size="lg">
+          <Button
+            type="submit"
+            size="lg"
+            className={
+              hasInput
+                ? 'shadow-[0_4px_16px_rgba(249,115,22,0.4)]'
+                : ''
+            }
+          >
             <SearchIcon width={17} height={17} strokeWidth="2.5" />
             Track
           </Button>
@@ -69,7 +83,7 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
           <InfoIcon width={13} height={13} />
           You can paste multiple tracking numbers separated by commas
         </div>
-      </div>
+      </form>
 
       <div
         className="flex flex-wrap items-center justify-center gap-10"
