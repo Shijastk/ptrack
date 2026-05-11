@@ -13,6 +13,7 @@ import {
 import { BrandLogo } from '@/data/brandLogo'
 import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
+import { Select } from '@/components/ui/Select'
 import { cn } from '@/lib/utils'
 import {
   StarIcon,
@@ -197,56 +198,35 @@ function HeroSection({
       </p>
 
       <div className="mx-auto mt-5 flex max-w-[520px] items-center justify-center gap-2.5">
-        <FilterSelect value={region} onChange={setRegion} aria-label="Region filter">
-          <option value="">All Regions</option>
-          {REGIONS.map((r) => (
-            <option key={r} value={r}>
-              {r}
-            </option>
-          ))}
-        </FilterSelect>
+        <Select
+          value={region}
+          onChange={setRegion}
+          aria-label="Region filter"
+          className="min-w-0 flex-1"
+          options={[
+            { value: '', label: 'All Regions' },
+            ...REGIONS.map((r) => ({ value: r, label: r })),
+          ]}
+        />
 
-        <FilterSelect
+        <Select
           value={category}
           onChange={setCategory}
           aria-label="Category filter"
-        >
-          <option value="">All Types</option>
-          <option value="express">Express</option>
-          <option value="postal">Postal</option>
-          <option value="regional">Regional</option>
-        </FilterSelect>
+          className="min-w-0 flex-1"
+          options={[
+            { value: '', label: 'All Types' },
+            { value: 'express', label: 'Express' },
+            { value: 'postal', label: 'Postal' },
+            { value: 'regional', label: 'Regional' },
+          ]}
+        />
 
         <span className="whitespace-nowrap text-[13px] font-medium text-muted">
           {filteredCount} carriers
         </span>
       </div>
     </section>
-  )
-}
-
-interface FilterSelectProps {
-  value: string
-  onChange: (v: string) => void
-  children: React.ReactNode
-  'aria-label'?: string
-}
-
-function FilterSelect({
-  value,
-  onChange,
-  children,
-  ...props
-}: FilterSelectProps) {
-  return (
-    <select
-      value={value}
-      onChange={(e) => onChange(e.target.value)}
-      className="min-w-0 flex-1 cursor-pointer appearance-none rounded-[10px] border-[1.5px] border-border bg-white bg-[url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2210%22%20height%3D%226%22%20viewBox%3D%220%200%2010%206%22%3E%3Cpath%20fill%3D%22%2364748B%22%20d%3D%22M0%200h10L5%206z%22%2F%3E%3C%2Fsvg%3E')] bg-[right_12px_center] bg-no-repeat py-2.5 pl-3.5 pr-8 text-sm font-medium text-navy outline-none transition-colors focus:border-orange focus:shadow-[0_0_0_3px_rgba(249,115,22,0.12)]"
-      {...props}
-    >
-      {children}
-    </select>
   )
 }
 

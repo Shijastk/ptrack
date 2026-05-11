@@ -214,6 +214,12 @@ export const ChevronRightIcon = (p: IconProps) => (
   </Stroke>
 )
 
+export const ChevronDownIcon = (p: IconProps) => (
+  <Stroke {...p}>
+    <path d="M6 9l6 6 6-6" />
+  </Stroke>
+)
+
 export const ArrowRightIcon = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M5 12h14" />
