@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
+import { ScrollbarVisibility } from '@/components/layout/ScrollbarVisibility'
 import { FAQ } from '@/components/sections/FAQ'
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -27,6 +28,7 @@ export default function RootLayout({
       className={`${plusJakarta.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <ScrollbarVisibility />
         <Navbar />
         <main className="flex-1">{children}</main>
         <FAQ />
