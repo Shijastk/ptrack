@@ -186,11 +186,11 @@ export function Select({
                   handleSelect(idx)
                 }}
                 className={cn(
-                  'mx-1 cursor-pointer rounded-md px-3 py-2 text-sm font-medium transition-colors',
+                  'mx-1.5 cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition-colors',
                   selected
-                    ? 'bg-[#2563EB] text-white'
+                    ? 'bg-orange text-white'
                     : active
-                    ? 'bg-bg text-navy'
+                    ? 'bg-orange-light text-orange'
                     : 'text-navy',
                 )}
               >
