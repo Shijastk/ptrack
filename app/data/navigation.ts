@@ -1,5 +1,6 @@
 // data/navigation.ts
 export const navigationLinks = [
+  { href: '/', label: 'Home' },
   { href: '/how-it-works', label: 'How it works' },
   { href: '/features', label: 'Features' },
   { href: '/carriers', label: 'Carriers' },
