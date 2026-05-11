@@ -1,0 +1,147 @@
+// data/carriersDirectory.ts — Typed dataset for the /carriers directory + detail pages.
+// Mirrors the shape of carrier-data.js so it can be swapped to an API source later.
+
+export type CarrierCategory = 'express' | 'postal' | 'regional'
+
+export interface DirectoryCarrier {
+  id: string
+  name: string
+  country: string
+  region: string
+  category: CarrierCategory
+  popular: boolean
+  color: string
+  accent: string
+  description: string
+}
+
+export const CARRIER_DIRECTORY: DirectoryCarrier[] = [
+  // ── Global Express ──
+  { id: 'fedex', name: 'FedEx', country: 'United States', region: 'North America', category: 'express', popular: true, color: '#4D148C', accent: '#FF6600', description: 'Global logistics leader delivering to 220+ countries with Express, Ground, and Freight services.' },
+  { id: 'ups', name: 'UPS', country: 'United States', region: 'North America', category: 'express', popular: true, color: '#351C15', accent: '#FFB500', description: "United Parcel Service — one of the world's largest package delivery companies." },
+  { id: 'dhl', name: 'DHL Express', country: 'Germany', region: 'Europe', category: 'express', popular: true, color: '#D40511', accent: '#FFCC00', description: 'International express shipping and logistics in 220+ countries and territories.' },
+  { id: 'tnt', name: 'TNT Express', country: 'Netherlands', region: 'Europe', category: 'express', popular: false, color: '#FF6600', accent: '#fff', description: 'Express delivery services across Europe and worldwide, now part of FedEx.' },
+  { id: 'aramex', name: 'Aramex', country: 'UAE', region: 'Middle East & Africa', category: 'express', popular: true, color: '#E31E24', accent: '#fff', description: 'Global logistics and transportation solutions provider based in the Middle East.' },
+  { id: 'sf-express', name: 'SF Express', country: 'China', region: 'Asia', category: 'express', popular: true, color: '#000', accent: '#E60012', description: "China's largest express delivery company with extensive domestic and international network." },
+
+  // ── Postal Services ──
+  { id: 'usps', name: 'USPS', country: 'United States', region: 'North America', category: 'postal', popular: true, color: '#333366', accent: '#fff', description: 'United States Postal Service — delivering to every address in the nation.' },
+  { id: 'royal-mail', name: 'Royal Mail', country: 'United Kingdom', region: 'Europe', category: 'postal', popular: true, color: '#E60026', accent: '#fff', description: "The UK's designated universal postal service provider delivering nationwide." },
+  { id: 'canada-post', name: 'Canada Post', country: 'Canada', region: 'North America', category: 'postal', popular: false, color: '#E31837', accent: '#fff', description: "Canada's primary postal operator delivering to every address in Canada." },
+  { id: 'australia-post', name: 'Australia Post', country: 'Australia', region: 'Oceania', category: 'postal', popular: true, color: '#F36F21', accent: '#fff', description: "Australia's national postal service delivering parcels and letters across the country." },
+  { id: 'japan-post', name: 'Japan Post', country: 'Japan', region: 'Asia', category: 'postal', popular: true, color: '#E60012', accent: '#fff', description: "Japan's national postal and logistics service with global delivery options." },
+  { id: 'india-post', name: 'India Post', country: 'India', region: 'Asia', category: 'postal', popular: true, color: '#E31837', accent: '#fff', description: "India's government-operated postal system — one of the largest postal networks in the world." },
+  { id: 'china-post', name: 'China Post', country: 'China', region: 'Asia', category: 'postal', popular: false, color: '#006633', accent: '#fff', description: "Official postal service of the People's Republic of China with global reach." },
+  { id: 'deutsche-post', name: 'Deutsche Post', country: 'Germany', region: 'Europe', category: 'postal', popular: false, color: '#FFCC00', accent: '#000', description: "Germany's national mail and parcel service, part of the DHL Group." },
+  { id: 'la-poste', name: 'La Poste', country: 'France', region: 'Europe', category: 'postal', popular: false, color: '#003DA5', accent: '#FFD700', description: "France's national postal service offering mail, parcel and banking services." },
+  { id: 'correos', name: 'Correos', country: 'Spain', region: 'Europe', category: 'postal', popular: false, color: '#FFCC00', accent: '#003DA5', description: "Spain's national postal operator providing mail and parcel delivery services." },
+  { id: 'poste-italiane', name: 'Poste Italiane', country: 'Italy', region: 'Europe', category: 'postal', popular: false, color: '#003DA5', accent: '#FFD700', description: "Italy's postal service providing mail delivery, logistics, and financial services." },
+  { id: 'bpost', name: 'bpost', country: 'Belgium', region: 'Europe', category: 'postal', popular: false, color: '#E31837', accent: '#fff', description: "Belgium's national postal operator for domestic and international shipments." },
+  { id: 'postnl', name: 'PostNL', country: 'Netherlands', region: 'Europe', category: 'postal', popular: false, color: '#FF6600', accent: '#fff', description: "Netherlands' leading postal and parcel service for domestic and cross-border delivery." },
+  { id: 'swiss-post', name: 'Swiss Post', country: 'Switzerland', region: 'Europe', category: 'postal', popular: false, color: '#FFD700', accent: '#E31837', description: "Switzerland's national postal service known for precision and reliability." },
+  { id: 'austria-post', name: 'Austrian Post', country: 'Austria', region: 'Europe', category: 'postal', popular: false, color: '#FFD700', accent: '#E31837', description: "Austria's national postal and logistics company for domestic and international parcels." },
+  { id: 'post-nord', name: 'PostNord', country: 'Sweden', region: 'Europe', category: 'postal', popular: false, color: '#003DA5', accent: '#fff', description: "Nordic region's leading postal and logistics company serving Sweden and Denmark." },
+  { id: 'posti', name: 'Posti', country: 'Finland', region: 'Europe', category: 'postal', popular: false, color: '#E31837', accent: '#fff', description: "Finland's national postal service handling mail and parcels nationwide." },
+  { id: 'an-post', name: 'An Post', country: 'Ireland', region: 'Europe', category: 'postal', popular: false, color: '#006633', accent: '#fff', description: "Ireland's national postal service for domestic and international mail and parcels." },
+  { id: 'singpost', name: 'SingPost', country: 'Singapore', region: 'Asia', category: 'postal', popular: false, color: '#E31837', accent: '#fff', description: "Singapore Post — the national postal service for Singapore's domestic and cross-border deliveries." },
+  { id: 'pos-malaysia', name: 'Pos Malaysia', country: 'Malaysia', region: 'Asia', category: 'postal', popular: false, color: '#003DA5', accent: '#E31837', description: "Malaysia's national postal and parcel service provider." },
+  { id: 'thailand-post', name: 'Thailand Post', country: 'Thailand', region: 'Asia', category: 'postal', popular: false, color: '#E31837', accent: '#003DA5', description: "Thailand's national postal service for domestic and international delivery." },
+  { id: 'korea-post', name: 'Korea Post', country: 'South Korea', region: 'Asia', category: 'postal', popular: false, color: '#E31837', accent: '#003DA5', description: "South Korea's national postal operator providing mail and parcel services." },
+  { id: 'nz-post', name: 'NZ Post', country: 'New Zealand', region: 'Oceania', category: 'postal', popular: false, color: '#E31837', accent: '#fff', description: "New Zealand's national postal service for parcels and mail delivery." },
+  { id: 'correios', name: 'Correios', country: 'Brazil', region: 'South America', category: 'postal', popular: false, color: '#FFD700', accent: '#003DA5', description: "Brazil's national postal service — the largest in South America." },
+  { id: 'correo-argentino', name: 'Correo Argentino', country: 'Argentina', region: 'South America', category: 'postal', popular: false, color: '#74ACDF', accent: '#fff', description: "Argentina's official postal service for domestic and international mail." },
+  { id: 'south-african-post', name: 'South African Post', country: 'South Africa', region: 'Middle East & Africa', category: 'postal', popular: false, color: '#E31837', accent: '#006633', description: "South Africa's national postal service providing mail and parcel delivery." },
+  { id: 'egypt-post', name: 'Egypt Post', country: 'Egypt', region: 'Middle East & Africa', category: 'postal', popular: false, color: '#006633', accent: '#fff', description: "Egypt's national postal service, one of the oldest in Africa and the Middle East." },
+  { id: 'israel-post', name: 'Israel Post', country: 'Israel', region: 'Middle East & Africa', category: 'postal', popular: false, color: '#003DA5', accent: '#fff', description: "Israel's national postal company providing mail and parcel services." },
+
+  // ── Regional / Indian Carriers ──
+  { id: 'bluedart', name: 'Blue Dart', country: 'India', region: 'Asia', category: 'regional', popular: true, color: '#003087', accent: '#fff', description: "India's premier express logistics company and DHL partner, serving 35,000+ locations." },
+  { id: 'delhivery', name: 'Delhivery', country: 'India', region: 'Asia', category: 'regional', popular: true, color: '#D2192B', accent: '#fff', description: "India's largest fully integrated logistics provider serving 18,000+ pin codes." },
+  { id: 'dtdc', name: 'DTDC', country: 'India', region: 'Asia', category: 'regional', popular: true, color: '#F78F1E', accent: '#fff', description: "One of India's leading express parcel delivery companies with 10,000+ offices." },
+  { id: 'ekart', name: 'Ekart Logistics', country: 'India', region: 'Asia', category: 'regional', popular: false, color: '#2874F0', accent: '#FFE500', description: "Flipkart's logistics arm — one of India's largest e-commerce delivery networks." },
+  { id: 'xpressbees', name: 'XpressBees', country: 'India', region: 'Asia', category: 'regional', popular: false, color: '#FFD700', accent: '#000', description: 'Fast-growing Indian logistics company specializing in e-commerce deliveries.' },
+  { id: 'shadowfax', name: 'Shadowfax', country: 'India', region: 'Asia', category: 'regional', popular: false, color: '#000', accent: '#FF6600', description: 'Technology-driven logistics company in India for hyperlocal and express delivery.' },
+  { id: 'ecom-express', name: 'Ecom Express', country: 'India', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: 'Indian e-commerce logistics company specializing in last-mile delivery.' },
+  { id: 'professional-couriers', name: 'Professional Couriers', country: 'India', region: 'Asia', category: 'regional', popular: false, color: '#003DA5', accent: '#FFD700', description: "One of India's oldest and largest private courier companies with nationwide coverage." },
+
+  // ── Regional / US & Americas ──
+  { id: 'ontrac', name: 'OnTrac', country: 'United States', region: 'North America', category: 'regional', popular: false, color: '#003DA5', accent: '#fff', description: 'Regional US parcel carrier serving western states with next-day delivery options.' },
+  { id: 'lasership', name: 'LaserShip', country: 'United States', region: 'North America', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: 'US regional last-mile delivery provider serving the eastern United States.' },
+  { id: 'purolator', name: 'Purolator', country: 'Canada', region: 'North America', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: "Canada's leading integrated freight, package, and logistics solutions provider." },
+  { id: 'estafeta', name: 'Estafeta', country: 'Mexico', region: 'North America', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: "Mexico's leading express delivery company for domestic and cross-border parcels." },
+  { id: 'chilexpress', name: 'Chilexpress', country: 'Chile', region: 'South America', category: 'regional', popular: false, color: '#FF6600', accent: '#fff', description: "Chile's main private courier and parcel delivery service." },
+
+  // ── Regional / Europe ──
+  { id: 'dpd', name: 'DPD', country: 'Germany', region: 'Europe', category: 'regional', popular: false, color: '#DC0032', accent: '#fff', description: "One of Europe's leading parcel delivery networks with operations in 230+ countries." },
+  { id: 'gls', name: 'GLS', country: 'Netherlands', region: 'Europe', category: 'regional', popular: false, color: '#003DA5', accent: '#FFD700', description: 'Pan-European parcel service provider offering reliable B2B and B2C deliveries.' },
+  { id: 'hermes', name: 'Evri (Hermes)', country: 'United Kingdom', region: 'Europe', category: 'regional', popular: false, color: '#7B2D8E', accent: '#fff', description: "UK's largest dedicated parcel delivery company, formerly known as Hermes." },
+  { id: 'yodel', name: 'Yodel', country: 'United Kingdom', region: 'Europe', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: 'UK-based parcel carrier delivering millions of parcels annually for major retailers.' },
+  { id: 'colissimo', name: 'Colissimo', country: 'France', region: 'Europe', category: 'regional', popular: false, color: '#003DA5', accent: '#FFD700', description: "La Poste's parcel delivery brand for domestic and international shipments from France." },
+  { id: 'seur', name: 'SEUR', country: 'Spain', region: 'Europe', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: "Spain's leading express courier service, part of the DPD Group." },
+  { id: 'bartolini', name: 'BRT (Bartolini)', country: 'Italy', region: 'Europe', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: "Italy's leading express courier for domestic B2B and B2C parcel delivery." },
+  { id: 'mondial-relay', name: 'Mondial Relay', country: 'France', region: 'Europe', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: 'European parcel delivery network specializing in pick-up point delivery across Europe.' },
+  { id: 'inpost', name: 'InPost', country: 'Poland', region: 'Europe', category: 'regional', popular: false, color: '#FFD700', accent: '#000', description: 'Polish logistics company known for its automated parcel lockers across Europe.' },
+  { id: 'omniva', name: 'Omniva', country: 'Estonia', region: 'Europe', category: 'regional', popular: false, color: '#FF6600', accent: '#fff', description: 'Estonian state-owned postal and logistics company serving the Baltics.' },
+  { id: 'cainiao', name: 'Cainiao', country: 'China', region: 'Asia', category: 'regional', popular: false, color: '#FF6600', accent: '#fff', description: "Alibaba Group's logistics platform connecting global delivery networks." },
+
+  // ── Regional / Asia-Pacific ──
+  { id: 'yamato', name: 'Yamato Transport', country: 'Japan', region: 'Asia', category: 'regional', popular: false, color: '#006633', accent: '#FFD700', description: "Japan's largest door-to-door delivery service known as Kuroneko (Black Cat)." },
+  { id: 'sagawa', name: 'Sagawa Express', country: 'Japan', region: 'Asia', category: 'regional', popular: false, color: '#003DA5', accent: '#fff', description: "One of Japan's major express delivery companies for domestic parcels." },
+  { id: 'zte', name: 'ZTO Express', country: 'China', region: 'Asia', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: "One of China's largest express delivery companies by parcel volume." },
+  { id: 'yto', name: 'YTO Express', country: 'China', region: 'Asia', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: 'Major Chinese express delivery company serving domestic and international routes.' },
+  { id: 'sto', name: 'STO Express', country: 'China', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: 'Leading Chinese express delivery service with nationwide coverage.' },
+  { id: 'best-express', name: 'BEST Express', country: 'China', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: 'Chinese express delivery and supply chain management service provider.' },
+  { id: 'jt-express', name: 'J&T Express', country: 'Indonesia', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: "Southeast Asia's fast-growing express delivery company operating in 13 countries." },
+  { id: 'ninja-van', name: 'Ninja Van', country: 'Singapore', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: "Southeast Asia's leading last-mile logistics company across 6 countries." },
+  { id: 'kerry-express', name: 'Kerry Express', country: 'Thailand', region: 'Asia', category: 'regional', popular: false, color: '#FF6600', accent: '#fff', description: 'Leading express delivery service in Thailand with nationwide coverage.' },
+  { id: 'grab-express', name: 'Grab Express', country: 'Singapore', region: 'Asia', category: 'regional', popular: false, color: '#006633', accent: '#fff', description: "Grab's same-day delivery service across Southeast Asian markets." },
+  { id: 'lbc-express', name: 'LBC Express', country: 'Philippines', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: "Philippines' largest express courier, cargo, and money service company." },
+  { id: 'viettel-post', name: 'Viettel Post', country: 'Vietnam', region: 'Asia', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: "Vietnam's leading express delivery and postal service provider." },
+
+  // ── Middle East & Africa ──
+  { id: 'fetchr', name: 'Fetchr', country: 'UAE', region: 'Middle East & Africa', category: 'regional', popular: false, color: '#003DA5', accent: '#00C9A7', description: 'UAE-based technology logistics company using GPS-based deliveries.' },
+  { id: 'smsa', name: 'SMSA Express', country: 'Saudi Arabia', region: 'Middle East & Africa', category: 'regional', popular: false, color: '#003DA5', accent: '#006633', description: "Saudi Arabia's leading express transportation and logistics company." },
+  { id: 'skynet', name: 'SkyNet Worldwide', country: 'UAE', region: 'Middle East & Africa', category: 'regional', popular: false, color: '#003DA5', accent: '#E31837', description: 'Global courier and logistics network with strong Middle East and South Asia presence.' },
+  { id: 'the-courier-guy', name: 'The Courier Guy', country: 'South Africa', region: 'Middle East & Africa', category: 'regional', popular: false, color: '#003DA5', accent: '#FFD700', description: "South Africa's leading overnight courier service for domestic parcels." },
+  { id: 'jumia-logistics', name: 'Jumia Logistics', country: 'Nigeria', region: 'Middle East & Africa', category: 'regional', popular: false, color: '#FF6600', accent: '#fff', description: "Africa's largest e-commerce logistics network across 11 countries." },
+
+  // ── Oceania ──
+  { id: 'toll', name: 'Toll Group', country: 'Australia', region: 'Oceania', category: 'regional', popular: false, color: '#E31837', accent: '#fff', description: "Australia's leading logistics provider for express parcels, freight, and warehousing." },
+  { id: 'startrack', name: 'StarTrack', country: 'Australia', region: 'Oceania', category: 'regional', popular: false, color: '#003DA5', accent: '#FFD700', description: "Australia Post's premium parcel and express freight delivery service." },
+  { id: 'fastway', name: 'Aramex (Fastway)', country: 'Australia', region: 'Oceania', category: 'regional', popular: false, color: '#006633', accent: '#fff', description: 'Australian franchise-based courier service, now part of Aramex.' },
+  { id: 'courierpost', name: 'CourierPost', country: 'New Zealand', region: 'Oceania', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: "New Zealand's premier business courier for next-day parcel delivery." },
+]
+
+export const REGIONS: string[] = [
+  'North America',
+  'Europe',
+  'Asia',
+  'Middle East & Africa',
+  'South America',
+  'Oceania',
+]
+
+export const CATEGORY_LABELS: Record<CarrierCategory, string> = {
+  express: 'Express Couriers',
+  postal: 'Postal Services',
+  regional: 'Regional Carriers',
+}
+
+export function getInitials(name: string): string {
+  const clean = name.replace(/\(.*?\)/g, '').trim()
+  if (clean.length <= 4 && !clean.includes(' ')) return clean
+  const words = clean.split(/\s+/)
+  if (words.length === 1) return clean.slice(0, 2).toUpperCase()
+  return (words[0][0] + words[1][0]).toUpperCase()
+}
+
+export function isLightColor(hex: string): boolean {
+  const h = String(hex).replace('#', '')
+  const x = h.length === 3 ? h.replace(/./g, (c) => c + c) : h.padEnd(6, '0')
+  const n = parseInt(x.slice(0, 6), 16)
+  if (isNaN(n)) return true
+  const r = (n >> 16) & 255
+  const g = (n >> 8) & 255
+  const b = n & 255
+  return r * 299 + g * 587 + b * 114 > 148000
+}
