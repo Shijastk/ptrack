@@ -203,8 +203,8 @@ export const TrackingPage = () => {
         {/* Main column */}
         <section className="min-w-0" aria-label="Tracking timeline">
           {/* Status banner */}
-          <div className="mb-6 flex flex-col items-start gap-5 rounded-[20px] border border-[#FED7AA] bg-orange-light p-6 sm:flex-row sm:items-center sm:p-7">
-            <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-orange text-white" style={{ width: 52, height: 52 }}>
+          <div className="mb-6 flex flex-col items-start gap-5 rounded-[20px] border border-[#FEE9D6] bg-[#FFFAF5] p-6 sm:flex-row sm:items-center sm:p-7">
+            <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-orange-light text-orange" style={{ width: 52, height: 52 }}>
               <TruckIcon width={20} height={20} strokeWidth="2.5" />
             </div>
             <div className="flex-1">
@@ -395,13 +395,13 @@ export const TrackingPage = () => {
 
           <Link
             href="/"
-            className="group flex items-center gap-3.5 rounded-[20px] bg-navy p-4 no-underline transition-all duration-200 hover:-translate-y-px hover:bg-slate hover:shadow-[0_12px_32px_-8px_rgba(15,23,42,0.45)]"
+            className="group flex items-center gap-3.5 rounded-[20px] bg-navy p-4 no-underline transition-colors duration-200 hover:bg-slate"
           >
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange text-white transition-transform duration-200 group-hover:scale-105">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange/15 text-orange ring-1 ring-orange/25">
               <PhoneIcon width={22} height={22} strokeWidth="2.5" />
             </span>
             <span className="min-w-0 flex-1">
-              <small className="block text-[11px] font-medium text-[#94a3b8]">
+              <small className="block text-[11px] font-medium text-[#cbd5e1]">
                 Get faster updates
               </small>
               <strong className="block text-sm font-extrabold text-white">
@@ -410,7 +410,7 @@ export const TrackingPage = () => {
             </span>
             <span
               aria-hidden
-              className="text-orange opacity-0 transition-all duration-200 group-hover:translate-x-0 group-hover:opacity-100 -translate-x-1"
+              className="text-orange transition-transform duration-200 group-hover:translate-x-0.5"
             >
               →
             </span>
