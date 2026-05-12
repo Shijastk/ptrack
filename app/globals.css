@@ -107,3 +107,66 @@
     background-color: rgba(15, 23, 42, 0.45);
   }
 }
+
+/* ========== PAGE TRANSITION (soft fade + 8px slide-up) ========== */
+::view-transition-old(page) {
+  animation: 150ms ease-out both page-fade-out;
+}
+::view-transition-new(page) {
+  animation: 220ms ease-out 120ms both page-fade-in;
+}
+
+@keyframes page-fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes page-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* ========== SCROLL REVEAL ========== */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition:
+      opacity 800ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+
+  /* Directional variants */
+  [data-reveal="up"]    { transform: translateY(40px); }
+  [data-reveal="down"]  { transform: translateY(-40px); }
+  [data-reveal="left"]  { transform: translateX(-48px); }
+  [data-reveal="right"] { transform: translateX(48px); }
+  [data-reveal="zoom"]  { transform: scale(0.92); }
+  [data-reveal="fade"]  { transform: none; }
+
+  /* Color-only reveal: no movement, no opacity change — just background color shift.
+     Override --reveal-from / --reveal-to inline to customise per section. */
+  [data-reveal="color"] {
+    opacity: 1;
+    transform: none;
+    background-color: var(--reveal-from, #334155);
+    transition: background-color 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal="color"].is-revealed {
+    background-color: var(--reveal-to, #0F172A);
+  }
+
+  [data-reveal]:not([data-reveal="color"]).is-revealed {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
