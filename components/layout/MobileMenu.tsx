@@ -22,26 +22,28 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
 
   return (
     <>
-      <div
+      {/* <div
         className={cn(
-          'fixed inset-0 z-modal bg-black/40 transition-opacity duration-300 min-[1025px]:hidden',
+          'fixed inset-0 z-999 bg-black/40 transition-opacity duration-300 min-[1025px]:hidden',
           isOpen
             ? 'pointer-events-auto opacity-100'
             : 'pointer-events-none opacity-0',
         )}
         onClick={onClose}
         aria-hidden="true"
-      />
+      /> */}
 
       <div
         className={cn(
-          'fixed top-0 right-0 z-modal flex h-full w-72 max-w-[80vw] flex-col gap-2 bg-white p-6 shadow-lg transition-transform duration-300 min-[1025px]:hidden',
-          isOpen ? 'translate-x-0' : 'translate-x-full',
+          'fixed top-20 right-4 left-4 z-9999 flex origin-top flex-col overflow-hidden rounded-2xl bg-white shadow-xl ring-1 ring-black/5 transition-all duration-300 min-[1025px]:hidden',
+          isOpen
+            ? 'pointer-events-auto scale-100 opacity-100'
+            : 'pointer-events-none scale-95 opacity-0',
         )}
         role="menu"
         aria-hidden={!isOpen}
       >
-        {navigationLinks.map((link) => {
+        {navigationLinks.map((link, index) => {
           const active = isLinkActive(link.href, pathname)
           return (
             <Link
@@ -49,7 +51,8 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
               href={link.href}
               onClick={onClose}
               className={cn(
-                'rounded-md px-3 py-2 text-base font-medium text-slate no-underline transition-colors hover:bg-orange-light hover:text-orange',
+                'px-6 py-5 text-base font-semibold tracking-[0.15em] text-navy uppercase no-underline transition-colors hover:text-orange',
+                index !== 0 && 'border-t border-border',
                 active && 'text-orange',
               )}
               aria-current={active ? 'page' : undefined}
@@ -59,7 +62,7 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
           )
         })}
 
-        <div className="mt-4">
+        <div className="border-t border-border p-5">
           <Button fullWidth>Download iOS App</Button>
         </div>
       </div>

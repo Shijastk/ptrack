@@ -25,7 +25,7 @@ export const Navbar = () => {
   return (
     <>
       <nav
-        className="sticky top-0 z-999 border-b border-border bg-white/92 backdrop-blur-[12px]"
+        className="sticky top-0 z-9999 border-b border-border bg-white/92 backdrop-blur-[12px]"
         role="navigation"
         aria-label="Main navigation"
       >
@@ -70,14 +70,29 @@ export const Navbar = () => {
             </Button>
 
             <button
-              className="hidden cursor-pointer flex-col gap-[5px] rounded-md border-0 bg-transparent p-1 transition-transform duration-150 active:scale-90 active:bg-bg max-[1024px]:flex"
+              className="relative hidden h-6 w-6 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-1 transition-transform duration-150 active:scale-90 active:bg-bg max-[1024px]:flex"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMobileMenuOpen}
             >
-              <span className="block h-0.5 w-[22px] rounded-sm bg-navy transition-all duration-300" />
-              <span className="block h-0.5 w-[22px] rounded-sm bg-navy transition-all duration-300" />
-              <span className="block h-0.5 w-[22px] rounded-sm bg-navy transition-all duration-300" />
+              <span
+                className={cn(
+                  'absolute block h-0.5 w-[22px] rounded-sm bg-navy transition-all duration-200 ease-in-out',
+                  isMobileMenuOpen ? 'rotate-45' : '-translate-y-[7px]',
+                )}
+              />
+              <span
+                className={cn(
+                  'absolute block h-0.5 w-[22px] rounded-sm bg-navy transition-opacity duration-200 ease-in-out',
+                  isMobileMenuOpen ? 'opacity-0' : 'opacity-100',
+                )}
+              />
+              <span
+                className={cn(
+                  'absolute block h-0.5 w-[22px] rounded-sm bg-navy transition-all duration-200 ease-in-out',
+                  isMobileMenuOpen ? '-rotate-45' : 'translate-y-[7px]',
+                )}
+              />
             </button>
           </div>
         </div>
