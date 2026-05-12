@@ -1,29 +1,12 @@
-// app/carriers/CarriersDirectory.tsx
 'use client'
 
-import Link from 'next/link'
 import { useCallback, useMemo, useRef, useState } from 'react'
-import {
-  CARRIER_DIRECTORY,
-  REGIONS,
-  getInitials,
-  isLightColor,
-  type DirectoryCarrier,
-} from '@/data/carriersDirectory'
-import { BrandLogo } from '@/data/brandLogo'
-import { Button } from '@/components/ui/Button'
-import { Input } from '@/components/ui/Input'
-import { Select } from '@/components/ui/Select'
-import { cn } from '@/lib/utils'
-import {
-  StarIcon,
-  SearchIcon,
-  SearchOffIcon,
-  CloseIcon,
-  ChevronLeftIcon,
-  ChevronRightIcon,
-  ArrowRightIcon,
-} from '@/components/ui/Icons'
+import { CARRIER_DIRECTORY } from '@/features/carriers/data/carrierSource'
+import { DirectoryHero } from '@/components/sections/carriers/DirectoryHero'
+import { CarrierCard } from '@/components/sections/carriers/CarrierCard'
+import { DirectoryPagination } from '@/components/sections/carriers/DirectoryPagination'
+import { DirectoryEmptyState } from '@/components/sections/carriers/DirectoryEmptyState'
+import { DirectoryCTA } from '@/components/sections/carriers/DirectoryCTA'
 
 const PER_PAGE = 20
 
@@ -88,7 +71,7 @@ export function CarriersDirectory() {
 
   return (
     <div>
-      <HeroSection
+      <DirectoryHero
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         region={region}
@@ -105,7 +88,7 @@ export function CarriersDirectory() {
         <div className="mx-auto max-w-[1160px]">
           <div className="grid grid-cols-1 gap-1 sm:grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
             {paged.length === 0 ? (
-              <EmptyState onClear={clearAll} />
+              <DirectoryEmptyState onClear={clearAll} />
             ) : (
               paged.map((carrier) => (
                 <CarrierCard key={carrier.id} carrier={carrier} />
@@ -113,7 +96,7 @@ export function CarriersDirectory() {
             )}
           </div>
 
-          <Pagination
+          <DirectoryPagination
             page={page}
             totalPages={totalPages}
             onPageChange={handlePageChange}
@@ -121,255 +104,7 @@ export function CarriersDirectory() {
         </div>
       </section>
 
-      <CtaSection />
+      <DirectoryCTA />
     </div>
   )
 }
-
-interface HeroSectionProps {
-  searchQuery: string
-  onSearchChange: (v: string) => void
-  region: string
-  setRegion: (v: string) => void
-  category: string
-  setCategory: (v: string) => void
-  filteredCount: number
-}
-
-function HeroSection({
-  searchQuery,
-  onSearchChange,
-  region,
-  setRegion,
-  category,
-  setCategory,
-  filteredCount,
-}: HeroSectionProps) {
-  return (
-    <section className="bg-[linear-gradient(160deg,#FFF4ED_0%,#FFFFFF_50%,#F8FAFC_100%)] px-6 pb-14 pt-16 text-center max-[600px]:px-4 max-[600px]:pb-10 max-[600px]:pt-12">
-      <div className="mb-5 inline-flex items-center gap-1.5 rounded-full bg-orange-light px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-orange">
-        <StarIcon width={12} height={12} />
-        Trusted by 50,000+ users
-      </div>
-
-      <h1 className="mx-auto mb-4 max-w-[600px] text-[clamp(28px,4.5vw,48px)] font-extrabold leading-[1.1] tracking-[-1.2px] text-navy text-balance">
-        All Supported <span className="text-orange">Carriers</span>
-      </h1>
-
-      <p className="mx-auto mb-8 max-w-[480px] text-[clamp(15px,1.8vw,17px)] text-muted text-pretty">
-        We track packages from over 3,200+ carriers worldwide. Search or browse
-        to find your shipping provider and stay updated on every delivery.
-      </p>
-
-      <div className="mx-auto mb-3 flex max-w-[520px] flex-col gap-2 sm:flex-row">
-        <div className="relative flex-1">
-          <span className="pointer-events-none absolute left-4 top-1/2 flex -translate-y-1/2 text-[#94A3B8]">
-            <SearchIcon width={18} height={18} />
-          </span>
-
-          <Input
-            type="text"
-            placeholder="Search for a carrier (e.g. FedEx, BlueDart...)"
-            value={searchQuery}
-            onChange={(e) => onSearchChange(e.target.value)}
-            autoComplete="off"
-            spellCheck="false"
-            className="rounded-xl py-3 pl-12 pr-10 text-[15px]"
-          />
-
-          {searchQuery && (
-            <button
-              onClick={() => onSearchChange('')}
-              aria-label="Clear search"
-              className="absolute right-3.5 top-1/2 flex -translate-y-1/2 items-center justify-center rounded-md p-1 text-muted hover:bg-black/5 hover:text-navy"
-            >
-              <CloseIcon width={14} height={14} strokeWidth="2.5" />
-            </button>
-          )}
-        </div>
-
-        <Button size="lg" className="shrink-0 rounded-xl">
-          Search
-        </Button>
-      </div>
-
-      <p className="mx-auto max-w-[520px] text-center text-[13px] text-muted">
-        Try searching by name or carrier code
-      </p>
-
-      <div className="mx-auto mt-5 flex max-w-[520px] items-center justify-center gap-2.5">
-        <Select
-          value={region}
-          onChange={setRegion}
-          aria-label="Region filter"
-          className="min-w-0 flex-1"
-          options={[
-            { value: '', label: 'All Regions' },
-            ...REGIONS.map((r) => ({ value: r, label: r })),
-          ]}
-        />
-
-        <Select
-          value={category}
-          onChange={setCategory}
-          aria-label="Category filter"
-          className="min-w-0 flex-1"
-          options={[
-            { value: '', label: 'All Types' },
-            { value: 'express', label: 'Express' },
-            { value: 'postal', label: 'Postal' },
-            { value: 'regional', label: 'Regional' },
-          ]}
-        />
-
-        <span className="whitespace-nowrap text-[13px] font-medium text-muted">
-          {filteredCount} carriers
-        </span>
-      </div>
-    </section>
-  )
-}
-
-function CarrierCard({ carrier }: { carrier: DirectoryCarrier }) {
-  const light = isLightColor(carrier.color)
-  return (
-    <Link
-      href={`/carriers/${carrier.id}`}
-      className="flex items-center gap-4 rounded-none px-3 py-3.5 text-inherit no-underline transition-colors hover:rounded-xl hover:bg-black/[0.04]"
-    >
-      {carrier.domain ? (
-        <div className="flex h-[52px] w-[52px] shrink-0 items-center justify-center overflow-hidden rounded-[10px] border border-border bg-white p-1.5 shadow-[0_1px_3px_rgba(15,23,42,0.06)]">
-          <BrandLogo domain={carrier.domain} name={carrier.name} />
-        </div>
-      ) : (
-        <div
-          className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-[10px] text-[15px] font-extrabold tracking-tight shadow-[0_2px_6px_rgba(15,23,42,0.12)]"
-          style={{ background: carrier.color, color: light ? '#0F172A' : '#fff' }}
-        >
-          {getInitials(carrier.name)}
-        </div>
-      )}
-
-      <div className="flex min-w-0 flex-1 flex-col gap-px">
-        <div className="text-[15px] font-bold leading-snug text-navy">
-          {carrier.name}
-        </div>
-        <div className="text-[13px] leading-snug text-muted">
-          {carrier.country}
-        </div>
-        <div className="text-[13px] font-medium leading-snug text-orange">
-          {carrier.name} Tracking
-        </div>
-      </div>
-    </Link>
-  )
-}
-
-interface PaginationProps {
-  page: number
-  totalPages: number
-  onPageChange: (p: number) => void
-}
-
-function Pagination({ page, totalPages, onPageChange }: PaginationProps) {
-  if (totalPages <= 1) return null
-
-  const getPages = (): (number | '...')[] => {
-    const pages: (number | '...')[] = []
-    if (totalPages <= 7) {
-      for (let i = 1; i <= totalPages; i++) pages.push(i)
-    } else {
-      pages.push(1)
-      if (page > 3) pages.push('...')
-      const start = Math.max(2, page - 1)
-      const end = Math.min(totalPages - 1, page + 1)
-      for (let i = start; i <= end; i++) pages.push(i)
-      if (page < totalPages - 2) pages.push('...')
-      pages.push(totalPages)
-    }
-    return pages
-  }
-
-  return (
-    <div className="mt-9 flex items-center justify-center gap-1">
-      <button
-        onClick={() => onPageChange(page - 1)}
-        disabled={page === 1}
-        aria-label="Previous page"
-        className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-white text-slate transition-colors hover:enabled:border-orange hover:enabled:text-orange disabled:cursor-not-allowed disabled:opacity-40"
-      >
-        <ChevronLeftIcon width={16} height={16} strokeWidth="2.5" />
-      </button>
-
-      {getPages().map((p, i) =>
-        p === '...' ? (
-          <span
-            key={`d${i}`}
-            className="flex h-9 w-9 items-center justify-center text-sm tracking-[2px] text-muted"
-          >
-            …
-          </span>
-        ) : (
-          <button
-            key={p}
-            onClick={() => onPageChange(p)}
-            className={cn(
-              'flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-white text-sm font-semibold text-slate transition-all hover:border-orange hover:text-orange',
-              p === page &&
-                'border-navy bg-navy text-white hover:border-navy hover:text-white',
-            )}
-          >
-            {p}
-          </button>
-        ),
-      )}
-
-      <button
-        onClick={() => onPageChange(page + 1)}
-        disabled={page === totalPages}
-        aria-label="Next page"
-        className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-white text-slate transition-colors hover:enabled:border-orange hover:enabled:text-orange disabled:cursor-not-allowed disabled:opacity-40"
-      >
-        <ChevronRightIcon width={16} height={16} strokeWidth="2.5" />
-      </button>
-    </div>
-  )
-}
-
-function EmptyState({ onClear }: { onClear: () => void }) {
-  return (
-    <div className="col-span-full px-5 py-16 text-center">
-      <div className="mx-auto mb-4 text-border">
-        <SearchOffIcon width={56} height={56} strokeWidth="1.5" />
-      </div>
-      <h3 className="mb-2 text-[17px] font-bold text-navy">
-        No carriers found
-      </h3>
-      <p className="mb-5 text-sm text-muted">
-        Try adjusting your search or filters to find what you&apos;re looking
-        for.
-      </p>
-      <Button variant="ghost" onClick={onClear}>
-        Clear all filters
-      </Button>
-    </div>
-  )
-}
-
-function CtaSection() {
-  return (
-    <div className="border-t border-border bg-white px-6 py-12 text-center max-[600px]:px-4 max-[600px]:py-9">
-      <p className="mb-2 text-[15px] text-muted">
-        Can&apos;t find your carrier? We&apos;re adding new ones every day.
-      </p>
-      <a
-        href="mailto:support@parcelerapp.com"
-        className="inline-flex items-center gap-1 text-[15px] font-semibold text-orange no-underline hover:underline"
-      >
-        Contact Support to add a carrier
-        <ArrowRightIcon width={14} height={14} strokeWidth="2.5" />
-      </a>
-    </div>
-  )
-}
-

@@ -1,4 +1,3 @@
-// app/features/page.tsx
 import type { Metadata } from 'next'
 import { FeaturesHero } from '@/components/sections/FeaturesHero'
 import { FeaturesStats } from '@/components/sections/FeaturesStats'

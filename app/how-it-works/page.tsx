@@ -1,4 +1,3 @@
-// app/how-it-works/page.tsx
 import type { Metadata } from 'next'
 import { HowItWorksHero } from '@/components/sections/HowItWorksHero'
 import { HowItWorks } from '@/components/sections/HowItWorks'
