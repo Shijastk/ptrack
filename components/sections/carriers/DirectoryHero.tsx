@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
 import { Select } from '@/components/ui/Select'
+import { PageHero } from '@/components/ui/PageHero'
 import { REGIONS } from '@/features/carriers/data/carrierSource'
 import { CloseIcon, SearchIcon, StarIcon } from '@/components/ui/Icons'
 
@@ -24,21 +25,18 @@ export function DirectoryHero({
   filteredCount,
 }: DirectoryHeroProps) {
   return (
-    <section className="bg-[linear-gradient(160deg,#FFF4ED_0%,#FFFFFF_50%,#F8FAFC_100%)] px-6 pb-14 pt-16 text-center max-[600px]:px-4 max-[600px]:pb-10 max-[600px]:pt-12">
-      <div className="mb-5 inline-flex items-center gap-1.5 rounded-full bg-orange-light px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-orange">
-        <StarIcon width={12} height={12} />
-        Trusted by 50,000+ users
-      </div>
-
-      <h1 className="mx-auto mb-4 max-w-[600px] text-[clamp(28px,4.5vw,48px)] font-extrabold leading-[1.1] tracking-[-1.2px] text-navy text-balance">
-        All Supported <span className="text-orange">Carriers</span>
-      </h1>
-
-      <p className="mx-auto mb-8 max-w-[480px] text-[clamp(15px,1.8vw,17px)] text-muted text-pretty">
-        We track packages from over 3,200+ carriers worldwide. Search or browse
-        to find your shipping provider and stay updated on every delivery.
-      </p>
-
+    <PageHero
+      className="pb-14 pt-16 max-[600px]:px-4 max-[600px]:pb-10 max-[600px]:pt-12"
+      tag="Trusted by 50,000+ users"
+      tagIcon={<StarIcon width={12} height={12} />}
+      tagClassName="mb-5 text-xs font-bold uppercase tracking-wider"
+      title="All Supported"
+      titleAccent="Carriers"
+      accentTag="span"
+      titleClassName="mb-4 max-w-[600px] text-[clamp(28px,4.5vw,48px)] tracking-[-1.2px]"
+      description="We track packages from over 3,200+ carriers worldwide. Search or browse to find your shipping provider and stay updated on every delivery."
+      descriptionClassName="mb-8 max-w-[480px] text-[clamp(15px,1.8vw,17px)]"
+    >
       <div className="mx-auto mb-3 flex max-w-[520px] flex-col gap-2 sm:flex-row">
         <div className="relative flex-1">
           <span className="pointer-events-none absolute left-4 top-1/2 flex -translate-y-1/2 text-[#94A3B8]">
@@ -104,6 +102,6 @@ export function DirectoryHero({
           {filteredCount} carriers
         </span>
       </div>
-    </section>
+    </PageHero>
   )
 }

@@ -14,10 +14,10 @@ export const FeaturesStats = () => {
         {featureStats.map((stat, i) => (
           <React.Fragment key={stat.label}>
             <div className="text-center">
-              <strong className="block text-[26px] font-extrabold tracking-[-0.5px] text-navy">
+              <strong className="block text-2xl font-extrabold tracking-[-0.5px] text-navy">
                 {stat.value}
               </strong>
-              <span className="text-[13px] font-medium text-muted">
+              <span className="text-[11px] font-medium text-muted">
                 {stat.label}
               </span>
             </div>

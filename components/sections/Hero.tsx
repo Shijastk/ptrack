@@ -3,6 +3,7 @@
 import React, { useState } from 'react'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
+import { PageHero } from '@/components/ui/PageHero'
 import { stats } from '@/shared/data/stats'
 import { StarIcon, SearchIcon, InfoIcon } from '@/components/ui/Icons'
 
@@ -20,26 +21,19 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
   }
 
   return (
-    <section
-      className="bg-[linear-gradient(160deg,#FFF4ED_0%,#FFFFFF_50%,#F8FAFC_100%)] px-6 pb-24 pt-20 text-center"
-      aria-label="Track your parcels"
+    <PageHero
+      ariaLabel="Track your parcels"
+      className="pb-24 pt-20"
+      tag="Trusted by 50,000+ users"
+      tagIcon={<StarIcon className="h-3.5 w-3.5" />}
+      title="Track All Your Parcels"
+      titleAccent="in One Place"
+      accentTag="span"
+      accentSeparator={<br />}
+      titleClassName="text-3xl md:text-5xl"
+      description="Real-time shipment tracking from 3,200+ carriers worldwide. Never miss a delivery update again."
+      descriptionClassName="mb-10"
     >
-      <div className="mb-6 inline-flex items-center gap-1.5 rounded-full bg-orange-light px-3.5 py-1.5 text-[13px] font-semibold text-orange">
-        <StarIcon className="h-3.5 w-3.5" />
-        Trusted by 50,000+ users
-      </div>
-
-      <h1 className="mx-auto mb-5 max-w-[720px] text-[clamp(32px,5vw,60px)] font-extrabold leading-[1.1] tracking-[-1.5px] text-navy text-balance">
-        Track All Your Parcels
-        <br />
-        <span className="text-orange">in One Place</span>
-      </h1>
-
-      <p className="mx-auto mb-10 max-w-[520px] text-[clamp(16px,2vw,19px)] text-muted text-pretty">
-        Real-time shipment tracking from 3,200+ carriers worldwide. Never miss
-        a delivery update again.
-      </p>
-
       <form
         onSubmit={(e) => {
           e.preventDefault()
@@ -91,10 +85,10 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
         {stats.map((stat, index) => (
           <React.Fragment key={stat.label}>
             <div className="text-center">
-              <strong className="block text-[26px] font-extrabold tracking-[-0.5px] text-navy">
+              <strong className="block text-2xl font-extrabold tracking-[-0.5px] text-navy">
                 {stat.value}
               </strong>
-              <span className="text-[13px] font-medium text-muted">
+              <span className="text-[11px] font-medium text-muted">
                 {stat.label}
               </span>
             </div>
@@ -107,6 +101,6 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
           </React.Fragment>
         ))}
       </div>
-    </section>
+    </PageHero>
   )
 }
