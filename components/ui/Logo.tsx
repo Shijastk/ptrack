@@ -1,6 +1,6 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { cn } from '@/shared/utils/cn'
-import { MapPinIcon } from '@/components/ui/Icons'
 
 interface LogoProps {
   className?: string
@@ -17,8 +17,15 @@ export const Logo = ({ className, textClassName, white }: LogoProps) => {
         className
       )}
     >
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px]">
-        <MapPinIcon className="h-5 w-5" stroke="white" strokeWidth="2.5" />
+      <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-[10px]">
+        <Image
+          src="/logo.png"
+          alt="Parceler logo"
+          width={36}
+          height={36}
+          className="h-full w-full object-contain"
+          priority
+        />
       </div>
 
       <span
