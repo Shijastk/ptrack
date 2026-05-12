@@ -3,7 +3,6 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { navigationLinks } from '@/shared/data/navigation'
-import { Button } from '@/components/ui/Button'
 import { cn } from '@/shared/utils/cn'
 
 interface MobileMenuProps {
@@ -61,10 +60,6 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
             </Link>
           )
         })}
-
-        <div className="border-t border-border p-5">
-          <Button fullWidth>Download iOS App</Button>
-        </div>
       </div>
     </>
   )

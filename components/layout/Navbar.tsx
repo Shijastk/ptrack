@@ -64,13 +64,18 @@ export const Navbar = () => {
               Sign in
             </Button> */}
 
-            <Button className="max-[900px]:hidden">
-              <CheckCircleIcon width={16} height={16} strokeWidth="2.5" />
+            <Button className="max-[1024px]:gap-1.5 max-[1024px]:rounded-[6px] max-[1024px]:px-3 max-[1024px]:py-1.5 max-[1024px]:text-xs">
+              <CheckCircleIcon
+                width={16}
+                height={16}
+                strokeWidth="2.5"
+                className="max-[1024px]:h-3.5 max-[1024px]:w-3.5"
+              />
               Download App
             </Button>
 
             <button
-              className="relative hidden h-6 w-6 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-1 transition-transform duration-150 active:scale-90 active:bg-bg max-[1024px]:flex"
+              className="relative hidden h-6 w-6 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-1 transition-transform duration-150 outline-none [-webkit-tap-highlight-color:transparent] focus:outline-none active:scale-90 max-[1024px]:flex"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMobileMenuOpen}
