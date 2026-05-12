@@ -1,7 +1,6 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { useRouter } from 'next/navigation'
 import { Hero } from '@/components/sections/Hero'
 import { HowItWorks } from '@/components/sections/HowItWorks'
 import { Features } from '@/components/sections/Features'
@@ -10,42 +9,62 @@ import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
 import { AppDownload } from '@/components/sections/AppDownload'
 import { CarrierModal } from '@/components/sections/CarrierModal'
-import { allCarriers, type Carrier } from '@/data/carriers'
+import {
+  allCarriers,
+  popularCarriers,
+  type Carrier,
+} from '@/features/carriers/data/carriers'
+import {
+  ALL_CARRIER_HAYSTACKS,
+  matchHaystack,
+  tokenizeQuery,
+} from '@/features/carriers/utils/matchCarrier'
+import { useTrackingFlow } from '@/features/tracking/utils/flow'
 
 export default function Home() {
-  const router = useRouter()
   const [trackingNumber, setTrackingNumber] = useState('')
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [selectedCarrier, setSelectedCarrier] = useState<Carrier | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
+  const [error, setError] = useState<string | null>(null)
+
+  const { submit, isSubmitting } = useTrackingFlow()
 
   const filteredCarriers = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase()
-    if (!q) return allCarriers
-    return allCarriers.filter(
-      (c) =>
-        c.name.toLowerCase().includes(q) ||
-        c.country?.toLowerCase().includes(q),
-    )
+    const tokens = tokenizeQuery(searchQuery)
+    if (tokens.length === 0) return popularCarriers
+    const matches: Carrier[] = []
+    for (let i = 0; i < allCarriers.length; i++) {
+      if (matchHaystack(ALL_CARRIER_HAYSTACKS[i], tokens)) {
+        matches.push(allCarriers[i])
+        if (matches.length >= 80) break
+      }
+    }
+    return matches
   }, [searchQuery])
 
   const openModal = (value: string) => {
     setTrackingNumber(value)
     setSelectedCarrier(null)
     setSearchQuery('')
+    setError(null)
     setIsModalOpen(true)
   }
 
   const closeModal = () => setIsModalOpen(false)
 
-  const handleTrack = () => {
+  const handleTrack = async () => {
     if (!selectedCarrier) return
-    closeModal()
-    const params = new URLSearchParams({
-      number: trackingNumber,
-      carrier: selectedCarrier.id,
+    setError(null)
+    const result = await submit({
+      trackingNumber,
+      carrierSlug: selectedCarrier.id,
     })
-    router.push(`/tracking?${params.toString()}`)
+    if (result.ok) {
+      closeModal()
+      return
+    }
+    setError(result.message)
   }
 
   return (
@@ -68,7 +87,17 @@ export default function Home() {
         onSearchChange={setSearchQuery}
         filteredCarriers={filteredCarriers}
         onTrack={handleTrack}
+        isTracking={isSubmitting}
       />
+
+      {error && (
+        <div
+          role="alert"
+          className="fixed bottom-6 left-1/2 z-[9999] -translate-x-1/2 whitespace-nowrap rounded-[10px] bg-navy px-5 py-3 text-[13.5px] font-bold text-white shadow-[0_12px_40px_rgba(0,0,0,.12)]"
+        >
+          {error}
+        </div>
+      )}
     </>
   )
 }

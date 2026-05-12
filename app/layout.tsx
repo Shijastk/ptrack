@@ -4,7 +4,11 @@ import './globals.css'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
 import { ScrollbarVisibility } from '@/components/layout/ScrollbarVisibility'
+import { RevealOnScroll } from '@/components/layout/RevealOnScroll'
 import { FAQ } from '@/components/sections/FAQ'
+import { QueryProvider } from '@/shared/query/QueryProvider'
+import { DeviceBootstrap } from '@/shared/bootstrap/DeviceBootstrap'
+import { PendingImportModal } from '@/shared/bootstrap/PendingImportModal'
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: '--font-plus-jakarta',
@@ -28,11 +32,16 @@ export default function RootLayout({
       className={`${plusJakarta.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <ScrollbarVisibility />
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <FAQ />
-        <Footer />
+        <QueryProvider>
+          <ScrollbarVisibility />
+          <RevealOnScroll />
+          <DeviceBootstrap />
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <FAQ />
+          <Footer />
+          <PendingImportModal />
+        </QueryProvider>
       </body>
     </html>
   )
