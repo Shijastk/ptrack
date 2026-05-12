@@ -25,7 +25,7 @@ export const Navbar = () => {
   return (
     <>
       <nav
-        className="sticky top-0 z-9999 border-b border-border bg-white/92 backdrop-blur-[12px]"
+        className="sticky top-0 z-1000 border-b border-border bg-white/92 backdrop-blur-[12px]"
         role="navigation"
         aria-label="Main navigation"
       >

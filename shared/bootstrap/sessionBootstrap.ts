@@ -9,6 +9,7 @@ import {
 } from '@/shared/stores/authStore'
 import { getDeviceId } from '@/shared/stores/deviceStore'
 import { queryKeys } from '@/shared/query/keys'
+import { getTurnstileToken } from './TurnstileGate'
 
 let inFlight: Promise<AuthStatus> | null = null
 
@@ -51,19 +52,23 @@ const performBootstrap = async (
     return 'unauth'
   }
 
-  // Turnstile temporarily bypassed — backend is in monitor-only mode and
-  // accepts a stub attestationToken. Re-enable by restoring getTurnstileToken.
-  const attestationToken = 'mock-attestation-token'
-  console.log('[bootstrap] turnstile bypassed — sending stub attestation token')
+  const attestationToken = await getTurnstileToken()
+  if (!attestationToken) {
+    console.error(
+      '[bootstrap] turnstile token unavailable — aborting device login',
+    )
+    setStatus('unauth')
+    return 'unauth'
+  }
 
   try {
     console.log('[bootstrap] deviceLogin: sending', {
       deviceId: `${deviceId.slice(0, 8)}…`,
-      origin: 'mobile',
+      origin: 'web',
     })
     const result = await deviceLogin({
       deviceId,
-      origin: 'mobile',
+      origin: 'web',
       attestationToken,
     })
     console.log('[bootstrap] deviceLogin: ok, user=', result.user.userId)
