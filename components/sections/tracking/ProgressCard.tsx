@@ -1,23 +1,52 @@
+'use client'
+
+import { useEffect, useState } from 'react'
 import type { ParcelStatus } from '@/shared/api/types/parcel'
 import { PROGRESS_STEPS, statusToStepIndex } from '@/features/tracking/utils/timeline'
 import { cn } from '@/shared/utils/cn'
 import { CheckIcon, DotIcon, TruckIcon } from '@/components/ui/Icons'
 
+const STEP_DELAY_MS = 550
+const START_DELAY_MS = 150
+
 export const ProgressCard = ({ status }: { status: ParcelStatus }) => {
   const current = statusToStepIndex(status)
+  const [running, setRunning] = useState(false)
+  const [litUpTo, setLitUpTo] = useState(-1)
+
+  useEffect(() => {
+    setRunning(false)
+    setLitUpTo(-1)
+    const timeouts: ReturnType<typeof setTimeout>[] = []
+    timeouts.push(setTimeout(() => setRunning(true), START_DELAY_MS))
+    timeouts.push(setTimeout(() => setLitUpTo(0), START_DELAY_MS))
+    for (let i = 1; i <= current; i++) {
+      timeouts.push(
+        setTimeout(() => setLitUpTo(i), START_DELAY_MS + i * STEP_DELAY_MS),
+      )
+    }
+    return () => timeouts.forEach(clearTimeout)
+  }, [current])
+
+  const finalWidth = Math.min(100, (current / (PROGRESS_STEPS.length - 1)) * 100)
+  const lineWidth = running ? finalWidth : 0
+  const lineDuration = current * STEP_DELAY_MS
+
   return (
     <div className="relative mb-6 flex items-start rounded-[20px] border border-border bg-white px-3 py-5 sm:px-7 sm:py-6">
       <div className="absolute left-11 right-11 top-[35px] h-0.5 bg-border sm:left-16 sm:right-16 sm:top-[39px]">
         <div
-          className="h-full bg-green transition-all duration-300"
+          className="h-full bg-green"
           style={{
-            width: `${Math.min(100, (current / (PROGRESS_STEPS.length - 1)) * 100)}%`,
+            width: `${lineWidth}%`,
+            transition: `width ${lineDuration}ms linear`,
           }}
         />
       </div>
       {PROGRESS_STEPS.map((step, index) => {
-        const done = index < current
-        const active = index === current
+        const passed = index <= litUpTo
+        const active = index === litUpTo && litUpTo === current
+        const done = passed && !active
         return (
           <div
             key={step}
@@ -25,7 +54,8 @@ export const ProgressCard = ({ status }: { status: ParcelStatus }) => {
           >
             <span
               className={cn(
-                'flex h-8 w-8 items-center justify-center rounded-full border-2 border-border bg-white text-border',
+                'flex h-8 w-8 items-center justify-center rounded-full border-2 border-border bg-white text-border transition-[transform,background-color,border-color,box-shadow,color] duration-300',
+                passed ? 'scale-100' : 'scale-90',
                 done && 'border-green bg-green text-white',
                 active &&
                   'border-orange bg-orange text-white shadow-[0_0_0_4px_rgba(249,115,22,.2)]',
@@ -41,7 +71,7 @@ export const ProgressCard = ({ status }: { status: ParcelStatus }) => {
             </span>
             <p
               className={cn(
-                'text-[10px] font-bold text-muted sm:text-[11.5px]',
+                'text-[10px] font-bold text-muted transition-colors duration-300 sm:text-[11.5px]',
                 (done || active) && 'text-navy',
               )}
             >
