@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { startInitialBootstrap } from './sessionBootstrap'
+import { TurnstileGate } from './TurnstileGate'
 
 export const DeviceBootstrap = () => {
   const queryClient = useQueryClient()
@@ -16,5 +17,5 @@ export const DeviceBootstrap = () => {
     startInitialBootstrap(queryClient)
   }, [queryClient])
 
-  return null
+  return <TurnstileGate />
 }
