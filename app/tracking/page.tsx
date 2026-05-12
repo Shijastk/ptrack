@@ -1,6 +1,5 @@
-// app/tracking/page.tsx
 import type { Metadata } from 'next'
-import { TrackingPage } from './TrackingPage'
+import { LegacyTrackingRedirect } from './LegacyTrackingRedirect'
 
 export const metadata: Metadata = {
   title: 'Track Parcel — Parceler',
@@ -11,6 +10,16 @@ export const metadata: Metadata = {
   },
 }
 
-export default function Page() {
-  return <TrackingPage />
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ number?: string; carrier?: string }>
+}) {
+  const params = await searchParams
+  return (
+    <LegacyTrackingRedirect
+      trackingNumber={params.number ?? ''}
+      carrierSlug={params.carrier ?? ''}
+    />
+  )
 }
