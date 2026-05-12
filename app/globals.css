@@ -32,7 +32,7 @@
 
   /* ========== Z-INDEX ========== */
   --z-sticky: 100;
-  --z-modal: 1000;
+  --z-modal: 998;
 
   /* ========== ANIMATION TOKENS ========== */
   --animate-fade-in: fadeIn 0.3s ease-in-out;
