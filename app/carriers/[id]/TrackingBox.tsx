@@ -4,18 +4,24 @@ import { useState } from 'react'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
 import { SearchIcon } from '@/components/ui/Icons'
+import { useTrackingFlow } from '@/features/tracking/utils/flow'
 
 interface TrackingBoxProps {
   carrierName: string
+  carrierSlug: string
 }
 
-export function TrackingBox({ carrierName }: TrackingBoxProps) {
+export function TrackingBox({ carrierName, carrierSlug }: TrackingBoxProps) {
   const [trackingInput, setTrackingInput] = useState('')
+  const [error, setError] = useState<string | null>(null)
+  const { submit, isSubmitting } = useTrackingFlow()
 
-  const handleTrack = () => {
+  const handleTrack = async () => {
     const value = trackingInput.trim()
-    if (!value) return
-    alert(`Tracking with ${carrierName}:\n${value}`)
+    if (!value || isSubmitting) return
+    setError(null)
+    const result = await submit({ trackingNumber: value, carrierSlug })
+    if (!result.ok) setError(result.message)
   }
 
   return (
@@ -30,7 +36,7 @@ export function TrackingBox({ carrierName }: TrackingBoxProps) {
             value={trackingInput}
             onChange={(e) => setTrackingInput(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === 'Enter') handleTrack()
+              if (e.key === 'Enter') void handleTrack()
             }}
             autoComplete="off"
             spellCheck="false"
@@ -38,13 +44,19 @@ export function TrackingBox({ carrierName }: TrackingBoxProps) {
 
           <Button
             variant="primary"
-            onClick={handleTrack}
+            onClick={() => void handleTrack()}
+            disabled={isSubmitting}
             className="shrink-0 rounded-xl px-6 py-3 text-sm"
           >
             <SearchIcon width={18} height={18} strokeWidth="2.5" />
-            TRACK
+            {isSubmitting ? 'TRACKING…' : 'TRACK'}
           </Button>
         </div>
+        {error && (
+          <p role="alert" className="mt-3 text-center text-sm font-semibold text-orange">
+            {error}
+          </p>
+        )}
       </div>
     </div>
   )

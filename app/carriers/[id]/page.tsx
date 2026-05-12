@@ -70,7 +70,7 @@ export default async function CarrierDetailPage({ params }: PageProps) {
 
       <CarrierHero carrier={carrier} />
 
-      <TrackingBox carrierName={carrier.name} />
+      <TrackingBox carrierName={carrier.name} carrierSlug={carrier.id} />
 
       <CarrierAbout carrier={carrier} />
 
