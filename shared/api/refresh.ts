@@ -1,6 +1,7 @@
 import { env } from './env'
 import { useAuthStore } from '@/shared/stores/authStore'
 import { getDeviceId } from '@/shared/stores/deviceStore'
+import { getTurnstileToken } from '@/shared/bootstrap/TurnstileGate'
 
 let inFlight: Promise<boolean> | null = null
 
@@ -19,6 +20,11 @@ const refreshOnce = async (): Promise<boolean> => {
 const deviceLoginOnce = async (): Promise<boolean> => {
   const deviceId = getDeviceId()
   if (!deviceId) return false
+  const attestationToken = await getTurnstileToken()
+  if (!attestationToken) {
+    console.error('[refresh] turnstile token unavailable — aborting device login')
+    return false
+  }
   try {
     const res = await fetch(
       `${env.apiBaseUrl()}/api/v1/auth/user/device/login`,
@@ -28,8 +34,8 @@ const deviceLoginOnce = async (): Promise<boolean> => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           deviceId,
-          origin: 'mobile',
-          attestationToken: 'mock-attestation-token',
+          origin: 'web',
+          attestationToken,
         }),
       },
     )
