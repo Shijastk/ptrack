@@ -41,7 +41,7 @@ export const useTrackingFlow = () => {
 
   const submit = useCallback(
     async (input: TrackingFlowInput): Promise<TrackingFlowResult> => {
-      const trackingNumber = input.trackingNumber.trim()
+      const trackingNumber = input.trackingNumber.replace(/\s+/g, '')
       if (!trackingNumber) {
         return { ok: false, reason: 'unknown', message: 'Enter a tracking number first' }
       }

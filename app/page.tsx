@@ -9,6 +9,7 @@ import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
 import { AppDownload } from '@/components/sections/AppDownload'
 import { CarrierModal } from '@/components/sections/CarrierModal'
+import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import {
   allCarriers,
   popularCarriers,
@@ -27,6 +28,7 @@ export default function Home() {
   const [selectedCarrier, setSelectedCarrier] = useState<Carrier | null>(null)
   const [searchQuery, setSearchQuery] = useState('')
   const [error, setError] = useState<string | null>(null)
+  const [isNavigating, setIsNavigating] = useState(false)
 
   const { submit, isSubmitting } = useTrackingFlow()
 
@@ -61,7 +63,7 @@ export default function Home() {
       carrierSlug: selectedCarrier.id,
     })
     if (result.ok) {
-      closeModal()
+      setIsNavigating(true)
       return
     }
     setError(result.message)
@@ -87,7 +89,7 @@ export default function Home() {
         onSearchChange={setSearchQuery}
         filteredCarriers={filteredCarriers}
         onTrack={handleTrack}
-        isTracking={isSubmitting}
+        isTracking={isSubmitting || isNavigating}
       />
 
       {error && (
@@ -97,6 +99,17 @@ export default function Home() {
         >
           {error}
         </div>
+      )}
+
+      {(isSubmitting || isNavigating) && (
+        <FullPageLoader
+          message="Loading your parcel…"
+          hint={
+            trackingNumber
+              ? `Registering ${trackingNumber} with our carriers.`
+              : undefined
+          }
+        />
       )}
     </>
   )

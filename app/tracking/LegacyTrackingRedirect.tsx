@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '@/components/ui/Button'
+import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import { useTrackingFlow } from '@/features/tracking/utils/flow'
 
 type Props = {
@@ -44,23 +45,26 @@ export const LegacyTrackingRedirect = ({
     )
   }
 
-  return (
-    <section className="mx-auto flex max-w-[640px] flex-col items-center gap-4 px-6 py-24 text-center">
-      <h1 className="text-xl font-extrabold text-navy">
-        {error ? 'Could not load this parcel' : 'Loading your parcel…'}
-      </h1>
-      {error ? (
+  if (error) {
+    return (
+      <section className="mx-auto flex max-w-[640px] flex-col items-center gap-4 px-6 py-24 text-center">
+        <h1 className="text-xl font-extrabold text-navy">
+          Could not load this parcel
+        </h1>
         <p className="text-sm text-muted">{error}</p>
-      ) : (
-        <p className="text-sm text-muted">
-          Registering <strong>{trackingNumber}</strong> with our carriers.
-        </p>
-      )}
-      {error && (
         <Link href="/">
           <Button size="sm">Try again</Button>
         </Link>
-      )}
+      </section>
+    )
+  }
+
+  return (
+    <section className="mx-auto flex max-w-[640px] flex-col items-center px-6 py-24">
+      <FullPageLoader
+        message="Loading your parcel…"
+        hint={`Registering ${trackingNumber} with our carriers.`}
+      />
     </section>
   )
 }

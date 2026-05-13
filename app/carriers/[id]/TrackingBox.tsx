@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
 import { SearchIcon } from '@/components/ui/Icons'
+import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import { useTrackingFlow } from '@/features/tracking/utils/flow'
 
 interface TrackingBoxProps {
@@ -14,14 +15,20 @@ interface TrackingBoxProps {
 export function TrackingBox({ carrierName, carrierSlug }: TrackingBoxProps) {
   const [trackingInput, setTrackingInput] = useState('')
   const [error, setError] = useState<string | null>(null)
+  const [isNavigating, setIsNavigating] = useState(false)
   const { submit, isSubmitting } = useTrackingFlow()
+  const isBusy = isSubmitting || isNavigating
 
   const handleTrack = async () => {
-    const value = trackingInput.trim()
-    if (!value || isSubmitting) return
+    const value = trackingInput.replace(/\s+/g, '')
+    if (!value || isBusy) return
     setError(null)
     const result = await submit({ trackingNumber: value, carrierSlug })
-    if (!result.ok) setError(result.message)
+    if (result.ok) {
+      setIsNavigating(true)
+      return
+    }
+    setError(result.message)
   }
 
   return (
@@ -45,11 +52,11 @@ export function TrackingBox({ carrierName, carrierSlug }: TrackingBoxProps) {
           <Button
             variant="primary"
             onClick={() => void handleTrack()}
-            disabled={isSubmitting}
+            disabled={isBusy}
             className="shrink-0 rounded-xl px-6 py-3 text-sm"
           >
             <SearchIcon width={18} height={18} strokeWidth="2.5" />
-            {isSubmitting ? 'TRACKING…' : 'TRACK'}
+            {isBusy ? 'TRACKING…' : 'TRACK'}
           </Button>
         </div>
         {error && (
@@ -58,6 +65,13 @@ export function TrackingBox({ carrierName, carrierSlug }: TrackingBoxProps) {
           </p>
         )}
       </div>
+
+      {isBusy && (
+        <FullPageLoader
+          message="Loading your parcel…"
+          hint={`Registering ${trackingInput.replace(/\s+/g, '')} with ${carrierName}.`}
+        />
+      )}
     </div>
   )
 }
