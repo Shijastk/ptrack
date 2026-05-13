@@ -5,23 +5,23 @@ export const footerColumns = [
       { href: '#how-it-works', label: 'How it works' },
       { href: '#features', label: 'Features' },
       { href: '#carriers', label: 'Carriers' },
-      { href: '#', label: 'iOS App' },
+      // { href: '#', label: 'iOS App' },
     ],
   },
-  {
-    title: 'Support',
-    links: [
-      { href: '#faq', label: 'FAQ' },
-      { href: 'mailto:support@parcelerapp.com', label: 'Contact Us' },
-      { href: '#', label: 'Report an Issue' },
-    ],
-  },
+  // {
+  //   title: 'Support',
+  //   links: [
+  //     { href: '#faq', label: 'FAQ' },
+  //     { href: 'mailto:support@parcelerapp.com', label: 'Contact Us' },
+  //     { href: '#', label: 'Report an Issue' },
+  //   ],
+  // },
   {
     title: 'Legal',
     links: [
-      { href: '#', label: 'Privacy Policy' },
-      { href: '#', label: 'Terms of Service' },
-      { href: '#', label: 'Cookie Policy' },
+      { href: '/privacy-policy', label: 'Privacy Policy' },
+      { href: '/terms-of-service', label: 'Terms of Service' },
+      // { href: '#', label: 'Cookie Policy' }, 
     ],
   },
 ]
