@@ -31,19 +31,24 @@ export const ProgressCard = ({ status }: { status: ParcelStatus }) => {
   const finalWidth = Math.min(100, (current / (PROGRESS_STEPS.length - 1)) * 100)
   const lineWidth = running ? finalWidth : 0
   const lineDuration = current * STEP_DELAY_MS
+  const edgeInset = `${50 / PROGRESS_STEPS.length}%`
 
   return (
-    <div className="relative mb-6 flex items-start rounded-[20px] border border-border bg-white px-3 py-5 sm:px-7 sm:py-6">
-      <div className="absolute left-11 right-11 top-[35px] h-0.5 bg-border sm:left-16 sm:right-16 sm:top-[39px]">
+    <div className="mb-6 rounded-[20px] border border-border bg-white px-3 py-5 sm:px-7 sm:py-6">
+      <div className="relative flex items-start">
         <div
-          className="h-full bg-green"
-          style={{
-            width: `${lineWidth}%`,
-            transition: `width ${lineDuration}ms linear`,
-          }}
-        />
-      </div>
-      {PROGRESS_STEPS.map((step, index) => {
+          className="absolute top-[15px] h-0.5 bg-border sm:top-[15px]"
+          style={{ left: edgeInset, right: edgeInset }}
+        >
+          <div
+            className="h-full bg-green"
+            style={{
+              width: `${lineWidth}%`,
+              transition: `width ${lineDuration}ms linear`,
+            }}
+          />
+        </div>
+        {PROGRESS_STEPS.map((step, index) => {
         const passed = index <= litUpTo
         const active = index === litUpTo && litUpTo === current
         const done = passed && !active
@@ -79,7 +84,8 @@ export const ProgressCard = ({ status }: { status: ParcelStatus }) => {
             </p>
           </div>
         )
-      })}
+        })}
+      </div>
     </div>
   )
 }
