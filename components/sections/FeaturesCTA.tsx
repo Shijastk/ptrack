@@ -1,8 +1,13 @@
+'use client'
+
 import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
 import { CheckCircleIcon } from '@/components/ui/Icons'
+import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
 
 export const FeaturesCTA = () => {
+  const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
+
   return (
     <section
       className="bg-navy px-6 py-24 text-center text-white"
@@ -23,7 +28,7 @@ export const FeaturesCTA = () => {
         </p>
 
         <div className="inline-flex flex-wrap justify-center gap-3">
-          <Button size="lg">
+          <Button size="lg" onClick={showComingSoon}>
             <CheckCircleIcon width={18} height={18} strokeWidth="2.5" aria-hidden="true" />
             Download for iOS
           </Button>
@@ -36,6 +41,8 @@ export const FeaturesCTA = () => {
           </Link>
         </div>
       </div>
+
+      {ToastEl}
     </section>
   )
 }

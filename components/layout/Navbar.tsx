@@ -9,6 +9,7 @@ import { navigationLinks } from '@/shared/data/navigation'
 import { MobileMenu } from './MobileMenu'
 import { cn } from '@/shared/utils/cn'
 import { CheckCircleIcon } from '@/components/ui/Icons'
+import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
 
 const isLinkActive = (href: string, pathname: string) => {
   if (href.startsWith('#')) return false
@@ -19,6 +20,7 @@ const isLinkActive = (href: string, pathname: string) => {
 export const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const pathname = usePathname()
+  const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
 
   if (pathname === '/tracking' || pathname.startsWith('/tracking/')) return null
 
@@ -64,7 +66,10 @@ export const Navbar = () => {
               Sign in
             </Button> */}
 
-            <Button className="max-[1024px]:gap-1.5 max-[1024px]:rounded-[6px] max-[1024px]:px-3 max-[1024px]:py-1.5 max-[1024px]:text-xs">
+            <Button
+              onClick={showComingSoon}
+              className="max-[1024px]:gap-1.5 max-[1024px]:rounded-[6px] max-[1024px]:px-3 max-[1024px]:py-1.5 max-[1024px]:text-xs"
+            >
               <CheckCircleIcon
                 width={16}
                 height={16}
@@ -107,6 +112,8 @@ export const Navbar = () => {
         isOpen={isMobileMenuOpen}
         onClose={() => setIsMobileMenuOpen(false)}
       />
+
+      {ToastEl}
     </>
   )
 }

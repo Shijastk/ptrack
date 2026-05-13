@@ -22,6 +22,7 @@ import {
   ShareIcon,
   HomeSimpleIcon,
   PhoneIcon,
+  CheckCircleIcon,
 } from '@/components/ui/Icons'
 import { useParcel } from '@/features/tracking/queries/useParcel'
 import { useSyncParcel } from '@/features/tracking/queries/useSyncParcel'
@@ -50,6 +51,8 @@ import {
   WhatsAppGlyph,
   TelegramGlyph,
 } from '@/components/sections/tracking/ShareButtons'
+import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
+
 
 type ParcelDetailProps = { parcelId: string; shareUrl: string }
 
@@ -162,6 +165,7 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
     }
   }
 
+    const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
   const shareSection = (
     <>
       <SidebarCard
@@ -225,13 +229,25 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
             </Button>
           </div>
 
-          <Link
+          {/* <Link
             href="/"
             className="inline-flex shrink-0 items-center gap-2 rounded-[10px] border border-border bg-transparent px-4 py-2 text-[13px] font-semibold text-slate transition-colors hover:border-orange hover:text-orange"
           >
             <HomeSimpleIcon width={14} height={14} strokeWidth="2.5" />
             Home
-          </Link>
+          </Link> */}
+          <Button
+                        onClick={showComingSoon}
+                        className="max-[1024px]:gap-1.5 max-[1024px]:rounded-[6px] max-[1024px]:px-3 max-[1024px]:py-1.5 max-[1024px]:text-xs"
+                      >
+                        <CheckCircleIcon
+                          width={16}
+                          height={16}
+                          strokeWidth="2.5"
+                          className="max-[1024px]:h-3.5 max-[1024px]:w-3.5"
+                        />
+                        Download App
+                      </Button>
         </div>
 
         <div

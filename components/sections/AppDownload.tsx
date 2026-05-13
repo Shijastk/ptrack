@@ -1,8 +1,13 @@
+'use client'
+
 import Image from 'next/image'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { CheckCircleIcon, AppleIcon } from '@/components/ui/Icons'
+import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
 
 export const AppDownload = () => {
+  const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
+
   return (
     <section
       className="bg-navy px-6 py-20 text-white"
@@ -23,6 +28,10 @@ export const AppDownload = () => {
             <div className="mt-8 flex flex-wrap justify-center gap-3.5 md:justify-start">
               <a
                 href="#"
+                onClick={(e) => {
+                  e.preventDefault()
+                  showComingSoon()
+                }}
                 className="inline-flex items-center gap-2.5 rounded-xl bg-black px-4 py-1.5 pr-[18px] no-underline transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#1a1a1a]"
                 aria-label="Download on the App Store"
               >
@@ -68,6 +77,8 @@ export const AppDownload = () => {
           </div>
         </div>
       </div>
+
+      {ToastEl}
     </section>
   )
 }
