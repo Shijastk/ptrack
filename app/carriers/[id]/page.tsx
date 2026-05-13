@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const carrier = CARRIER_BY_SLUG.get(id)
 
   if (!carrier) {
-    return { title: 'Carrier not found — Parceler' }
+    return { title: 'Carrier not found — Parceler', robots: { index: false, follow: true } }
   }
 
   return {
@@ -42,6 +42,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       ? `Track your ${carrier.name} parcel in real time. ${carrier.description}`
       : `Track your ${carrier.name} parcel in real time with Parceler.`,
     alternates: { canonical: `/carriers/${carrier.id}` },
+    robots: { index: false, follow: true },
   }
 }
 
