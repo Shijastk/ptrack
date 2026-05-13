@@ -4,7 +4,7 @@ export const footerColumns = [
     links: [
       { href: '#how-it-works', label: 'How it works' },
       { href: '#features', label: 'Features' },
-      { href: '#carriers', label: 'Carriers' },
+      // { href: '#carriers', label: 'Carriers' },
       // { href: '#', label: 'iOS App' },
     ],
   },
