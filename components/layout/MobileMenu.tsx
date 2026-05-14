@@ -1,5 +1,6 @@
 'use client'
 
+import { forwardRef } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { navigationLinks } from '@/shared/data/navigation'
@@ -16,23 +17,13 @@ const isLinkActive = (href: string, pathname: string) => {
   return pathname === href || pathname.startsWith(href + '/')
 }
 
-export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
-  const pathname = usePathname()
+export const MobileMenu = forwardRef<HTMLDivElement, MobileMenuProps>(
+  ({ isOpen, onClose }, ref) => {
+    const pathname = usePathname()
 
-  return (
-    <>
-      {/* <div
-        className={cn(
-          'fixed inset-0 z-999 bg-black/40 transition-opacity duration-300 min-[1025px]:hidden',
-          isOpen
-            ? 'pointer-events-auto opacity-100'
-            : 'pointer-events-none opacity-0',
-        )}
-        onClick={onClose}
-        aria-hidden="true"
-      /> */}
-
+    return (
       <div
+        ref={ref}
         className={cn(
           'fixed top-20 right-4 left-4 z-9999 flex origin-top flex-col overflow-hidden rounded-2xl bg-white shadow-xl ring-1 ring-black/5 transition-all duration-300 min-[1025px]:hidden',
           isOpen
@@ -61,6 +52,8 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
           )
         })}
       </div>
-    </>
-  )
-}
+    )
+  },
+)
+
+MobileMenu.displayName = 'MobileMenu'

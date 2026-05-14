@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Logo } from '@/components/ui/Logo'
@@ -21,6 +21,23 @@ export const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const pathname = usePathname()
   const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
+  const menuRef = useRef<HTMLDivElement>(null)
+  const toggleRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!isMobileMenuOpen) return
+
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null
+      if (!target) return
+      if (menuRef.current?.contains(target)) return
+      if (toggleRef.current?.contains(target)) return
+      setIsMobileMenuOpen(false)
+    }
+
+    document.addEventListener('pointerdown', handlePointerDown)
+    return () => document.removeEventListener('pointerdown', handlePointerDown)
+  }, [isMobileMenuOpen])
 
   if (pathname === '/tracking' || pathname.startsWith('/tracking/')) return null
 
@@ -80,6 +97,7 @@ export const Navbar = () => {
             </Button>
 
             <button
+              ref={toggleRef}
               className="relative hidden h-6 w-6 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-1 transition-transform duration-150 outline-none [-webkit-tap-highlight-color:transparent] focus:outline-none active:scale-90 max-[1024px]:flex"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
@@ -109,6 +127,7 @@ export const Navbar = () => {
       </nav>
 
       <MobileMenu
+        ref={menuRef}
         isOpen={isMobileMenuOpen}
         onClose={() => setIsMobileMenuOpen(false)}
       />
