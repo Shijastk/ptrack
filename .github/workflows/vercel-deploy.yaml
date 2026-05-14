@@ -1,0 +1,37 @@
+name: Sync Deploy Branch
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  sync-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configure deploy identity
+        run: |
+          git config user.name "CuriousObjects"
+          git config user.email "hello@curiousobjects.dev"
+
+      - name: Create fresh deploy branch
+        run: |
+          git checkout --orphan deploy-temp
+
+          git add .
+
+          git commit -m "Deploy commit"
+
+          git branch -D deploy || true
+
+          git branch -m deploy
+
+      - name: Push deploy branch
+        run: |
+          git push origin deploy --force
