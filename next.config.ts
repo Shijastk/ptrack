@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  skipTrailingSlashRedirect: true,
   experimental: {
     viewTransition: true,
   },
@@ -8,10 +9,28 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "res.17track.net" },
       { protocol: "https", hostname: "cdn.brandfetch.io" },
+      { protocol: "https", hostname: "blog.parceler.com" },
+      { protocol: "https", hostname: "secure.gravatar.com" },
     ],
     dangerouslyAllowSVG: true,
     contentDispositionType: "attachment",
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/wp-content/:path*",
+        destination: "https://blog.parceler.com/wp-content/:path*",
+      },
+      {
+        source: "/wp-includes/:path*",
+        destination: "https://blog.parceler.com/wp-includes/:path*",
+      },
+      {
+        source: "/wp-admin/:path*",
+        destination: "https://blog.parceler.com/wp-admin/:path*",
+      },
+    ];
   },
 };
 

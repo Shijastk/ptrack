@@ -8,6 +8,7 @@ import { Carriers } from '@/components/sections/Carriers'
 import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
 import { AppDownload } from '@/components/sections/AppDownload'
+import { FromBlog } from '@/components/sections/FromBlog'
 import { CarrierModal } from '@/components/sections/CarrierModal'
 import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import {
@@ -77,6 +78,7 @@ export default function Home() {
       <Carriers />
       <CarrierTracking />
       <OrderTracking />
+      <FromBlog />
       <AppDownload />
 
       <CarrierModal
