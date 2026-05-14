@@ -35,7 +35,7 @@ export const HowItWorks = () => {
                   </span>
                 </div>
                 <div className="flex h-11 w-11 items-center justify-center rounded-full text-lg font-medium text-orange">
-                  {step.id}
+                  {/* {step.id} */}
                 </div>
               </div>
 
