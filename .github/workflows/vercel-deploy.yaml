@@ -5,6 +5,9 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   sync-deploy:
     runs-on: ubuntu-latest
@@ -23,6 +26,8 @@ jobs:
       - name: Create fresh deploy branch
         run: |
           git checkout --orphan deploy-temp
+
+          rm -rf .github
 
           git add .
 
