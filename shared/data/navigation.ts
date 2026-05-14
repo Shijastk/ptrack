@@ -3,6 +3,7 @@ export const navigationLinks = [
   // {href:"/trackings", label:"Order Tracking"},
   { href: '/how-it-works', label: 'How it works' },
   { href: '/features', label: 'Features' },
+  {href:"/blogs" , label:"Blog"},
   // { href: '/carriers', label: 'Carriers' },
   
   // { href: '#order-tracking', label: 'Order Tracking' },
