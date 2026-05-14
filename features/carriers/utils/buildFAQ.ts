@@ -5,6 +5,7 @@ export function buildFAQ(carrier: DirectoryCarrier): CarrierFAQItem[] {
   const isPostal = carrier.category === 'postal'
   const isExpress = carrier.category === 'express'
 
+  
   const deliveryWindow = isExpress
     ? '1–5 business days for express services and 3–10 business days for ground or international shipments'
     : isPostal
