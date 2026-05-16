@@ -57,23 +57,23 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           // Base button
           'relative inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap border-0 font-semibold no-underline transition-all duration-200 select-none',
           // Press feedback (visible when actively clicked)
-          'active:not-disabled:translate-y-px active:not-disabled:scale-[0.98] active:not-disabled:duration-75',
+          'active:not-disabled:translate-y-px active:not-disabled:duration-75',
           // Focus ring
-          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange/60 focus-visible:ring-offset-2',
+          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange/40 focus-visible:ring-offset-1',
           // Disabled
           'disabled:cursor-not-allowed disabled:opacity-55 disabled:shadow-none disabled:transform-none',
 
           // Sizes
-          size === 'sm' && 'rounded-[10px] px-4 py-2 text-sm',
-          size === 'md' && 'rounded-[10px] px-5 py-2.5 text-sm',
+          size === 'sm' && 'rounded-[8px] px-4 py-2 text-sm',
+          size === 'md' && 'rounded-[8px] px-5 py-2.5 text-sm',
           size === 'lg' && 'rounded-[10px] px-7 py-3.5 text-[15px]',
 
           // Variants
           variant === 'primary' &&
-            'bg-orange text-white hover:not-disabled:-translate-y-px hover:not-disabled:bg-orange-dark hover:not-disabled:shadow-[0_4px_12px_rgba(249,115,22,0.3)] active:not-disabled:bg-orange-dark active:not-disabled:shadow-[0_2px_6px_rgba(249,115,22,0.35)]',
+            'bg-orange text-white hover:not-disabled:bg-orange-dark active:not-disabled:bg-orange-dark',
 
           variant === 'ghost' &&
-            'border border-border bg-transparent text-slate hover:not-disabled:border-orange hover:not-disabled:text-orange active:not-disabled:bg-orange-light',
+            'border border-border bg-white text-slate hover:not-disabled:bg-gray-100 hover:not-disabled:text-navy active:not-disabled:bg-gray-200',
 
           // Full width
           fullWidth && 'w-full',

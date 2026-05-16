@@ -3,32 +3,42 @@
 @theme {
   /* ========== COLORS ========== */
   --color-orange: #F97316;
-  --color-orange-dark: #EA6B0A;
-  --color-orange-light: #FFF4ED;
+  --color-orange-dark: #E15F09;
+  --color-orange-light: #FFF7F1;
 
-  --color-navy: #0F172A;
-  --color-slate: #334155;
-  --color-muted: #64748B;
+  /* Neutral scale */
+  --color-gray-50:  #FAFBFC;
+  --color-gray-100: #F4F6F8;
+  --color-gray-200: #E3E8EE;
+  --color-gray-300: #C1C9D2;
+  --color-gray-500: #697386;
+  --color-gray-700: #3C4257;
+  --color-gray-900: #1A1F36;
 
-  --color-border: #E2E8F0;
-  --color-bg: #F8FAFC;
+  /* Legacy aliases retuned to gray scale */
+  --color-navy:   #1A1F36;
+  --color-slate:  #3C4257;
+  --color-muted:  #697386;
+  --color-border: #E3E8EE;
+  --color-bg:     #FAFBFC;
 
-  --color-green: #16A34A;
-  --color-green-bg: #DCFCE7;
+  --color-green:    #15994A;
+  --color-green-bg: #E6F6EC;
 
   /* ========== TYPOGRAPHY ========== */
   --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
 
   /* ========== RADIUS ========== */
-  --radius-sm: 10px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
   --radius-full: 999px;
 
   /* ========== SHADOWS ========== */
-  --shadow-sm: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.04);
-  --shadow-md: 0 4px 16px rgba(0,0,0,.08);
-  --shadow-lg: 0 12px 40px rgba(0,0,0,.12);
+  --shadow-xs: 0 1px 2px rgba(16,24,40,0.04);
+  --shadow-sm: 0 1px 2px rgba(16,24,40,0.05);
+  --shadow-md: 0 2px 6px rgba(16,24,40,0.06);
+  --shadow-lg: 0 6px 20px rgba(16,24,40,0.08);
 
   /* ========== Z-INDEX ========== */
   --z-sticky: 100;
@@ -81,7 +91,7 @@
   }
 
   html.is-scrolling * {
-    scrollbar-color: rgba(15, 23, 42, 0.28) transparent;
+    scrollbar-color: rgba(26, 31, 54, 0.28) transparent;
   }
 
   ::-webkit-scrollbar {
@@ -105,11 +115,11 @@
   }
 
   html.is-scrolling ::-webkit-scrollbar-thumb {
-    background-color: rgba(15, 23, 42, 0.28);
+    background-color: rgba(26, 31, 54, 0.28);
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(15, 23, 42, 0.45);
+    background-color: rgba(26, 31, 54, 0.45);
   }
 }
 

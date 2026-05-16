@@ -16,7 +16,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
 
           // Default — full bordered field
           variant === 'default' &&
-            'rounded-[10px] border border-border px-4 py-3 focus:border-orange focus:shadow-[0_0_0_3px_rgba(249,115,22,0.15)]',
+            'rounded-[8px] border border-border px-4 py-3 focus:border-orange focus:shadow-[0_0_0_3px_rgba(249,115,22,0.10)]',
 
           // Search — borderless field used inside pill/box containers
           variant === 'search' &&

@@ -20,7 +20,8 @@ export const SectionHeader = ({
 }: SectionHeaderProps) => {
   return (
     <div className={cn('flex flex-col items-center text-center', className)}>
-      <div className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider text-orange">
+      <div className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-gray-700">
+        <span className="h-1.5 w-1.5 rounded-full bg-orange" aria-hidden="true" />
         {tagIcon}
         <span>{tag}</span>
       </div>

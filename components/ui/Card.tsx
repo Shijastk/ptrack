@@ -25,11 +25,11 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
         ref={ref}
         className={cn(
           // Base
-          'rounded-xl transition-all duration-200',
+          'rounded-[10px] transition-all duration-200',
 
           // Variants
           variant === 'default' &&
-            'border border-border bg-white shadow-sm',
+            'border border-border bg-white',
           variant === 'outline' &&
             'border border-border bg-transparent',
           variant === 'ghost' && 'bg-bg',
@@ -42,7 +42,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
 
           // Hover
           hoverable &&
-            'group cursor-pointer hover:border-orange hover:bg-orange hover:shadow-md',
+            'group cursor-pointer hover:border-gray-300 hover:bg-gray-50',
 
           className
         )}

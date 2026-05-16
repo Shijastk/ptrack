@@ -39,14 +39,14 @@ export const PageHero = ({
   return (
     <section
       className={cn(
-        'bg-[linear-gradient(160deg,#FFF4ED_0%,#FFFFFF_50%,#F8FAFC_100%)] px-6 pb-14 pt-24 text-center',
+        'bg-white px-6 pb-14 pt-24 text-center',
         className,
       )}
       aria-label={ariaLabel}
     >
       <div
         className={cn(
-          'mb-6 inline-flex items-center gap-1.5 rounded-full bg-orange-light px-3.5 py-1.5 text-[13px] font-semibold text-orange',
+          'mb-6 inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3.5 py-1.5 text-[13px] font-semibold text-gray-700 ring-1 ring-gray-200/60',
           tagClassName,
         )}
       >

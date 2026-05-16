@@ -137,10 +137,10 @@ export function Select({
         onClick={() => (open ? close() : openMenu())}
         onKeyDown={onTriggerKey}
         className={cn(
-          'flex w-full cursor-pointer items-center justify-between gap-2 rounded-[10px] border-[1.5px] bg-white py-2.5 pl-3.5 pr-3 text-left text-sm font-medium text-navy outline-none transition-all duration-150 active:scale-[0.99]',
+          'flex w-full cursor-pointer items-center justify-between gap-2 rounded-[8px] border bg-white py-2.5 pl-3.5 pr-3 text-left text-sm font-medium text-navy outline-none transition-all duration-150',
           open
-            ? 'border-orange shadow-[0_0_0_3px_rgba(249,115,22,0.12)]'
-            : 'border-border hover:border-slate/40 focus-visible:border-orange focus-visible:shadow-[0_0_0_3px_rgba(249,115,22,0.12)]',
+            ? 'border-orange shadow-[0_0_0_3px_rgba(249,115,22,0.08)]'
+            : 'border-border hover:border-gray-300 focus-visible:border-orange focus-visible:shadow-[0_0_0_3px_rgba(249,115,22,0.08)]',
         )}
       >
         <span className={cn('truncate', !selectedLabel && 'text-muted')}>
@@ -167,7 +167,7 @@ export function Select({
           onKeyDown={onListKey}
           autoFocus
           className={cn(
-            'absolute left-0 right-0 z-50 mt-1.5 max-h-64 overflow-auto rounded-xl border border-border bg-white py-1 shadow-[0_12px_40px_rgba(15,23,42,0.12)] outline-none animate-[fadeIn_0.12s_ease-out]',
+            'absolute left-0 right-0 z-50 mt-1.5 max-h-64 overflow-auto rounded-[10px] border border-border bg-white py-1 shadow-[0_6px_20px_rgba(16,24,40,0.08)] outline-none animate-[fadeIn_0.12s_ease-out]',
             menuClassName,
           )}
         >
@@ -189,7 +189,7 @@ export function Select({
                   selected
                     ? 'bg-orange text-white'
                     : active
-                    ? 'bg-orange-light text-orange'
+                    ? 'bg-gray-100 text-navy'
                     : 'text-navy',
                 )}
               >

@@ -3,7 +3,7 @@
 interface FullPageLoaderProps {
   message?: string
   hint?: string
-  variant?: 'floating' | 'inline'
+  variant?: 'floating' | 'inline' | 'fullscreen'
   className?: string
 }
 
@@ -13,10 +13,33 @@ export const FullPageLoader = ({
   variant = 'floating',
   className = '',
 }: FullPageLoaderProps) => {
+  if (variant === 'fullscreen') {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        className={`fixed inset-0 z-[2000] flex items-center justify-center bg-navy/25 p-4 backdrop-blur-[2px] animate-[fadeIn_0.2s_ease-in-out] ${className}`}
+      >
+        <div className="flex w-full max-w-[340px] flex-col items-center gap-4 rounded-[12px] border border-border bg-white px-7 py-7 text-center shadow-[0_6px_20px_rgba(16,24,40,.08)] animate-[slideUp_0.3s_ease-out]">
+          <div className="flex items-center gap-2" aria-hidden="true">
+            <span className="h-3 w-3 animate-[loaderDot_1s_ease-in-out_infinite] rounded-full bg-orange [animation-delay:-0.32s]" />
+            <span className="h-3 w-3 animate-[loaderDot_1s_ease-in-out_infinite] rounded-full bg-orange [animation-delay:-0.16s]" />
+            <span className="h-3 w-3 animate-[loaderDot_1s_ease-in-out_infinite] rounded-full bg-orange" />
+          </div>
+
+          <div>
+            <p className="text-sm font-extrabold text-navy">{message}</p>
+            {hint && <p className="mt-1 text-xs text-muted">{hint}</p>}
+          </div>
+        </div>
+      </div>
+    )
+  }
+
   const isFloating = variant === 'floating'
 
   const wrapperClass = isFloating
-    ? 'fixed bottom-6 left-1/2 z-[2000] -translate-x-1/2 flex items-center gap-3 rounded-2xl border border-border bg-white px-5 py-3 shadow-[0_12px_40px_rgba(0,0,0,.12)] animate-[fadeIn_0.2s_ease-in-out]'
+    ? 'fixed bottom-6 left-1/2 z-[2000] -translate-x-1/2 flex items-center gap-3 rounded-[12px] border border-border bg-white px-5 py-3 shadow-[0_6px_20px_rgba(16,24,40,.08)] animate-[fadeIn_0.2s_ease-in-out]'
     : 'flex flex-col items-center justify-center gap-4 py-10'
 
   return (

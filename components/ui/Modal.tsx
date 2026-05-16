@@ -46,7 +46,7 @@ export const Modal = ({
 
   return createPortal(
     <div
-      className="fixed inset-0 z-[1000] flex items-center justify-center bg-black/50 p-4 animate-[fadeIn_0.2s_ease-in-out]"
+      className="fixed inset-0 z-[1000] flex items-center justify-center bg-gray-900/40 p-4 animate-[fadeIn_0.2s_ease-in-out]"
       onClick={() => closeOnBackdrop && onClose()}
       role="dialog"
       aria-modal="true"
@@ -55,7 +55,7 @@ export const Modal = ({
       <div
         onClick={(e) => e.stopPropagation()}
         className={cn(
-          'relative w-full rounded-2xl bg-white shadow-lg animate-[slideUp_0.3s_ease-out]',
+          'relative w-full rounded-[12px] bg-white shadow-lg animate-[slideUp_0.3s_ease-out]',
           size === 'sm' && 'max-w-md',
           size === 'md' && 'max-w-xl',
           size === 'lg' && 'max-w-3xl',

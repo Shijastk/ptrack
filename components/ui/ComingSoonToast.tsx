@@ -22,7 +22,7 @@ export const useComingSoonToast = () => {
     <div
       role="status"
       aria-live="polite"
-      className="pointer-events-none fixed bottom-6 left-1/2 z-[9999] -translate-x-1/2 whitespace-nowrap rounded-[10px] bg-navy px-5 py-3 text-[13.5px] font-bold text-white shadow-[0_12px_40px_rgba(0,0,0,.12)]"
+      className="pointer-events-none fixed bottom-6 left-1/2 z-[9999] -translate-x-1/2 whitespace-nowrap rounded-[8px] bg-navy px-5 py-3 text-[13.5px] font-bold text-white shadow-[0_6px_20px_rgba(16,24,40,.08)]"
     >
       Coming soon
     </div>
