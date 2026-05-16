@@ -2,8 +2,7 @@
 
 import Link from 'next/link'
 import { useQuery } from '@tanstack/react-query'
-import { SectionHeader } from '@/components/ui/SectionHeader'
-import { BoxIcon, ArrowRightIcon } from '@/components/ui/Icons'
+import { ArrowRight } from 'lucide-react'
 import { BlogCard } from '@/features/blogs/components/BlogCard'
 import {
   toBlogViewModel,
@@ -42,23 +41,30 @@ export const FromBlog = () => {
 
   return (
     <section
-      className="bg-white px-6 py-20"
+      className="bg-bg px-6 py-24"
       aria-labelledby="from-blog-title"
     >
-      <div className="mx-auto max-w-[1160px]">
-        <SectionHeader
-          tag="From the blog"
-          tagIcon={
-            <BoxIcon
-              width={14}
-              height={14}
-              strokeWidth="2.5"
-              aria-hidden="true"
-            />
-          }
-          title="Shipping insights & tracking tips"
-          subtitle="Practical guides, carrier deep-dives, and the latest from the Parceler team."
-        />
+      <div className="mx-auto max-w-[1100px]">
+        <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+          <div className="max-w-[560px]">
+            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
+              From the blog
+            </div>
+            <h2
+              id="from-blog-title"
+              className="mt-5 text-[32px] font-semibold leading-[1.1] tracking-[-0.025em] text-navy md:text-[40px]"
+            >
+              Shipping insights &amp; tracking tips.
+            </h2>
+          </div>
+          <Link
+            href="/blogs"
+            className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-navy transition-colors hover:text-orange"
+          >
+            See all posts
+            <ArrowRight size={14} strokeWidth={2.5} />
+          </Link>
+        </div>
 
         <div
           className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
@@ -67,16 +73,6 @@ export const FromBlog = () => {
           {blogs.map((blog) => (
             <BlogCard key={blog.id} blog={blog} />
           ))}
-        </div>
-
-        <div className="mt-10 flex justify-center">
-          <Link
-            href="/blogs"
-            className="inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate"
-          >
-            See all posts
-            <ArrowRightIcon width={16} height={16} strokeWidth="2.5" />
-          </Link>
         </div>
       </div>
     </section>

@@ -1,53 +1,63 @@
 import { steps } from '@/shared/data/steps'
-import { SectionHeader } from '@/components/ui/SectionHeader'
-import { StarIcon } from '@/components/ui/Icons'
 
 export const HowItWorks = () => {
   return (
     <section
-      className="bg-bg px-6 py-20"
+      className="relative overflow-hidden bg-white px-6 py-24"
       id="how-it-works"
       aria-labelledby="how-title"
-      data-reveal="up"
     >
-      <div className="mx-auto max-w-[1160px]">
-        <SectionHeader
-          tag="Simple Process"
-          tagIcon={<StarIcon width={14} height={14} />}
-          title="How Parceler Works"
-          subtitle="Track any shipment in three simple steps — no account required for quick lookups."
-        />
+      <div className="mx-auto max-w-[1100px]">
+        <div className="mx-auto max-w-[720px] text-center">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
+            How it works
+          </div>
+          <h2
+            id="how-title"
+            className="mt-5 text-[32px] font-semibold leading-[1.1] tracking-[-0.025em] text-navy md:text-[44px]"
+          >
+            From tracking number to live status
+            <br />
+            <span className="text-muted">in three steps.</span>
+          </h2>
+        </div>
 
-        <div
-          className="mt-14 grid grid-cols-1 gap-7 md:grid-cols-3"
+        <ol
+          className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3"
           role="list"
         >
-          {steps.map((step) => (
-            <article
+          {steps.map((step, i) => (
+            <li
               key={step.id}
-              className="rounded-[20px] border border-border bg-[#F7F7F7] p-8"
-              role="listitem"
+              className="group relative overflow-hidden rounded-[14px] bg-white p-7 transition-all duration-300 hover:border-orange/30"
             >
-              <div className="flex items-center justify-between">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl">
-                  <span className="block h-6 w-6 text-orange [&_svg]:h-6 [&_svg]:w-6">
-                    {step.icon}
-                  </span>
-                </div>
-                <div className="flex h-11 w-11 items-center justify-center rounded-full text-lg font-medium text-orange">
-                  {/* {step.id} */}
-                </div>
+              <span
+                aria-hidden
+                className="pointer-events-none absolute right-5 top-5 select-none text-[88px] font-bold leading-none text-gray-100 transition-colors duration-300 group-hover:text-orange-light"
+              >
+                {String(i + 1).padStart(2, '0')}
+              </span>
+
+              {/* <div className="relative flex h-12 w-12 items-center justify-center rounded-xl bg-orange-light text-orange transition-colors duration-300  [&_svg]:h-[22px] [&_svg]:w-[22px]">
+                {step.icon}
+              </div> */}
+
+              <div className="relative mt-7 flex items-center gap-2">
+                <span className="h-px w-6 bg-orange" />
+                {/* <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-orange">
+                  Step {String(i + 1).padStart(2, '0')}
+                </span> */}
               </div>
 
-              <h3 className="mb-2.5 mt-5 text-lg font-bold text-navy">
+              <h3 className="relative mt-3 text-[18px] font-semibold tracking-tight text-navy">
                 {step.title}
               </h3>
-              <p className="text-sm leading-relaxed text-muted">
+              <p className="relative mt-2 text-[14px] leading-relaxed text-muted">
                 {step.description}
               </p>
-            </article>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   )

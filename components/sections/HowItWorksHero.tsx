@@ -1,15 +1,27 @@
-import { StarIcon } from '@/components/ui/Icons'
-import { PageHero } from '@/components/ui/PageHero'
-
 export const HowItWorksHero = () => {
   return (
-    <PageHero
-      ariaLabel="How Parceler works overview"
-      tag="Simple Process"
-      tagIcon={<StarIcon className="h-3.5 w-3.5" aria-hidden="true" />}
-      title="Track Any Shipment in"
-      titleAccent="Three Simple Steps"
-      description="No account needed for quick lookups. Paste a tracking number, pick the carrier, and watch your package move in real time across 3,200+ couriers worldwide."
-    />
+    <section
+      className="relative overflow-hidden bg-white"
+      aria-label="How Parceler works overview"
+    >
+      <div className="relative mx-auto max-w-[1100px] px-6 pb-20 pt-24 text-center md:pt-28">
+        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
+          <span className="h-1.5 w-1.5 rounded-full bg-orange" />
+          Simple process
+        </div>
+
+        <h1 className="mx-auto mt-6 max-w-[820px] text-balance text-[42px] font-semibold leading-[1.04] tracking-[-0.035em] text-navy md:text-[64px]">
+          Track any shipment in
+          <br />
+          <span className="text-orange">three simple steps.</span>
+        </h1>
+
+        <p className="mx-auto mt-6 max-w-[600px] text-pretty text-[16px] leading-[1.55] text-muted md:text-[17px]">
+          No account needed for quick lookups. Paste a tracking number, pick the
+          carrier, and watch your package move in real time across 3,200+
+          couriers worldwide.
+        </p>
+      </div>
+    </section>
   )
 }

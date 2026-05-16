@@ -18,21 +18,17 @@ export const OrderTracking = () => {
           subtitle='No more "Where is my order?" anxiety. Track your purchases from major online marketplaces directly through Parceler and get real-time delivery updates.'
         />
 
-        <div
-          className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
+        <ul
+          className="mt-12 grid grid-cols-1 gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3"
           role="list"
         >
           {orderPlatforms.map((platform) => (
-            <article
-              key={platform.id}
-              className="rounded-[20px] border border-border bg-[#F7F7F7] p-6"
-              role="listitem"
-            >
-              <div className="mb-3.5 flex items-center gap-3.5">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl">
-                  {platform.logo}
-                </div>
-                <h3 className="text-[15px] font-bold leading-snug">
+            <li key={platform.id} className="flex items-start gap-4">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-[8px]">
+                {platform.logo}
+              </div>
+              <div>
+                <h3 className="text-[15px] font-semibold leading-snug">
                   <a
                     href={platform.url}
                     className="text-navy transition-colors hover:text-orange"
@@ -40,13 +36,13 @@ export const OrderTracking = () => {
                     {platform.name}
                   </a>
                 </h3>
+                <p className="mt-1.5 text-[13px] leading-[1.65] text-muted">
+                  {platform.description}
+                </p>
               </div>
-              <p className="text-[13px] leading-[1.7] text-muted">
-                {platform.description}
-              </p>
-            </article>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   )

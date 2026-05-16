@@ -2,63 +2,59 @@
 
 import { useState } from 'react'
 import { faqItems } from '@/shared/data/faq'
-import { SectionHeader } from '@/components/ui/SectionHeader'
 import { cn } from '@/shared/utils/cn'
-import { HelpCircleIcon, PlusIcon } from '@/components/ui/Icons'
+import { Plus } from 'lucide-react'
 
 export const FAQ = () => {
   const [openItems, setOpenItems] = useState<string[]>([])
 
   const toggleItem = (id: string) => {
     setOpenItems((prev) =>
-      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id],
     )
   }
 
   return (
     <section
-      className="py-20 px-6"
+      className="bg-white px-6 py-24"
       id="faq"
       aria-labelledby="faq-title"
-      data-reveal="up"
     >
-      <div className="max-w-[740px] mx-auto">
+      <div className="mx-auto max-w-[820px]">
+        <div className="text-center">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
+            FAQ
+          </div>
+          <h2
+            id="faq-title"
+            className="mt-5 text-[32px] font-semibold leading-[1.1] tracking-[-0.025em] text-navy md:text-[44px]"
+          >
+            Common questions,
+            <br />
+            <span className="text-muted">plain answers.</span>
+          </h2>
+        </div>
 
-        <SectionHeader
-          tag="FAQ"
-          tagIcon={<HelpCircleIcon className="w-3.5 h-3.5" strokeWidth="2.5" />}
-          title="Frequently Asked Questions"
-        />
-
-        {/* LIST */}
-        <div className="mt-10 flex flex-col gap-3">
+        <div className="mt-14 divide-y divide-border border-y border-border">
           {faqItems.map((item) => {
             const isOpen = openItems.includes(item.id)
-
             return (
-              <div
-                key={item.id}
-                className={cn(
-                  'overflow-hidden rounded-xl border border-border transition-colors',
-                  isOpen ? 'bg-bg' : 'bg-white',
-                )}
-              >
+              <div key={item.id}>
                 <button
                   onClick={() => toggleItem(item.id)}
                   aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-navy transition hover:bg-bg active:bg-orange-light"
+                  className="flex w-full items-center justify-between gap-6 py-5 text-left text-[15.5px] font-semibold text-navy transition-colors hover:bg-bg"
                 >
                   <span>{item.question}</span>
-
-                  <PlusIcon
+                  <Plus
+                    size={16}
+                    strokeWidth={2}
                     className={cn(
-                      'h-4 w-4 shrink-0 text-muted transition-transform duration-200',
+                      'shrink-0 text-muted transition-transform duration-200',
                       isOpen && 'rotate-45 text-orange',
                     )}
-                    strokeWidth="2.5"
                   />
                 </button>
-
                 <div
                   className="grid transition-[grid-template-rows,opacity] duration-300 ease-out"
                   style={{
@@ -68,7 +64,7 @@ export const FAQ = () => {
                   aria-hidden={!isOpen}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-6 pb-5 text-sm leading-7 text-muted">
+                    <p className="pb-5 pr-10 text-[14px] leading-7 text-muted">
                       {item.answer}
                     </p>
                   </div>
@@ -76,6 +72,17 @@ export const FAQ = () => {
               </div>
             )
           })}
+        </div>
+
+        <div className="mt-10 text-center text-[14px] text-muted">
+          Still stuck?{' '}
+          <a
+            href="mailto:support@parcelerapp.com"
+            className="font-semibold text-navy underline decoration-orange underline-offset-4 hover:text-orange"
+          >
+            Email support
+          </a>
+          .
         </div>
       </div>
     </section>
