@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/Button'
 import { navigationLinks } from '@/shared/data/navigation'
 import { MobileMenu } from './MobileMenu'
 import { cn } from '@/shared/utils/cn'
-import { CheckCircleIcon } from '@/components/ui/Icons'
+import { Download } from 'lucide-react'
 import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
 
 const isLinkActive = (href: string, pathname: string) => {
@@ -87,10 +87,9 @@ export const Navbar = () => {
               onClick={showComingSoon}
               className="max-[1024px]:gap-1.5 max-[1024px]:rounded-[6px] max-[1024px]:px-3 max-[1024px]:py-1.5 max-[1024px]:text-xs"
             >
-              <CheckCircleIcon
-                width={16}
-                height={16}
-                strokeWidth="2.5"
+              <Download
+                size={16}
+                strokeWidth={2.5}
                 className="max-[1024px]:h-3.5 max-[1024px]:w-3.5"
               />
               Download App
