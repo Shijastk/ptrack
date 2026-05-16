@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import { Hero } from '@/components/sections/Hero'
+import { Coverage } from '@/components/sections/Coverage'
 import { HowItWorks } from '@/components/sections/HowItWorks'
 import { Features } from '@/components/sections/Features'
 import { Carriers } from '@/components/sections/Carriers'
@@ -9,6 +10,7 @@ import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
 import { AppDownload } from '@/components/sections/AppDownload'
 import { FromBlog } from '@/components/sections/FromBlog'
+import { FAQ } from '@/components/sections/FAQ'
 import { CarrierModal } from '@/components/sections/CarrierModal'
 import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import {
@@ -59,6 +61,7 @@ export default function Home() {
   const handleTrack = async () => {
     if (!selectedCarrier) return
     setError(null)
+    setIsModalOpen(false)
     const result = await submit({
       trackingNumber,
       carrierSlug: selectedCarrier.id,
@@ -67,19 +70,22 @@ export default function Home() {
       setIsNavigating(true)
       return
     }
+    setIsModalOpen(true)
     setError(result.message)
   }
 
   return (
     <>
       <Hero onTrackClick={openModal} />
-      <HowItWorks />
+      <Coverage />
       <Features />
+      <HowItWorks />
       <Carriers />
       <CarrierTracking />
       <OrderTracking />
-      <FromBlog />
       <AppDownload />
+      <FromBlog />
+      <FAQ />
 
       <CarrierModal
         isOpen={isModalOpen}
@@ -105,7 +111,12 @@ export default function Home() {
 
       {(isSubmitting || isNavigating) && (
         <FullPageLoader
-          message="Loading your parcel…"
+          variant="fullscreen"
+          message={
+            selectedCarrier
+              ? `Connecting to ${selectedCarrier.name}…`
+              : 'Loading your parcel…'
+          }
           hint={
             trackingNumber
               ? `Registering ${trackingNumber} with our carriers.`

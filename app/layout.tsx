@@ -39,7 +39,6 @@ export default function RootLayout({
           <DeviceBootstrap />
           <Navbar />
           <main className="flex-1">{children}</main>
-          <FAQ />
           <Footer />
           <PendingImportModal />
         </QueryProvider>
