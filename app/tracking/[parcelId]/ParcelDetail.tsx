@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useMemo, useState } from 'react'
 import { CarrierModal } from '@/components/sections/CarrierModal'
+import { FullPageLoader } from '@/components/ui/FullPageLoader'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
 import { Logo } from '@/components/ui/Logo'
@@ -64,6 +65,7 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
   const trackingFlow = useTrackingFlow()
 
   const [navTracking, setNavTracking] = useState('')
+  const [isNavigatingToParcel, setIsNavigatingToParcel] = useState(false)
   const [isCarrierModalOpen, setIsCarrierModalOpen] = useState(false)
   const [carrierModalMode, setCarrierModalMode] = useState<
     'nav-search' | 'change-carrier'
@@ -139,12 +141,16 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
       return
     }
 
+    closeCarrierModal()
     const result = await trackingFlow.submit({
       trackingNumber: navTracking,
       carrierSlug: selectedCarrier.id,
     })
-    closeCarrierModal()
-    if (!result.ok) showToast(result.message)
+    if (result.ok) {
+      setIsNavigatingToParcel(true)
+      return
+    }
+    showToast(result.message)
   }
 
   const copyShareUrl = async () => {
@@ -472,6 +478,23 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
           carrierModalMode === 'change-carrier' ? 'Update carrier' : 'Track Now'
         }
       />
+
+      {(trackingFlow.isSubmitting || isNavigatingToParcel) &&
+        carrierModalMode === 'nav-search' && (
+          <FullPageLoader
+            variant="fullscreen"
+            message={
+              selectedCarrier
+                ? `Connecting to ${selectedCarrier.name}…`
+                : 'Loading your parcel…'
+            }
+            hint={
+              navTracking
+                ? `Registering ${navTracking} with our carriers.`
+                : undefined
+            }
+          />
+        )}
     </div>
   )
 }
