@@ -122,7 +122,7 @@ export const Coverage = () => {
         </div>
 
         {/* Stats */}
-        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/[0.08] pt-10 md:grid-cols-4">
+        <div className="mt-12 grid grid-cols-2 text-center gap-x-6 gap-y-8 border-t border-white/[0.08] pt-10 md:grid-cols-4">
           {[
             { v: '3,200+', l: 'Carriers' },
             { v: '250+', l: 'Countries' },
