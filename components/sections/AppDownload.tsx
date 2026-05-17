@@ -1,6 +1,7 @@
 'use client'
 
 import { Fragment } from 'react'
+import Image from 'next/image'
 import {
   Apple,
   ArrowRight,
@@ -15,6 +16,7 @@ import {
 } from 'lucide-react'
 import { FaApple } from "react-icons/fa6";
 import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
+import { BrandLogo } from '@/shared/utils/brandLogo'
 
 export const AppDownload = () => {
   const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
@@ -161,7 +163,7 @@ function PhoneMockup() {
           </div>
 
           {/* Cards */}
-          <div className="px-3.5 mt-3 flex flex-col gap-2.5">
+          <div className="px-3.5 mt-3 flex flex-col divide-y divide-border">
             <ShipmentCard
               carrier="DHL"
               title="iPhone 17 Pro"
@@ -218,9 +220,13 @@ function PhoneMockup() {
       {/* Floating push notification */}
       <div className="absolute -left-10 top-28 w-[240px] rounded-2xl bg-white border border-border shadow-[0_20px_50px_-15px_rgba(0,0,0,0.45)] p-3 hidden xl:block">
         <div className="flex items-center gap-2">
-          <span className="w-6 h-6 rounded-md bg-orange text-white text-[10px] font-bold flex items-center justify-center">
-            P
-          </span>
+          <Image
+            src="/logo.png"
+            alt="Parceler"
+            width={24}
+            height={24}
+            className="w-6 h-6 rounded-xs"
+          />
           <span className="text-[10px] font-semibold text-navy">Parceler</span>
           <span className="ml-auto text-[9px] text-gray-300">now</span>
         </div>
@@ -263,7 +269,7 @@ function ShipmentCard({
   progressColor: 'orange' | 'green'
 }) {
   return (
-    <div className="rounded-2xl border border-border bg-white p-3">
+    <div className="bg-white py-3">
       <div className="flex items-start gap-2.5">
         <CarrierLogo carrier={carrier} />
         <div className="flex-1 min-w-0">
@@ -361,7 +367,7 @@ function ProgressDots({
             )}
             {i < steps - 1 && (
               <div
-                className={`flex-1 h-[2px] ${
+                className={`flex-1 mx-0.5 h-[2px] ${
                   lineCompleted ? filledBg : 'bg-gray-200'
                 }`}
               />
@@ -374,23 +380,10 @@ function ProgressDots({
 }
 
 function CarrierLogo({ carrier }: { carrier: 'DHL' | 'FedEx' }) {
-  if (carrier === 'DHL') {
-    return (
-      <div className="w-9 h-9 rounded-md border-[1.5px] border-[#0070C0] p-0.5 shrink-0">
-        <div className="w-full h-full rounded-full bg-[#FFCC00] flex items-center justify-center">
-          <span className="text-[7px] font-black text-[#D40511] tracking-tight italic">
-            DHL
-          </span>
-        </div>
-      </div>
-    )
-  }
+  const domain = carrier === 'DHL' ? 'dhl.com' : 'fedex.com'
   return (
-    <div className="w-9 h-9 rounded-full bg-[#4D148C] flex items-center justify-center shrink-0">
-      <span className="text-[8px] font-black leading-none tracking-tight">
-        <span className="text-white">Fed</span>
-        <span className="text-[#FF6600]">Ex</span>
-      </span>
+    <div className="w-9 h-9 rounded-md overflow-hidden bg-white ring-1 ring-border shrink-0 flex items-center justify-center">
+      <BrandLogo domain={domain} name={carrier} size={72} />
     </div>
   )
 }
