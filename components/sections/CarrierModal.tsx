@@ -8,6 +8,7 @@ import { cn } from '@/shared/utils/cn'
 import {
   CheckIcon,
   CloseIcon,
+  LightningIcon,
   SearchIcon,
   SearchOffIcon,
 } from '@/components/ui/Icons'
@@ -21,6 +22,8 @@ interface CarrierModalProps {
   onSelectCarrier: (carrier: Carrier | null) => void
   onSearchChange: (query: string) => void
   filteredCarriers: Carrier[]
+  /** Carriers auto-detected from the tracking-number format. */
+  detectedCarriers?: Carrier[]
   onTrack: () => void
   isTracking?: boolean
   trackLabel?: string
@@ -35,6 +38,7 @@ export const CarrierModal = ({
   onSelectCarrier,
   onSearchChange,
   filteredCarriers,
+  detectedCarriers = [],
   onTrack,
   isTracking = false,
   trackLabel = 'Track Now',
@@ -103,15 +107,25 @@ export const CarrierModal = ({
     }
   }, [isOpen, onClose])
 
+  const isSearching = searchQuery.trim().length > 0
+
   const visibleCarriers = useMemo(
     () => filteredCarriers.slice(0, visibleCount),
     [filteredCarriers, visibleCount],
+  )
+
+  // When the detected section is shown (no active search), keep those carriers
+  // out of the list below so they aren't listed twice.
+  const detectedIds = useMemo(
+    () => new Set(detectedCarriers.map((c) => c.id)),
+    [detectedCarriers],
   )
 
   const groupedCarriers = useMemo(
     () =>
       visibleCarriers.reduce(
         (groups, carrier) => {
+          if (!isSearching && detectedIds.has(carrier.id)) return groups
           const category = carrierCategories[carrier.category]
           if (!groups[category]) groups[category] = []
           groups[category].push(carrier)
@@ -119,12 +133,12 @@ export const CarrierModal = ({
         },
         {} as Record<string, Carrier[]>,
       ),
-    [visibleCarriers],
+    [visibleCarriers, isSearching, detectedIds],
   )
 
   const hasMore = visibleCount < filteredCarriers.length
-  const isSearching = searchQuery.trim().length > 0
   const hasResults = filteredCarriers.length > 0
+  const showDetected = !isSearching && detectedCarriers.length > 0
 
   if (!isOpen) return null
 
@@ -228,6 +242,71 @@ export const CarrierModal = ({
           className="min-h-0 flex-1 overflow-y-auto px-6 pb-4 sm:px-7"
         >
           <div>
+            {showDetected && (
+              <div className="mb-1 mt-4 rounded-xl border-[1.5px] border-orange/35 bg-orange-light/40 p-3 first:mt-0">
+                <div className="mb-2 flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.14em] text-orange">
+                  <LightningIcon width={13} height={13} />
+                  {detectedCarriers.length === 1
+                    ? 'Detected from tracking number'
+                    : 'Likely matches for this tracking number'}
+                </div>
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  {detectedCarriers.map((carrier) => {
+                    const isSelected = selectedCarrier?.id === carrier.id
+                    return (
+                      <button
+                        key={`detected-${carrier.id}`}
+                        onClick={() => onSelectCarrier(carrier)}
+                        aria-pressed={isSelected}
+                        className={cn(
+                          'group relative flex items-center gap-3 rounded-xl border-[1.5px] bg-white p-2.5 pr-9 text-left transition-all duration-150',
+                          'hover:shadow-sm active:scale-[0.985]',
+                          isSelected
+                            ? 'border-orange shadow-[0_0_0_3px_rgba(249,115,22,0.14)]'
+                            : 'border-orange/40 hover:border-orange',
+                        )}
+                      >
+                        <div
+                          className={cn(
+                            'flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-border/60 bg-white [&_svg]:h-full [&_svg]:w-full',
+                            isSelected && 'border-orange/30',
+                          )}
+                        >
+                          {carrier.logo || (
+                            <div className="flex h-full w-full items-center justify-center bg-orange-light text-[13px] font-extrabold text-orange">
+                              {carrier.name.charAt(0)}
+                            </div>
+                          )}
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="truncate text-[13.5px] font-semibold leading-tight text-navy">
+                            {carrier.name}
+                          </div>
+                          {carrier.country && (
+                            <div className="mt-0.5 truncate text-[11.5px] text-muted">
+                              {carrier.country}
+                            </div>
+                          )}
+                        </div>
+                        <span
+                          className={cn(
+                            'absolute right-2.5 top-1/2 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full border-[1.5px] transition-all duration-150',
+                            isSelected
+                              ? 'border-orange bg-orange text-white'
+                              : 'border-border bg-white text-transparent group-hover:border-orange/50',
+                          )}
+                          aria-hidden="true"
+                        >
+                          {isSelected && (
+                            <CheckIcon width={11} height={11} strokeWidth="3" />
+                          )}
+                        </span>
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
             {Object.entries(groupedCarriers).map(([category, carriers]) => (
               <div key={category}>
                 <div className="sticky top-0 z-10 -mx-6 mb-2 mt-4 bg-white/95 px-6 py-1.5 text-[10.5px] font-bold uppercase tracking-[0.14em] text-muted backdrop-blur first:mt-0 sm:-mx-7 sm:px-7">

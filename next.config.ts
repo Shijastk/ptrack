@@ -16,6 +16,15 @@ const nextConfig: NextConfig = {
     contentDispositionType: "attachment",
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
+  async redirects() {
+    return [
+      {
+        source: "/tools/tracking-number-checker",
+        destination: "/tools/tracking-number-format-detector",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

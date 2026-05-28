@@ -2,9 +2,9 @@
 
 import { useMemo, useState } from 'react'
 import { Hero } from '@/components/sections/Hero'
-import { Coverage } from '@/components/sections/Coverage'
 import { HowItWorks } from '@/components/sections/HowItWorks'
 import { Features } from '@/components/sections/Features'
+import { FeatureShowcase } from '@/components/sections/FeatureShowcase'
 import { Carriers } from '@/components/sections/Carriers'
 import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
@@ -23,6 +23,7 @@ import {
   matchHaystack,
   tokenizeQuery,
 } from '@/features/carriers/utils/matchCarrier'
+import { detectCarriersFromTracking } from '@/features/carriers/utils/detectCarriers'
 import { useTrackingFlow } from '@/features/tracking/utils/flow'
 
 export default function Home() {
@@ -48,9 +49,17 @@ export default function Home() {
     return matches
   }, [searchQuery])
 
+  // Carriers whose tracking-number format matches what the user typed. When
+  // exactly one carrier matches we treat it as confident and pre-select it.
+  const detectedCarriers = useMemo(
+    () => detectCarriersFromTracking(trackingNumber),
+    [trackingNumber],
+  )
+
   const openModal = (value: string) => {
+    const detected = detectCarriersFromTracking(value)
     setTrackingNumber(value)
-    setSelectedCarrier(null)
+    setSelectedCarrier(detected.length === 1 ? detected[0] : null)
     setSearchQuery('')
     setError(null)
     setIsModalOpen(true)
@@ -77,7 +86,7 @@ export default function Home() {
   return (
     <>
       <Hero onTrackClick={openModal} />
-      <Coverage />
+      <FeatureShowcase />
       <Features />
       <HowItWorks />
       <Carriers />
@@ -96,6 +105,7 @@ export default function Home() {
         onSelectCarrier={setSelectedCarrier}
         onSearchChange={setSearchQuery}
         filteredCarriers={filteredCarriers}
+        detectedCarriers={detectedCarriers}
         onTrack={handleTrack}
         isTracking={isSubmitting || isNavigating}
       />

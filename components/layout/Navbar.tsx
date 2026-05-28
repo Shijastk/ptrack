@@ -23,6 +23,14 @@ export const Navbar = () => {
   const { trigger: showComingSoon, ToastEl } = useComingSoonToast()
   const menuRef = useRef<HTMLDivElement>(null)
   const toggleRef = useRef<HTMLButtonElement>(null)
+  const [isScrolled, setIsScrolled] = useState(false)
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 8)
+    handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
 
   useEffect(() => {
     if (!isMobileMenuOpen) return
@@ -44,11 +52,22 @@ export const Navbar = () => {
   return (
     <>
       <nav
-        className="sticky top-0 z-1000 border-b border-border bg-white/92 backdrop-blur-[12px]"
+        className={cn(
+          'sticky top-0 z-1000 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]',
+          isScrolled
+            ? 'px-4 pt-3 max-[600px]:px-2.5 max-[600px]:pt-2'
+            : 'bg-white/92 backdrop-blur-[12px]',
+        )}
         role="navigation"
         aria-label="Main navigation"
       >
-        <div className="mx-auto flex h-16 max-w-[1160px] items-center justify-between gap-6 px-6 max-[600px]:px-4">
+        <div
+          className={cn(
+            'mx-auto flex h-16 max-w-[1160px] items-center justify-between gap-6 px-6 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] max-[600px]:px-4',
+            isScrolled &&
+              'rounded-[8px] bg-white/92 px-4 shadow-[0_8px_24px_rgba(15,23,42,0.08)] backdrop-blur-[12px] max-[600px]:px-3',
+          )}
+        >
           <Logo />
 
           <ul

@@ -18,11 +18,20 @@ export const footerColumns = [
   //   ],
   // },
   {
+    title: 'Tools',
+    links: [
+      { href: '/tools/tracking-number-format-detector', label: 'Tracking Number Detector' },
+      { href: '/tools/transit-time-estimator', label: 'Transit Estimator' },
+      { href: '/tools/holiday-shipping-deadline-calculator', label: 'Shipping Deadlines' },
+      { href: '/tools', label: 'All tools' },
+    ],
+  },
+  {
     title: 'Legal',
     links: [
       { href: '/privacy-policy', label: 'Privacy Policy' },
       { href: '/terms-of-service', label: 'Terms of Service' },
-      // { href: '#', label: 'Cookie Policy' }, 
+      // { href: '#', label: 'Cookie Policy' },
     ],
   },
 ]

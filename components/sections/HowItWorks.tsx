@@ -1,3 +1,4 @@
+import { Check } from 'lucide-react'
 import { steps } from '@/shared/data/steps'
 
 export const HowItWorks = () => {
@@ -8,7 +9,7 @@ export const HowItWorks = () => {
       aria-labelledby="how-title"
     >
       <div className="mx-auto max-w-[1100px]">
-        <div className="mx-auto max-w-[720px] text-center">
+        <div className="mx-auto max-w-[760px] text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
             How it works
           </div>
@@ -16,47 +17,51 @@ export const HowItWorks = () => {
             id="how-title"
             className="mt-5 text-[32px] font-semibold leading-[1.1] tracking-[-0.025em] text-navy md:text-[44px]"
           >
-            From tracking number to live status
-            <br />
-            <span className="text-muted">in three steps.</span>
+            What&rsquo;s your order status?
           </h2>
         </div>
 
         <ol
-          className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3"
+          className="relative mt-16 grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-6"
           role="list"
         >
-          {steps.map((step, i) => (
-            <li
-              key={step.id}
-              className="group relative overflow-hidden rounded-[14px] bg-white p-7 transition-all duration-300 hover:border-orange/30"
-            >
-              <span
-                aria-hidden
-                className="pointer-events-none absolute right-5 top-5 select-none text-[88px] font-bold leading-none text-gray-100 transition-colors duration-300 group-hover:text-orange-light"
+          {steps.map((step, i) => {
+            const isLast = i === steps.length - 1
+            return (
+              <li
+                key={step.id}
+                className="relative flex flex-col items-center px-2 text-center"
               >
-                {String(i + 1).padStart(2, '0')}
-              </span>
+                <div className="relative flex w-full items-center justify-center">
+                  {i !== 0 && (
+                    <span
+                      aria-hidden
+                      className="absolute right-1/2 top-1/2 mr-12 hidden h-px w-[calc(50%-3rem)] -translate-y-1/2 border-t border-dashed border-gray-300 md:block"
+                    />
+                  )}
+                  {!isLast && (
+                    <span
+                      aria-hidden
+                      className="absolute left-1/2 top-1/2 ml-12 hidden h-px w-[calc(50%-3rem)] -translate-y-1/2 border-t border-dashed border-gray-300 md:block"
+                    />
+                  )}
+                  <div className="relative z-10 flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-orange-light text-orange [&_svg]:h-9 [&_svg]:w-9">
+                    {step.icon}
+                    <span className="absolute -right-1 -top-1 flex h-6 w-6 items-center justify-center rounded-full bg-orange ring-4 ring-white">
+                      <Check className="h-3.5 w-3.5 text-white" strokeWidth={3} />
+                    </span>
+                  </div>
+                </div>
 
-              {/* <div className="relative flex h-12 w-12 items-center justify-center rounded-xl bg-orange-light text-orange transition-colors duration-300  [&_svg]:h-[22px] [&_svg]:w-[22px]">
-                {step.icon}
-              </div> */}
-
-              <div className="relative mt-7 flex items-center gap-2">
-                <span className="h-px w-6 bg-orange" />
-                {/* <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-orange">
-                  Step {String(i + 1).padStart(2, '0')}
-                </span> */}
-              </div>
-
-              <h3 className="relative mt-3 text-[18px] font-semibold tracking-tight text-navy">
-                {step.title}
-              </h3>
-              <p className="relative mt-2 text-[14px] leading-relaxed text-muted">
-                {step.description}
-              </p>
-            </li>
-          ))}
+                <h3 className="mt-6 text-[20px] font-semibold tracking-tight text-navy">
+                  {step.title}
+                </h3>
+                <p className="mt-2 max-w-[260px] text-[14px] leading-relaxed text-muted">
+                  {step.description}
+                </p>
+              </li>
+            )
+          })}
         </ol>
       </div>
     </section>

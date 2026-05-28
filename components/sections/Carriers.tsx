@@ -8,11 +8,11 @@ const CarrierItem = ({
 }: {
   carrier: (typeof popularCarriers)[0]
 }) => (
-  <div className="flex shrink-0 items-center gap-2.5 whitespace-nowrap px-6 py-2">
-    <div className="flex h-7 w-[44px] shrink-0 items-center justify-center opacity-80 [&_svg]:h-full [&_svg]:w-full">
+  <div className="flex shrink-0 items-center gap-3.5 whitespace-nowrap px-8 py-3">
+    <div className="flex h-11 w-[68px] shrink-0 items-center justify-center opacity-90 [&_svg]:h-full [&_svg]:w-full">
       {carrier.logo}
     </div>
-    <span className="text-[13px] font-semibold leading-tight text-slate">
+    <span className="text-[15px] font-semibold leading-tight text-slate">
       {carrier.name}
     </span>
   </div>
@@ -21,7 +21,7 @@ const CarrierItem = ({
 export const Carriers = () => {
   return (
     <section
-      className="border-y border-border bg-white px-0 py-10"
+      className="border-y border-border bg-white px-0 py-16"
       id="carriers"
       data-reveal="fade"
     >
@@ -35,7 +35,7 @@ export const Carriers = () => {
         </div>
 
         <div className="flex flex-col gap-2 overflow-hidden">
-          <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent_0%,black_10%,black_90%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_10%,black_90%,transparent_100%)] hover:[&>div]:[animation-play-state:paused]">
+          <div className="overflow-hidden hover:[&>div]:[animation-play-state:paused]">
             <div className="flex w-max animate-[marquee-ltr_32s_linear_infinite]">
               {[...row1, ...row1, ...row1].map((c, i) => (
                 <CarrierItem key={`r1-${i}`} carrier={c} />
