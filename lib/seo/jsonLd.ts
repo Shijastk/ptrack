@@ -1,4 +1,48 @@
-import { SITE_NAME, SITE_URL } from '@/lib/constants'
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/constants'
+
+export const organizationLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE_NAME,
+  url: SITE_URL,
+  logo: `${SITE_URL}/logo.png`,
+}
+
+export const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  url: SITE_URL,
+  description: SITE_DESCRIPTION,
+}
+
+export function webPageLd(input: {
+  name: string
+  description: string
+  path: string
+  type?: 'WebPage' | 'AboutPage' | 'ContactPage'
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': input.type ?? 'WebPage',
+    name: input.name,
+    description: input.description,
+    url: `${SITE_URL}${input.path}`,
+    isPartOf: {
+      '@type': 'WebSite',
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}/logo.png`,
+      },
+    },
+  }
+}
 
 export function breadcrumbLd(items: Array<{ name: string; path?: string }>) {
   return {

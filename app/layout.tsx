@@ -1,15 +1,18 @@
-import type { Metadata } from 'next'
+import type { Viewport } from 'next'
 import { Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
 import { ScrollbarVisibility } from '@/components/layout/ScrollbarVisibility'
 import { RevealOnScroll } from '@/components/layout/RevealOnScroll'
+import { WebVitals } from '@/components/layout/WebVitals'
+import { JsonLd } from '@/components/seo/JsonLd'
 import { FAQ } from '@/components/sections/FAQ'
 import { QueryProvider } from '@/shared/query/QueryProvider'
 import { DeviceBootstrap } from '@/shared/bootstrap/DeviceBootstrap'
 import { PendingImportModal } from '@/shared/bootstrap/PendingImportModal'
-import { SITE_URL } from '@/lib/constants'
+import { rootMetadata } from '@/lib/seo/metadata'
+import { organizationLd, websiteLd } from '@/lib/seo/jsonLd'
 import Script from 'next/script'
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -18,13 +21,12 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: 'swap',
 })
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
-  title: 'Parceler',
-  description: 'Track your parcels in real time.',
-  verification: process.env.GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
-    : undefined,
+export const metadata = rootMetadata
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#ffffff',
 }
 
 export default function RootLayout({
@@ -38,12 +40,23 @@ export default function RootLayout({
       className={`${plusJakarta.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-lg focus:bg-navy focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        >
+          Skip to main content
+        </a>
+        <JsonLd data={organizationLd} />
+        <JsonLd data={websiteLd} />
+        {process.env.NODE_ENV !== 'production' && <WebVitals />}
         <QueryProvider>
           <ScrollbarVisibility />
           <RevealOnScroll />
           <DeviceBootstrap />
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <main id="main" className="flex-1">
+            {children}
+          </main>
           <Footer />
           <PendingImportModal />
         </QueryProvider>
