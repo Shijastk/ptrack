@@ -1,15 +1,19 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PageHero } from '@/components/ui/PageHero'
 import { ContactForm } from '@/components/contact/ContactForm'
 import { MessageCircleIcon, CheckIcon } from '@/components/ui/Icons'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { buildPageMetadata } from '@/lib/seo/metadata'
+import { breadcrumbLd, faqPageLd, webPageLd } from '@/lib/seo/jsonLd'
 
-export const metadata: Metadata = {
-  title: 'Contact Us — Parceler',
-  description:
-    'Get in touch with the Parceler team. Send us a message, report an issue, or ask a question about tracking your parcels across 3,200+ carriers.',
-  alternates: { canonical: '/contact' },
-}
+const DESCRIPTION =
+  'Get in touch with the Parceler team. Send us a message, report an issue, or ask a question about tracking your parcels across 3,200+ carriers.'
+
+export const metadata = buildPageMetadata({
+  title: 'Contact',
+  description: DESCRIPTION,
+  path: '/contact',
+})
 
 const helpTopics = [
   'A carrier or tracking format we don’t support yet',
@@ -36,6 +40,23 @@ const faqs = [
 export default function ContactPage() {
   return (
     <>
+      <JsonLd
+        data={webPageLd({
+          name: 'Contact Parceler',
+          description: DESCRIPTION,
+          path: '/contact',
+          type: 'ContactPage',
+        })}
+      />
+      <JsonLd
+        data={breadcrumbLd([
+          { name: 'Home', path: '/' },
+          { name: 'Contact', path: '/contact' },
+        ])}
+      />
+      <JsonLd
+        data={faqPageLd(faqs.map((item) => ({ question: item.q, answer: item.a })))}
+      />
       <PageHero
         ariaLabel="Contact Parceler"
         tag="We’d love to hear from you"

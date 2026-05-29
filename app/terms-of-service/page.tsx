@@ -1,4 +1,3 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
   CheckCircleIcon,
@@ -8,13 +7,18 @@ import {
 } from '@/components/ui/Icons'
 import { PageHero } from '@/components/ui/PageHero'
 import { LegalToc, type TocItem } from '@/components/legal/LegalToc'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { buildPageMetadata } from '@/lib/seo/metadata'
+import { webPageLd } from '@/lib/seo/jsonLd'
 
-export const metadata: Metadata = {
-  title: 'Terms of Service — Parceler',
-  description:
-    'Read the terms that govern your use of Parceler, our parcel tracking website and iOS application.',
-  alternates: { canonical: '/terms-of-service' },
-}
+const DESCRIPTION =
+  'Read the terms that govern your use of Parceler, our parcel tracking website and iOS application.'
+
+export const metadata = buildPageMetadata({
+  title: 'Terms of Service',
+  description: DESCRIPTION,
+  path: '/terms-of-service',
+})
 
 const LAST_UPDATED = 'May 13, 2026'
 
@@ -202,6 +206,13 @@ export default function TermsOfServicePage() {
 
   return (
     <>
+      <JsonLd
+        data={webPageLd({
+          name: 'Terms of Service',
+          description: DESCRIPTION,
+          path: '/terms-of-service',
+        })}
+      />
       <PageHero
         ariaLabel="Terms of Service"
         tag="Our Agreement"

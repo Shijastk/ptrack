@@ -1,4 +1,3 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
   CheckCircleIcon,
@@ -8,13 +7,18 @@ import {
 } from '@/components/ui/Icons'
 import { PageHero } from '@/components/ui/PageHero'
 import { LegalToc, type TocItem } from '@/components/legal/LegalToc'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { buildPageMetadata } from '@/lib/seo/metadata'
+import { webPageLd } from '@/lib/seo/jsonLd'
 
-export const metadata: Metadata = {
-  title: 'Privacy Policy — Parceler',
-  description:
-    'Learn how Parceler collects, uses, and protects your information when you track parcels with our service.',
-  alternates: { canonical: '/privacy-policy' },
-}
+const DESCRIPTION =
+  'Learn how Parceler collects, uses, and protects your information when you track parcels with our service.'
+
+export const metadata = buildPageMetadata({
+  title: 'Privacy Policy',
+  description: DESCRIPTION,
+  path: '/privacy-policy',
+})
 
 const LAST_UPDATED = 'May 13, 2026'
 
@@ -217,6 +221,13 @@ export default function PrivacyPolicyPage() {
 
   return (
     <>
+      <JsonLd
+        data={webPageLd({
+          name: 'Privacy Policy',
+          description: DESCRIPTION,
+          path: '/privacy-policy',
+        })}
+      />
       <PageHero
         ariaLabel="Privacy Policy"
         tag="Your Privacy Matters"
