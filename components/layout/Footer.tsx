@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Logo } from '@/components/ui/Logo'
+import { ContactForm } from '@/components/contact/ContactForm'
 import { footerColumns, footerBottom } from '@/shared/data/footer'
 
 export const Footer = () => {
@@ -9,7 +10,7 @@ export const Footer = () => {
       role="contentinfo"
     >
       <div className="mx-auto max-w-[1160px]">
-        <div className="mb-12 grid grid-cols-[2fr_1fr_1fr_1fr] gap-10 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
+        <div className="mb-12 grid grid-cols-[1.6fr_1fr_1fr_1fr_1.4fr] gap-10 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
           <div>
             <Logo white />
 
@@ -39,6 +40,24 @@ export const Footer = () => {
               </ul>
             </div>
           ))}
+
+          <div>
+            <h4 className="mb-4 text-xs font-bold uppercase tracking-[0.8px] text-white">
+              Get in touch
+            </h4>
+
+            <p className="mb-5 max-w-[260px] text-sm leading-[1.7]">
+              Questions, feedback, or a carrier we should add? We&apos;d love to
+              hear from you.
+            </p>
+
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center rounded-lg bg-orange px-5 py-2.5 text-sm font-semibold text-white no-underline transition-opacity duration-200 hover:opacity-90"
+            >
+              Contact us
+            </Link>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#1E293B] pt-6 text-xs max-[600px]:flex-col max-[600px]:items-start">

@@ -150,6 +150,13 @@ export const PhoneIcon = (p: IconProps) => (
   </Stroke>
 )
 
+export const MailIcon = (p: IconProps) => (
+  <Stroke {...p}>
+    <rect x={2} y={4} width={20} height={16} rx={2} />
+    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+  </Stroke>
+)
+
 export const PhoneCallIcon = (p: IconProps) => (
   <Stroke {...p}>
     <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.89 11.8a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.8 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.7a16 16 0 0 0 8 8l1.06-1.06a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
