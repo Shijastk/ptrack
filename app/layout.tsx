@@ -9,6 +9,7 @@ import { FAQ } from '@/components/sections/FAQ'
 import { QueryProvider } from '@/shared/query/QueryProvider'
 import { DeviceBootstrap } from '@/shared/bootstrap/DeviceBootstrap'
 import { PendingImportModal } from '@/shared/bootstrap/PendingImportModal'
+import { SITE_URL } from '@/lib/constants'
 import Script from 'next/script'
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -18,8 +19,12 @@ const plusJakarta = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Parceler',
   description: 'Track your parcels in real time.',
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
 }
 
 export default function RootLayout({
