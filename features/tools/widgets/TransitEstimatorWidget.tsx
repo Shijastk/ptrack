@@ -93,7 +93,10 @@ export function TransitEstimatorWidget() {
         <CountryBlock
           label="Ships from"
           country={from}
-          onCountryChange={setFrom}
+          onCountryChange={(v) => {
+            setFrom(v)
+            if (v !== 'IN') setFromPostcode('')
+          }}
           postcode={fromPostcode}
           onPostcodeChange={setFromPostcode}
           resolving={fromState.resolving}
@@ -107,7 +110,10 @@ export function TransitEstimatorWidget() {
         <CountryBlock
           label="Ships to"
           country={to}
-          onCountryChange={setTo}
+          onCountryChange={(v) => {
+            setTo(v)
+            if (v !== 'IN') setToPostcode('')
+          }}
           postcode={toPostcode}
           onPostcodeChange={setToPostcode}
           resolving={toState.resolving}
@@ -194,31 +200,33 @@ function CountryBlock({
         options={COUNTRY_OPTIONS}
         aria-label={`${label} country`}
       />
-      <div className="mt-2">
-        <input
-          type="text"
-          value={postcode}
-          onChange={(e) => onPostcodeChange(e.target.value)}
-          placeholder="Postcode (optional)"
-          aria-label={`${label} postcode`}
-          className="w-full rounded-md border border-border bg-white px-3 py-2 text-sm text-navy placeholder:text-gray-400 focus:border-orange focus:outline-none focus:ring-2 focus:ring-orange/20"
-        />
-        <p className="mt-1 min-h-[1.1em] text-[11px]">
-          {resolving ? (
-            <span className="text-muted">Looking up postcode…</span>
-          ) : error ? (
-            <span className="text-orange-dark">
-              Postcode not found — using country centroid.
-            </span>
-          ) : resolvedLabel ? (
-            <span className="text-green">✓ {resolvedLabel}</span>
-          ) : (
-            <span className="text-gray-400">
-              Skip for a country-level estimate.
-            </span>
-          )}
-        </p>
-      </div>
+      {country === 'IN' && (
+        <div className="mt-2">
+          <input
+            type="text"
+            value={postcode}
+            onChange={(e) => onPostcodeChange(e.target.value)}
+            placeholder="Pincode (optional)"
+            aria-label={`${label} pincode`}
+            className="w-full rounded-md border border-border bg-white px-3 py-2 text-sm text-navy placeholder:text-gray-400 focus:border-orange focus:outline-none focus:ring-2 focus:ring-orange/20"
+          />
+          <p className="mt-1 min-h-[1.1em] text-[11px]">
+            {resolving ? (
+              <span className="text-muted">Looking up pincode…</span>
+            ) : error ? (
+              <span className="text-orange-dark">
+                Pincode not found — using country centroid.
+              </span>
+            ) : resolvedLabel ? (
+              <span className="text-green">✓ {resolvedLabel}</span>
+            ) : (
+              <span className="text-gray-400">
+                Skip for a country-level estimate.
+              </span>
+            )}
+          </p>
+        </div>
+      )}
     </div>
   )
 }
