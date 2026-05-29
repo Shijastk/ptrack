@@ -1,0 +1,95 @@
+{
+  "slug": "usps",
+  "intro": "USPS — the United States Postal Service — is the carrier that reaches every U.S. address, from downtown high-rises to remote rural mailboxes. If you bought something online and the seller chose the cheapest shipping, odds are it's coming via USPS. Drop your tracking number in below to follow its journey from the acceptance scan to \"Delivered.\"",
+  "aboutLong": "The United States Postal Service is an independent agency of the U.S. federal government, with roots tracing back to 1775 when the Continental Congress named Benjamin Franklin the first Postmaster General. Operating under a universal service obligation, it's the only carrier legally bound to deliver to every address in the country at a uniform price — which is why it handles an enormous share of e-commerce parcels, especially lightweight packages and anything bound for a P.O. Box or APO/FPO military address that private carriers won't reach.\n\nA USPS parcel typically gets an acceptance scan at a Post Office or when picked up, then moves through regional sorting facilities (Network Distribution Centers and Regional Processing & Distribution Centers) before landing at the local Post Office that serves your ZIP code. From there, your letter carrier brings it the last mile. USPS also acts as the final-mile partner for services like UPS SurePost and FedEx's economy options, so a package can switch hands to USPS partway through its trip.",
+  "services": [
+    {
+      "name": "Priority Mail Express",
+      "blurb": "USPS's fastest service, with overnight to 2-day delivery to most U.S. addresses and a money-back guarantee."
+    },
+    {
+      "name": "Priority Mail",
+      "blurb": "The workhorse 1-3 business day option that includes tracking and insurance, popular with online sellers for boxes and flat-rate envelopes."
+    },
+    {
+      "name": "Ground Advantage",
+      "blurb": "An economical 2-5 day ground service for packages up to 70 lbs, which replaced the older First-Class Package and Retail/Parcel Select Ground tiers."
+    },
+    {
+      "name": "First-Class Mail",
+      "blurb": "Standard letters, cards, and small envelopes delivered in roughly 1-5 business days."
+    },
+    {
+      "name": "Priority Mail Express International & Priority Mail International",
+      "blurb": "USPS's main international parcel services, handing off to the destination country's postal operator for final delivery."
+    },
+    {
+      "name": "Media Mail",
+      "blurb": "A low-cost option specifically for books, recorded media, and educational materials, with longer transit times."
+    }
+  ],
+  "facts": {
+    "founded": "1775",
+    "hq": "Washington, D.C., United States",
+    "shippingTypes": [
+      "Domestic mail & parcels",
+      "Express",
+      "Ground",
+      "International postal",
+      "PO Box & APO/FPO",
+      "Flat-rate"
+    ],
+    "trackingFormatNote": "Domestic USPS tracking numbers are usually 22 digits (often starting 9400, 9205, 9407, 9303, or 9270) and frequently formatted as four-digit groups. Priority Mail Express can use a shorter format like EA000000000US, and international items use the UPU S10 format — two letters, nine digits, two letters ending in US (e.g., LZ123456789US).",
+    "supportHours": "USPS Customer Care: 1-800-ASK-USPS (1-800-275-8777), Mon-Fri 8am-8:30pm ET and Sat 8am-6pm ET"
+  },
+  "trackingGuide": [
+    "Locate your USPS tracking number — it's on your mailing receipt, the shipment confirmation email from the seller, or the package label.",
+    "Go to usps.com and find the 'Track' search box at the top of the homepage (or visit tools.usps.com/go/TrackConfirmAction).",
+    "Type or paste the full tracking number (you can enter several at once, separated by commas) and select the search button.",
+    "Review the status timeline, which shows each scan from acceptance through 'Out for Delivery' and 'Delivered.'",
+    "Optionally sign up for USPS Informed Delivery or text/email alerts to get automatic updates, or paste the same number into Parceler to track it alongside packages from other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does my USPS tracking number look like?",
+      "a": "Most domestic USPS numbers are 22 digits long and often begin with 9400, 9205, 9407, 9303, or 9270. Priority Mail Express may use a format like EA123456789US, and international shipments use a code with two letters, nine digits, and two letters ending in 'US' (for example, LZ123456789US)."
+    },
+    {
+      "q": "My USPS tracking hasn't updated in days — is my package lost?",
+      "a": "Not necessarily. USPS scans aren't continuous, so a package can move between facilities without a fresh scan for a day or two, and this is common over weekends or holidays. If there's been no movement for more than 5-7 business days on a domestic shipment, contact USPS at 1-800-275-8777 or file a help request, and for international items expect longer gaps while the parcel clears customs."
+    },
+    {
+      "q": "What does 'In Transit, Arriving Late' mean?",
+      "a": "It means USPS still has your package and is moving it, but it has missed its original estimated delivery date — usually due to weather, volume, or a processing backlog. The package is not lost; the system is just flagging that it's behind schedule."
+    },
+    {
+      "q": "How long does USPS delivery take?",
+      "a": "It depends on the service: Priority Mail Express is overnight to 2 days, Priority Mail is 1-3 business days, and Ground Advantage runs about 2-5 business days. First-Class Mail letters typically arrive in 1-5 business days. None of these counts Sundays for most services, though Priority Mail Express and many Amazon-via-USPS parcels do deliver on Sundays and holidays."
+    },
+    {
+      "q": "Does USPS deliver on weekends?",
+      "a": "Yes — regular mail and packages are delivered Monday through Saturday. Sunday delivery is limited to Priority Mail Express, certain Amazon packages, and select markets, and most major holidays have no delivery."
+    },
+    {
+      "q": "Why is my international package stuck in customs?",
+      "a": "When a USPS international parcel reaches the destination country, it's handed to that country's postal operator and may be held by customs for inspection or duty/tax assessment. USPS tracking can go quiet during this period; checking the destination postal service's tracking, or a unified tracker like Parceler that pulls in both legs, often shows updates USPS doesn't."
+    },
+    {
+      "q": "What's the difference between Informed Delivery and tracking?",
+      "a": "Informed Delivery is a free USPS feature that emails you grayscale scans of letter-size mail arriving that day plus the status of incoming packages, so you see what's coming before it lands. Standard tracking, by contrast, follows one specific package by its number."
+    },
+    {
+      "q": "My tracking says 'Delivered' but I don't have the package — what now?",
+      "a": "First check around your property, with neighbors, and any mailroom or parcel locker, since carriers occasionally scan a stop early or leave items in a safe spot. If it still doesn't turn up after a day, contact your local Post Office or call 1-800-275-8777 to open an inquiry; for insured items you may be able to file a claim."
+    },
+    {
+      "q": "How do I contact USPS about a problem?",
+      "a": "Call USPS Customer Care at 1-800-ASK-USPS (1-800-275-8777), use the Email Us / Help forms on usps.com, or visit your local Post Office. For missing-mail situations you can submit a Missing Mail Search Request once enough time has passed."
+    },
+    {
+      "q": "Can I track a USPS package alongside shipments from other carriers?",
+      "a": "Yes. Many orders pass between carriers — for example UPS SurePost or FedEx economy hand off to USPS for the last mile — which can make a single shipment hard to follow on one site. Parceler lets you paste a USPS number and follow it next to your UPS, FedEx, and international packages in one unified view."
+    }
+  ],
+  "reviewed": true
+}

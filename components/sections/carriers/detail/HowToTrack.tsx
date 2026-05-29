@@ -1,6 +1,14 @@
 import type { DirectoryCarrier } from '@/features/carriers/data/carrierSource'
+import type { CarrierContent } from '@/features/carriers/data/carrierContent'
 
-export function HowToTrack({ carrier }: { carrier: DirectoryCarrier }) {
+export function HowToTrack({
+  carrier,
+  content,
+}: {
+  carrier: DirectoryCarrier
+  content?: CarrierContent | null
+}) {
+  const guide = content?.trackingGuide?.length ? content.trackingGuide : null
   return (
     <section className="border-y border-border bg-bg" data-reveal="up">
       <div className="mx-auto max-w-[1160px] px-6 py-16">
@@ -21,30 +29,40 @@ export function HowToTrack({ carrier }: { carrier: DirectoryCarrier }) {
               Track on {carrier.name}.com
             </h3>
             <ol className="mt-5 flex flex-col gap-3 text-sm leading-6 text-slate">
-              <li>
-                <span className="font-semibold text-navy">1.</span> Visit{' '}
-                {carrier.website ? (
-                  <a
-                    className="text-orange hover:underline"
-                    href={carrier.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {carrier.domain ?? carrier.website}
-                  </a>
-                ) : (
-                  `${carrier.name}'s website`
-                )}{' '}
-                and find the &quot;Track&quot; or &quot;Track &amp; Trace&quot; box.
-              </li>
-              <li>
-                <span className="font-semibold text-navy">2.</span> Paste your tracking number
-                exactly as it appears on your shipping confirmation.
-              </li>
-              <li>
-                <span className="font-semibold text-navy">3.</span> Submit and review the
-                status history. Refresh manually for new updates.
-              </li>
+              {guide ? (
+                guide.map((step, i) => (
+                  <li key={i}>
+                    <span className="font-semibold text-navy">{i + 1}.</span> {step}
+                  </li>
+                ))
+              ) : (
+                <>
+                  <li>
+                    <span className="font-semibold text-navy">1.</span> Visit{' '}
+                    {carrier.website ? (
+                      <a
+                        className="text-orange hover:underline"
+                        href={carrier.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {carrier.domain ?? carrier.website}
+                      </a>
+                    ) : (
+                      `${carrier.name}'s website`
+                    )}{' '}
+                    and find the &quot;Track&quot; or &quot;Track &amp; Trace&quot; box.
+                  </li>
+                  <li>
+                    <span className="font-semibold text-navy">2.</span> Paste your tracking number
+                    exactly as it appears on your shipping confirmation.
+                  </li>
+                  <li>
+                    <span className="font-semibold text-navy">3.</span> Submit and review the
+                    status history. Refresh manually for new updates.
+                  </li>
+                </>
+              )}
             </ol>
           </div>
 

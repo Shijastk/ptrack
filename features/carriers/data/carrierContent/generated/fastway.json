@@ -1,0 +1,82 @@
+{
+  "slug": "fastway",
+  "intro": "Aramex (Fastway) is the Australian courier network most online shoppers know simply as \"Fastway\" — the franchise-based parcel service that delivers a huge share of homegrown eCommerce orders to doorsteps across the country. Fastway Couriers Australia was bought by global logistics group Aramex in 2016 and progressively rebranded to Aramex, which is why a single label might carry either name and why your tracking number works under both. If you've got a Fastway or Aramex label number in hand, this page explains how to read it, where to track it, and what the scans actually mean.",
+  "aboutLong": "Fastway Couriers built its Australian business on a franchise model rather than a fleet of company-owned trucks. The country is divided into regional depots, and within each region independent \"Courier Franchisees\" run their own vans along fixed runs — a structure that lets Fastway move large volumes of small-to-medium domestic parcels cost-effectively, which is exactly why so many Australian online stores pick it for standard shipping. In 2016 the operation was acquired by Aramex, the Dubai-headquartered global courier group, and the Australian and New Zealand businesses were rebranded to Aramex around 2019. The two names refer to the same network, so you'll see \"Fastway\" on older labels and franchisee branding and \"Aramex\" on the newer corporate identity.\n\nA typical Aramex (Fastway) parcel starts when a retailer or sender books a label and drops the item with their local depot or a parcel connect point. From there it travels to the regional depot covering the destination, gets sorted to the right local run, and is handed to the franchisee who services that suburb for final delivery. Because the last leg is run by a local owner-operator, delivery windows and contact are often very area-specific — which is also why a parcel can sit \"at depot\" briefly between the line-haul and local sorting stages.",
+  "services": [
+    {
+      "name": "Domestic Parcel Delivery",
+      "blurb": "Fastway's bread and butter — standard road delivery of small and medium parcels for online retailers and businesses right across metro and regional Australia."
+    },
+    {
+      "name": "eCommerce Shipping",
+      "blurb": "Account-based, label-printing services aimed squarely at online stores that ship high volumes of orders, with integrations into common cart and order platforms."
+    },
+    {
+      "name": "Satchels and Labels",
+      "blurb": "Pre-paid colour-coded satchels and printed labels keyed to delivery zones, letting senders drop parcels into the network without per-item booking."
+    },
+    {
+      "name": "Aramex International",
+      "blurb": "Through the wider Aramex group, parcels can move beyond Australia for cross-border and international delivery, with customs handling on supported lanes."
+    }
+  ],
+  "facts": {
+    "founded": "1983",
+    "hq": "Australia (Aramex group HQ: Dubai, UAE)",
+    "shippingTypes": [
+      "Domestic parcel",
+      "eCommerce",
+      "Satchels",
+      "International (via Aramex)"
+    ],
+    "trackingFormatNote": "Aramex (Fastway) label/tracking numbers are commonly alphanumeric and around 8–12 characters — older Fastway labels often start with letters tied to a regional franchise. The same number works whether the parcel shows under the Fastway or Aramex brand.",
+    "supportHours": "Customer support is generally available during Australian business hours, Monday to Friday; local franchisee response can vary by region."
+  },
+  "trackingGuide": [
+    "Find your label number on the shipping confirmation email from the store, or printed on the parcel's satchel or label.",
+    "Go to the official Aramex (Fastway) Australia site at fastway.com.au (which now also routes to Aramex's tracking).",
+    "Enter your tracking/label number in the 'Track Your Parcel' box on the homepage and submit.",
+    "Review the scan history — pickup, in transit, at depot, on board for delivery, and delivered.",
+    "If the parcel is out for delivery, note the regional franchisee details shown so you can follow up locally if needed.",
+    "Alternatively, paste the same number into Parceler to follow it alongside any other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "Is Fastway the same as Aramex?",
+      "a": "Yes. Aramex acquired Fastway Couriers in 2016 and rebranded the Australian (and New Zealand) operations to Aramex around 2019. They're the same network, so your tracking number works under either name — which is exactly why Parceler maps both brands to a single result."
+    },
+    {
+      "q": "What does my Aramex (Fastway) tracking number look like?",
+      "a": "It's an alphanumeric label number, typically about 8 to 12 characters. Older Fastway labels often begin with letters linked to a regional franchise. Whatever brand the label shows, the number itself is what you enter to track."
+    },
+    {
+      "q": "How long does Aramex (Fastway) delivery take?",
+      "a": "Most domestic parcels arrive within roughly 1–6 business days depending on the distance between the sender's depot and your suburb. Metro-to-metro is usually quick; regional and cross-state runs take longer because the parcel passes through more depots."
+    },
+    {
+      "q": "Why is my Aramex (Fastway) tracking not updating?",
+      "a": "Scans usually pause between the line-haul leg and local depot sorting, so a day or two of silence is common, especially over weekends. If it's been several business days with no movement, contact Aramex (Fastway) with your label number, as the parcel may be awaiting a scan at a regional depot."
+    },
+    {
+      "q": "What does 'At Depot' or 'On Board for Delivery' mean?",
+      "a": "'At Depot' means your parcel has reached the regional facility that covers your area and is waiting to be sorted onto a local run. 'On Board for Delivery' means it's loaded on the local franchisee's van and should arrive that day."
+    },
+    {
+      "q": "Who actually delivers my parcel?",
+      "a": "In most areas the final delivery is handled by an independent Courier Franchisee who runs a set route in your suburb. That's why delivery timing can be very local and why follow-ups sometimes route through a regional depot rather than a national call centre."
+    },
+    {
+      "q": "Does Aramex (Fastway) handle international and customs?",
+      "a": "Domestic Fastway is built for within-Australia delivery, but the broader Aramex group offers international shipping with customs clearance on supported lanes. For an inbound international parcel, customs status will show in the Aramex tracking once it clears."
+    },
+    {
+      "q": "My parcel says delivered but I don't have it — what now?",
+      "a": "Check around your property and with neighbours first, since franchisees may leave parcels in a safe place. If it's still missing, contact Aramex (Fastway) promptly with your label number; the delivering franchisee can often confirm exactly where it was left."
+    },
+    {
+      "q": "Can I track a Fastway parcel without the website?",
+      "a": "Yes. Paste your label number into Parceler and it will pull the Aramex (Fastway) scan history for you, alongside any other carriers you're tracking, so you don't have to remember which brand or site the parcel belongs to."
+    }
+  ],
+  "reviewed": true
+}

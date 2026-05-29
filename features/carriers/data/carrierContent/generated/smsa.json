@@ -1,0 +1,88 @@
+{
+  "slug": "smsa",
+  "intro": "SMSA Express is Saudi Arabia's best-known domestic courier, and if you've ordered from a Saudi online store or had something shipped into the Kingdom, there's a good chance SMSA is the one carrying the final leg. Track an SMSA Express shipment by its AWB number to see where it is across the Saudi network and at the door for delivery in Riyadh, Jeddah, Dammam and beyond. Drop your number into Parceler and we'll pull SMSA's updates into one timeline, no app-hopping required.",
+  "aboutLong": "SMSA Express was founded in the 1990s and grew into the largest privately owned logistics and express company in Saudi Arabia, with a dense network of branches, retail service points and SMSA lockers spread across the Kingdom. It built its reputation on domestic express delivery and later became the backbone for a huge share of cross-border eCommerce flowing into Saudi Arabia, handling last-mile for many international retailers and marketplaces. The company also acts as the regional partner for global integrators like FedEx, which is why an international order can hand off to SMSA once it clears Saudi customs.\n\nIn practice, a parcel typically arrives at an SMSA sortation hub (Riyadh, Jeddah or Dammam are the main ones), gets scanned and routed to the branch nearest the recipient, and then goes out for delivery or is held at an SMSA point or locker for pickup. International items pass through customs clearance first, where duties and VAT may apply, and you'll often see a \"customs clearance\" or \"held\" scan before the delivery legs begin. Each shipment rides on an Air Waybill (AWB) number, which is what you use to follow it.",
+  "services": [
+    {
+      "name": "Domestic Express",
+      "blurb": "Door-to-door express delivery across Saudi cities, the core of SMSA's business and what most Kingdom shoppers experience."
+    },
+    {
+      "name": "eCommerce & Last-Mile",
+      "blurb": "Fulfilment and last-mile delivery for online retailers and marketplaces, including cash-on-delivery and returns handling."
+    },
+    {
+      "name": "International Shipping",
+      "blurb": "Inbound and outbound cross-border shipments, with SMSA acting as the Saudi handling partner for global carriers and clearing items through customs."
+    },
+    {
+      "name": "SMSA Points & Lockers",
+      "blurb": "A pickup-and-drop network of retail points and self-service lockers where recipients can collect parcels at their convenience."
+    },
+    {
+      "name": "Freight & Logistics",
+      "blurb": "Heavier freight, warehousing and supply-chain services for business clients beyond standard parcels."
+    }
+  ],
+  "facts": {
+    "hq": "Riyadh, Saudi Arabia",
+    "shippingTypes": [
+      "Domestic express",
+      "eCommerce / last-mile",
+      "International",
+      "Lockers & pickup points",
+      "Freight"
+    ],
+    "trackingFormatNote": "SMSA shipments travel on an Air Waybill (AWB) number, commonly a 9- to 12-digit numeric string. Some eCommerce orders also generate a reference number from the retailer that maps to the SMSA AWB."
+  },
+  "trackingGuide": [
+    "Find your AWB (Air Waybill) number — it's on the SMSA shipping label, the SMS or email notification, or your order confirmation from the retailer.",
+    "Go to smsaexpress.com and locate the 'Track' box on the homepage (also available under the Track Shipment section).",
+    "Enter the AWB number; you can paste several numbers if you have more than one shipment to follow.",
+    "Submit to see the latest status and scan history — origin, sortation hub, customs (for international), out for delivery and delivered.",
+    "If a status looks stuck, paste the same AWB into Parceler to keep all your carriers in one timeline and get a clearer view of the last update."
+  ],
+  "faqs": [
+    {
+      "q": "Where do I find my SMSA Express tracking number?",
+      "a": "It's the AWB (Air Waybill) number, usually 9 to 12 digits. Look on the SMSA shipping label, in the SMS or email SMSA sends you, or in your order confirmation from the store you bought from. If you only have a retailer's order reference, that store can give you the matching SMSA AWB."
+    },
+    {
+      "q": "What does my SMSA Express tracking number look like?",
+      "a": "Most SMSA AWB numbers are a plain numeric string of roughly 9 to 12 digits with no letters. If what you have contains letters or a different pattern, it may be the retailer's internal reference rather than the SMSA AWB — check for the number printed next to the SMSA barcode."
+    },
+    {
+      "q": "How long does SMSA Express delivery take?",
+      "a": "Domestic express within Saudi Arabia is typically 1 to 3 business days depending on the city, with major hubs like Riyadh, Jeddah and Dammam on the faster end. International shipments take longer because they include transit plus customs clearance, so expect several days to over a week before the local delivery legs begin."
+    },
+    {
+      "q": "Why is my SMSA Express tracking not updating?",
+      "a": "Scans pause between physical handoffs — for example after a parcel leaves a hub and before it reaches the next branch, or while it sits in customs. A gap of a day or two is usually normal. If it's been longer with no movement, contact SMSA with your AWB; you can also watch the same number in Parceler so you see any new scan the moment it posts."
+    },
+    {
+      "q": "My SMSA shipment is stuck in customs — what do I do?",
+      "a": "For international parcels entering Saudi Arabia, SMSA clears items through customs, and you may owe duties or VAT before release. If it's held, SMSA usually contacts you to confirm details or collect payment, so respond promptly. A 'customs clearance' or 'held' status is a normal step, not necessarily a problem."
+    },
+    {
+      "q": "Does SMSA Express deliver to a locker or pickup point?",
+      "a": "Yes. SMSA runs SMSA Points and self-service lockers across the Kingdom. If your parcel is routed to one, you'll get a notification with the location and a code to collect it, which is handy if you're not home during delivery hours."
+    },
+    {
+      "q": "Can I track an international order that hands off to SMSA?",
+      "a": "Often yes. SMSA is the Saudi handling partner for several global carriers, so an international shipment may switch to an SMSA AWB once it reaches the Kingdom. Parceler is useful here because it can follow the journey across both the originating carrier and SMSA in a single timeline instead of two separate lookups."
+    },
+    {
+      "q": "What does 'out for delivery' mean on SMSA tracking?",
+      "a": "It means the parcel has left the local SMSA branch on a courier's route and should arrive that same day. Keep your phone reachable — SMSA couriers commonly call ahead, especially in residential areas where addresses can be hard to locate."
+    },
+    {
+      "q": "How do I contact SMSA Express about my shipment?",
+      "a": "Use the contact and customer-service options on smsaexpress.com, or reach out through their app and social channels with your AWB number ready. Having the AWB on hand makes it much faster for support to find your specific shipment."
+    },
+    {
+      "q": "Does SMSA Express handle cash on delivery (COD)?",
+      "a": "Yes, COD is widely supported for eCommerce orders in Saudi Arabia. The amount due is set by the retailer and collected by the SMSA courier or at the pickup point when you receive the parcel."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "fedex",
+  "intro": "Got a tracking number that starts with a long string of digits and a \"FedEx\" label on the box? You're in the right place. FedEx is the express-shipping giant behind everything from next-morning envelopes to heavy freight pallets, and Parceler pulls its scan history into one clean timeline so you don't have to juggle the FedEx site, your retailer's emails, and a courier text thread.",
+  "aboutLong": "FedEx grew out of Federal Express, the company that essentially invented the modern overnight-delivery business by building its operation around a central air hub and a \"hub-and-spoke\" model. Today the FedEx network spans air and ground operations across the United States and well over 200 countries and territories, moving millions of packages a day through sorting hubs like its massive operation in Memphis, Tennessee. It's the carrier shoppers most often run into when something is shipped express, time-definite, or internationally by air.\n\nA typical FedEx parcel gets a label and tracking number at pickup, flows through a local station to a regional sorting hub (and, for express, onto a plane), then routes back out to the destination station for final delivery. International shipments add a customs clearance step on the way, which is the stage where tracking most often appears to \"pause\" while paperwork and duties are sorted out before the package is released for delivery.",
+  "services": [
+    {
+      "name": "FedEx Express",
+      "blurb": "Time-definite air delivery — including overnight and next-business-day options like FedEx First Overnight, Priority Overnight, and 2Day — for documents and urgent packages."
+    },
+    {
+      "name": "FedEx Ground",
+      "blurb": "Cost-effective day-definite ground shipping across the U.S. and Canada, including FedEx Home Delivery for residential addresses with weekend delivery in many areas."
+    },
+    {
+      "name": "FedEx International",
+      "blurb": "Cross-border express and economy services such as International Priority and International Economy, with customs brokerage handled along the way."
+    },
+    {
+      "name": "FedEx Freight",
+      "blurb": "Less-than-truckload (LTL) freight for palletized and oversized shipments that are too large for parcel service."
+    },
+    {
+      "name": "FedEx SameDay",
+      "blurb": "Urgent point-to-point delivery for shipments that absolutely have to arrive within hours, including city and nationwide options."
+    }
+  ],
+  "facts": {
+    "founded": "1971",
+    "hq": "Memphis, Tennessee, United States",
+    "countriesServed": "220+",
+    "shippingTypes": [
+      "Express air",
+      "Ground",
+      "International",
+      "Freight (LTL)",
+      "Same-day"
+    ],
+    "trackingFormatNote": "FedEx tracking numbers are most commonly 12 digits, though 15-digit (FedEx Ground/96) and longer 20-22 digit forms also appear depending on the service and label type.",
+    "supportHours": "U.S. phone support (1-800-GoFedEx / 1-800-463-3339) is available daily, with the most extensive hours on business days."
+  },
+  "trackingGuide": [
+    "Find your FedEx tracking number — it's on the shipping confirmation email, the receipt from a FedEx location, or the label on the package itself.",
+    "Go to fedex.com and locate the Track box near the top of the homepage (or open the dedicated Tracking page).",
+    "Paste your tracking number into the field and press Track; you can enter several numbers at once, separated by commas, to follow multiple shipments.",
+    "Review the status timeline for the latest scan, estimated delivery date, and the destination station handling your package.",
+    "For more detail, sign in or use FedEx Delivery Manager to see delivery windows, leave instructions, or reroute the package.",
+    "Prefer one place for every carrier? Drop the same FedEx number into Parceler to see the full scan history without bouncing between sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does a FedEx tracking number look like?",
+      "a": "Most FedEx tracking numbers are 12 digits, but you'll also see 15-digit numbers (common for FedEx Ground, often beginning with 96) and longer 20- to 22-digit forms tied to certain labels. If a number that long looks intimidating, just paste the whole thing into the Track box on fedex.com or into Parceler exactly as printed."
+    },
+    {
+      "q": "My FedEx tracking hasn't updated in a day or two — is my package lost?",
+      "a": "Usually not. Packages only generate a scan at specific handoff points — pickup, hub arrival, departure, and delivery station — so it's normal to see gaps, especially over a weekend or during a long-haul leg. If there's been no movement for several business days past the estimated delivery date, contact FedEx with your number to open a trace."
+    },
+    {
+      "q": "Why is my international FedEx shipment stuck 'in customs' or 'clearance delay'?",
+      "a": "International parcels have to clear customs in the destination country, and that step can stall if duties or taxes are owed, paperwork is incomplete, or the item needs inspection. FedEx often acts as the customs broker and may contact you for documents or payment — responding quickly is the fastest way to get it released."
+    },
+    {
+      "q": "What does 'On FedEx vehicle for delivery' mean?",
+      "a": "It means your package has been loaded onto the local delivery truck and is expected to arrive that day, typically by end of day unless your service has a guaranteed earlier window. You'll usually see a 'Delivered' scan once the driver completes the stop."
+    },
+    {
+      "q": "How accurate is the FedEx estimated delivery date?",
+      "a": "For express services like Priority Overnight, the date and time commitment is quite firm. Ground estimates are day-definite but can shift with weather, volume surges, or an extra hub transfer — Parceler reflects the same estimate FedEx publishes and updates it as new scans come in."
+    },
+    {
+      "q": "What's the difference between FedEx Express and FedEx Ground?",
+      "a": "Express is air-based and time-definite (overnight, 2-day, etc.), so it's faster and tends to cost more. Ground is a day-definite road network that's more economical for non-urgent shipments; FedEx Home Delivery is the residential version and can deliver on weekends in many areas."
+    },
+    {
+      "q": "Can I change my FedEx delivery or have it held for pickup?",
+      "a": "Yes — FedEx Delivery Manager lets you redirect a package, request a hold at a FedEx location or participating retailer, schedule a delivery window, or leave instructions for the driver. Availability of each option depends on the service and where the package currently is in transit."
+    },
+    {
+      "q": "How do I contact FedEx about a delivery problem?",
+      "a": "Call 1-800-GoFedEx (1-800-463-3339) or use the chat and claims tools on fedex.com, and have your tracking number ready. For a damaged or missing package you can file a claim online; for delivery disputes, the destination station noted in your tracking is the team actually handling your parcel."
+    },
+    {
+      "q": "Can I track a FedEx package without a FedEx account?",
+      "a": "Absolutely. The Track box on fedex.com works with just the tracking number, no login required. Parceler works the same way — paste the number and you'll get the status, with the bonus that it also recognizes numbers from other carriers if your order changed hands."
+    }
+  ],
+  "reviewed": true
+}

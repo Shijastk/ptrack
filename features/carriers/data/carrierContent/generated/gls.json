@@ -1,0 +1,91 @@
+{
+  "slug": "gls",
+  "intro": "GLS is one of Europe's big road-based parcel networks, and if you've ordered from an online shop in Germany, France, Spain, Italy or the Benelux, there's a good chance GLS is the company that actually drives it to your door. Tracking a GLS parcel means following it as it hops between depots and onto a local delivery van, often with a fairly tight delivery window. Drop your GLS tracking number into Parceler and we'll pull the latest scan for you, no matter which country's GLS branch is handling the shipment.",
+  "aboutLong": "GLS (General Logistics Systems) grew out of the German parcel market in the 1990s and built itself into a pan-European ground network, knitting together national parcel companies under one brand. Rather than running a huge air fleet like the global integrators, GLS leans on a dense web of regional depots and road links across roughly 40 European countries, which is why it's especially strong for domestic and cross-border deliveries within the continent. For a lot of European e-commerce shoppers, GLS is simply \"the van that shows up\" for clothing, electronics and everyday online orders.\n\nA typical GLS parcel is collected from the merchant, consolidated at a regional depot, and routed by road through one or more hubs before arriving at the depot nearest the recipient. From there it's loaded onto a local route and delivered, usually with a one-day notification or time-slot estimate. Cross-border parcels pass between national GLS units, and for shipments leaving or entering the EU customs zone there's an extra clearance step before the parcel re-enters the road network for final delivery.",
+  "services": [
+    {
+      "name": "Domestic parcel delivery",
+      "blurb": "GLS's core business: road-based next-day or one-to-two-day parcel delivery within each country it operates in."
+    },
+    {
+      "name": "EuroBusinessParcel (cross-border)",
+      "blurb": "Scheduled road delivery of parcels between European countries, the backbone of GLS's pan-European reach."
+    },
+    {
+      "name": "Express and timed delivery",
+      "blurb": "Faster guaranteed options with defined delivery windows or next-day commitments for time-sensitive shipments."
+    },
+    {
+      "name": "E-commerce and B2C delivery",
+      "blurb": "Home delivery with recipient notifications, time-slot estimates and rerouting options tailored to online shoppers."
+    },
+    {
+      "name": "ParcelShop and locker network",
+      "blurb": "A network of local pickup-and-drop points where parcels can be collected or returned if home delivery doesn't suit."
+    },
+    {
+      "name": "Returns management",
+      "blurb": "Prepaid and on-demand return labels so customers can send goods back to merchants through the same GLS network."
+    }
+  ],
+  "facts": {
+    "shippingTypes": [
+      "Domestic ground parcel",
+      "Cross-border European road freight",
+      "Express/timed delivery",
+      "ParcelShop pickup",
+      "Returns"
+    ],
+    "trackingFormatNote": "GLS tracking numbers are usually numeric and fairly long, often around 11-14 digits; some country units issue a longer alphanumeric reference. The number is printed on the shipping label and in the shop's dispatch email."
+  },
+  "trackingGuide": [
+    "Find your GLS tracking number in the shipping confirmation email from the shop, or on the parcel label if you have it in hand.",
+    "Go to gls-group.com and select your country/region, then open the parcel tracking ('Track & Trace') box.",
+    "Paste your tracking number into the field and submit to see the current status and scan history.",
+    "Check the latest scan and the estimated delivery date or time slot; GLS often shows which depot the parcel is at.",
+    "If you prefer one place for all carriers, enter the same number into Parceler to follow your GLS parcel alongside any others."
+  ],
+  "faqs": [
+    {
+      "q": "Where do I find my GLS tracking number?",
+      "a": "It's in the dispatch or shipping email from the shop you ordered from, and it's printed on the GLS parcel label. It's typically a long numeric code (often around 11-14 digits). If the shop only gave you an order number, you may need to wait until GLS has registered the parcel before tracking works."
+    },
+    {
+      "q": "What does the GLS tracking format look like?",
+      "a": "Most GLS units use a long numeric tracking number, commonly in the 11-14 digit range, though some country branches issue a longer alphanumeric reference. As long as you copy the exact code from your confirmation, you can paste it into gls-group.com or into Parceler to follow it."
+    },
+    {
+      "q": "How long does GLS delivery take?",
+      "a": "For domestic parcels within a single country, GLS usually delivers in one to two business days. Cross-border European deliveries typically take a couple of days up to about a week depending on the route and distance, since GLS moves parcels by road rather than air."
+    },
+    {
+      "q": "My GLS tracking isn't updating - what's wrong?",
+      "a": "A status that sits still for a day or two is usually normal: parcels aren't scanned at every moment, especially over weekends or while in transit between depots. If there's been no movement for several days, contact the shop you bought from or your local GLS customer service. Parceler keeps polling for new scans so you'll see an update as soon as one appears."
+    },
+    {
+      "q": "What does 'in transit' or 'at the depot' mean on GLS tracking?",
+      "a": "'In transit' means your parcel is moving between GLS facilities by road, and 'at the depot' or 'arrived at depot' means it's reached a sorting location, often the one closest to you before final delivery. The next meaningful update is usually 'out for delivery' when it's loaded onto a local van."
+    },
+    {
+      "q": "Does GLS handle customs for international parcels?",
+      "a": "For parcels crossing the EU's customs border, GLS routes them through a customs clearance step, and you may see a 'customs' status while that happens. Depending on the country and value, you might owe import duties or VAT before delivery; GLS or its local partner will usually contact you if a payment or document is needed."
+    },
+    {
+      "q": "Can I change my GLS delivery or pick it up somewhere?",
+      "a": "In many countries GLS lets you reroute a parcel to a ParcelShop, change the delivery day, or leave delivery instructions through its notification links. The exact options depend on your country's GLS unit and whether the shop enabled them, so check the tracking page for available actions."
+    },
+    {
+      "q": "How do I contact GLS about a missing or delayed parcel?",
+      "a": "Start with the shop you ordered from, since they're the official sender and can open a case with GLS. You can also reach GLS customer service through the contact page for your country on gls-group.com. Have your tracking number ready to speed things up."
+    },
+    {
+      "q": "Why is my GLS parcel handled by a different company name?",
+      "a": "GLS operates through national units and local partners across Europe, so a cross-border parcel may show scans from a partner carrier or a country-specific GLS branch. This is normal for its road network; the tracking number stays the same throughout, which is why tracking it in Parceler can be simpler than jumping between sites."
+    },
+    {
+      "q": "Can I track a GLS parcel without an account?",
+      "a": "Yes. You don't need a GLS account to track a parcel - just the tracking number entered on gls-group.com's Track & Trace box, or in Parceler if you'd rather follow it together with shipments from other carriers."
+    }
+  ],
+  "reviewed": true
+}

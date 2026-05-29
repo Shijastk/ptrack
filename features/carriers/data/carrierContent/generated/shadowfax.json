@@ -1,0 +1,90 @@
+{
+  "slug": "shadowfax",
+  "intro": "Tracking a Shadowfax delivery? Shadowfax is one of India's largest crowdsourced last-mile networks, so the parcel you're waiting on is usually being carried the final leg by a local rider rather than a national truck fleet. Whether it's an e-commerce order, a quick-commerce drop, or a same-day local shipment, you can follow its progress here on Parceler or directly on shadowfax.in.",
+  "aboutLong": "Shadowfax is a Bengaluru-based logistics company that built its name on last-mile and hyperlocal delivery across India. Rather than running its own warehouses-and-trucks pipeline end to end, it operates a large gig-rider network that picks up and delivers parcels city by city, which is why most people encounter Shadowfax as the partner handling the final hop of an order from an e-commerce or quick-commerce platform. It works behind the scenes for a wide range of online sellers and marketplaces, plus food, grocery, and pharmacy apps that need fast intra-city delivery.\n\nBecause Shadowfax is a fulfillment partner more than a consumer brand, your parcel typically enters its system when a seller hands it off at a local hub or dark store. From there a Shadowfax rider is assigned for pickup and the final delivery, and the tracking status updates as the package moves through the assigned hub, gets out for delivery, and reaches your address. For surface shipments across cities, the parcel may pass through multiple sort hubs before the last-mile rider takes over near you.",
+  "services": [
+    {
+      "name": "Last-mile delivery",
+      "blurb": "Shadowfax's core offering — gig riders complete the final leg of e-commerce and marketplace orders to the customer's doorstep across Indian cities and towns."
+    },
+    {
+      "name": "Same-day & hyperlocal delivery",
+      "blurb": "Intra-city pickups and drops, often within hours, used by quick-commerce, grocery, food, and pharmacy platforms that need fast local fulfillment."
+    },
+    {
+      "name": "Reverse logistics & returns",
+      "blurb": "Picks up returned or exchanged items from customers and routes them back to sellers, a major part of Shadowfax's e-commerce work."
+    },
+    {
+      "name": "Surface / inter-city shipping",
+      "blurb": "Moves parcels between cities through Shadowfax's hub network before handing them to a local rider for last-mile delivery."
+    },
+    {
+      "name": "Cash-on-delivery handling",
+      "blurb": "Riders collect COD payments at the door and remit them back to the seller, supporting India's large pay-on-delivery shopper base."
+    }
+  ],
+  "facts": {
+    "hq": "Bengaluru, Karnataka, India",
+    "founded": "2015",
+    "shippingTypes": [
+      "Last-mile delivery",
+      "Same-day / hyperlocal",
+      "Reverse logistics (returns)",
+      "Surface inter-city",
+      "Cash on delivery"
+    ],
+    "trackingFormatNote": "Shadowfax shipments are usually identified by an alphanumeric AWB / tracking ID issued at booking. Many shoppers track using the seller's order ID or the AWB shown in their shipping confirmation; exact length and prefix vary by the platform that generated the shipment."
+  },
+  "trackingGuide": [
+    "Find your Shadowfax tracking number (AWB) — it's in the shipping or dispatch confirmation from the seller or app that used Shadowfax, or in your order details.",
+    "Go to shadowfax.in and open the tracking option, or use the order-tracking link the seller sent you.",
+    "Enter your AWB / tracking ID in the track box and submit to see the latest status and location.",
+    "Check the status milestones — picked up, in transit / at hub, out for delivery, delivered — to gauge where your parcel is.",
+    "If your seller only gave you an order ID, track through that seller's app or order page, which pulls the live Shadowfax status for you.",
+    "Or paste the tracking number into Parceler to follow it alongside your other shipments without hunting for the right carrier site."
+  ],
+  "faqs": [
+    {
+      "q": "Where do I find my Shadowfax tracking number?",
+      "a": "Shadowfax usually delivers on behalf of a seller or app, so the tracking number (AWB) appears in your shipping confirmation email/SMS or in the order details on the platform you bought from. If you only see an order ID, track through that seller's order page, which links to the live Shadowfax status."
+    },
+    {
+      "q": "What does 'Out for delivery' mean on Shadowfax?",
+      "a": "It means a Shadowfax rider has your parcel and is attempting delivery to your address, typically the same day. You may get a call or message from the rider, so keep your phone reachable and your address details handy."
+    },
+    {
+      "q": "My Shadowfax tracking is not updating — what should I do?",
+      "a": "Scans can lag during hub handoffs or busy delivery windows, so a status may sit unchanged for several hours, especially overnight. If there's no movement for more than a day, contact the seller you ordered from first since they hold the booking, and you can keep watching live status on Parceler in the meantime."
+    },
+    {
+      "q": "Does Shadowfax handle international shipments and customs?",
+      "a": "Shadowfax is a domestic India carrier focused on last-mile and hyperlocal delivery, so it generally does not handle international shipping or customs clearance. Cross-border orders are usually carried by a global or postal carrier and may be handed to a local partner for the final leg in India."
+    },
+    {
+      "q": "How long does Shadowfax delivery take?",
+      "a": "Hyperlocal and same-day shipments can arrive within hours to a day, while inter-city surface parcels typically take a few days depending on the route and the seller's dispatch time. Your tracking status and the seller's promised delivery date are the best estimate for your specific order."
+    },
+    {
+      "q": "Can I pay cash on delivery with Shadowfax?",
+      "a": "Yes, Shadowfax supports cash on delivery where the seller has enabled it — the rider collects payment at your door. Keep the exact amount ready, and check whether the seller also allows digital payment to the rider."
+    },
+    {
+      "q": "How do I contact Shadowfax about my delivery?",
+      "a": "Because Shadowfax works as the seller's delivery partner, the fastest route is usually the customer support of the platform you ordered from, since they can act on the booking. Shadowfax also lists support and tracking options on shadowfax.in for delivery-specific queries."
+    },
+    {
+      "q": "What is a Shadowfax tracking number / AWB format?",
+      "a": "It's an alphanumeric ID generated when the shipment is booked. The exact length and any prefix depend on the platform that created the shipment, so format can vary between sellers — if your code doesn't resolve, double-check you're using the AWB rather than the seller's internal order number."
+    },
+    {
+      "q": "My Shadowfax delivery failed or was rescheduled — why?",
+      "a": "Common reasons are nobody available at the address, an unreachable phone, or an incomplete address. Shadowfax typically reattempts delivery; you can confirm the next attempt through the seller's order page and make sure your contact number is correct."
+    },
+    {
+      "q": "Can I track multiple Shadowfax parcels in one place?",
+      "a": "Yes — instead of opening shadowfax.in and each seller's site separately, you can add all your tracking numbers to Parceler and follow every Shadowfax shipment (and parcels from other carriers) on a single dashboard."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "lbc-express",
+  "intro": "LBC Express is one of the most recognizable names in Philippine logistics, the company many Filipinos reach for when sending a balikbayan box home or shipping a Shopee order across the islands. If you have a tracking number from an LBC branch, an online seller, or an overseas remittance, this page shows you exactly how to follow your parcel from pickup to your doorstep.",
+  "aboutLong": "LBC Express traces its roots back to the mid-1940s in Manila and grew from a brokerage and air-cargo business into the Philippines' largest courier and remittance network. Its real specialty is moving things between Filipinos wherever they are: domestic door-to-door delivery across Luzon, Visayas, and Mindanao, and the famous \"balikbayan box\" sea-and-air cargo that lets overseas Filipino workers send pasalubong and household goods back home. Alongside parcels it also runs a money-remittance arm, so an LBC branch is often a one-stop shop for both sending a package and sending cash.\n\nA typical LBC parcel is dropped at one of its thousands of branches or picked up, consolidated at a regional hub, then routed by air or land to the destination province before a rider completes the last-mile drop-off. Because LBC handles a huge volume of e-commerce orders for sellers on Shopee, Lazada, and TikTok Shop, many recipients first encounter an LBC tracking number through a marketplace rather than from LBC directly. International shipments — particularly to OFW communities in the US, Middle East, Canada, and across Asia — flow through LBC's overseas branches and partner agents before clearing customs and entering the local delivery network.",
+  "services": [
+    {
+      "name": "Domestic Express & Door-to-Door",
+      "blurb": "Nationwide parcel and document delivery across the Philippine archipelago, from same-province drops to inter-island shipments reaching Luzon, Visayas, and Mindanao."
+    },
+    {
+      "name": "Balikbayan Box (Sea & Air Cargo)",
+      "blurb": "The signature service for overseas Filipinos sending boxes of goods home, with economical sea freight and faster air-cargo options for larger personal shipments."
+    },
+    {
+      "name": "International Shipping",
+      "blurb": "Outbound and inbound parcels and cargo between the Philippines and OFW hubs in the US, Canada, Middle East, and Asia via LBC's overseas branches and agents."
+    },
+    {
+      "name": "eCommerce & Cash-on-Delivery",
+      "blurb": "Last-mile fulfillment for online sellers and marketplaces like Shopee and Lazada, including COD remittance back to merchants."
+    },
+    {
+      "name": "Remittance & Money Services",
+      "blurb": "Domestic and international money transfer handled at the same branches as parcels, a core part of LBC's business beyond logistics."
+    }
+  ],
+  "facts": {
+    "hq": "Pasay City, Metro Manila, Philippines",
+    "shippingTypes": [
+      "Domestic express",
+      "Balikbayan box cargo",
+      "International parcel",
+      "eCommerce / COD",
+      "Documents",
+      "Money remittance"
+    ],
+    "trackingFormatNote": "LBC tracking numbers are typically a long all-numeric string (commonly around 12-13 digits), printed on the branch receipt or shared by the online seller. Marketplace orders may also surface an LBC reference through the platform's own tracking page.",
+    "supportHours": "LBC's customer hotline and branches generally operate during standard Philippine business hours (PHT); branch hours vary by location and many mall branches follow mall trading hours."
+  },
+  "trackingGuide": [
+    "Find your tracking number on the LBC branch receipt, the email/SMS from your seller, or your marketplace order page.",
+    "Go to lbcexpress.com and open the 'Track & Trace' (track a shipment) box on the homepage.",
+    "Type or paste the tracking number exactly as shown — LBC numbers are all digits, so avoid adding spaces.",
+    "Submit to view the latest status and movement history, from accepted at branch through in-transit to out-for-delivery.",
+    "If you're juggling parcels from several carriers, paste the same number into Parceler to follow LBC alongside your other shipments in one place.",
+    "For balikbayan boxes or international cargo, allow extra time between scans — sea freight in particular can sit between updates while in transit."
+  ],
+  "faqs": [
+    {
+      "q": "What does an LBC Express tracking number look like?",
+      "a": "It's usually a long numeric code (often around 12-13 digits) with no letters. You'll find it on your LBC branch receipt or in the confirmation from the online seller. If you ordered through Shopee or Lazada, the LBC reference is often shown on the marketplace's order tracking page rather than handed to you directly."
+    },
+    {
+      "q": "Why is my LBC tracking not updating?",
+      "a": "Scans can lag for a few reasons: the parcel may still be consolidating at a hub, it could be moving between islands by air or sea, or the branch hasn't scanned it into the system yet. Balikbayan boxes especially can go quiet for days while at sea. If there's no movement for several days on a domestic parcel, contact the origin branch or LBC's hotline with your number."
+    },
+    {
+      "q": "How long does LBC delivery take?",
+      "a": "Domestic express within Metro Manila or the same region is often 1-3 business days, while inter-island shipments to remote provinces can take several days longer. International parcels depend on destination and customs, and balikbayan sea-cargo boxes can take weeks to a couple of months — air cargo is faster but costs more."
+    },
+    {
+      "q": "Does LBC handle customs for international and balikbayan shipments?",
+      "a": "Yes — LBC and its partners process the cargo through customs at the destination, but clearance times and any duties or taxes depend on the receiving country's rules and the box contents. For balikbayan boxes sent by qualified OFWs, Philippine rules allow certain duty-free privileges within limits, so it's worth checking the current allowances before packing."
+    },
+    {
+      "q": "What does 'out for delivery' mean on LBC tracking?",
+      "a": "It means a rider has your parcel on their route for that day and you should expect it at your address. Make sure someone is available to receive it; if delivery fails, LBC typically reattempts or holds it at the nearest branch for pickup."
+    },
+    {
+      "q": "Can I track an LBC parcel without an account?",
+      "a": "Yes. Just enter the tracking number in the Track & Trace box on lbcexpress.com — no login needed. You can also drop the same number into Parceler to see LBC's status next to parcels from other carriers without creating separate accounts."
+    },
+    {
+      "q": "How do I contact LBC Express about a delayed or lost parcel?",
+      "a": "Use LBC's customer hotline or the contact form on lbcexpress.com, and have your tracking number and sender details ready. For COD or marketplace orders, the seller or platform can often escalate on your behalf since they hold the merchant agreement with LBC."
+    },
+    {
+      "q": "My seller shipped via LBC but I only have a marketplace order number — what now?",
+      "a": "Check the order's tracking section on the marketplace; it usually exposes the underlying LBC tracking number once the parcel is picked up. Once you have that numeric code, you can track it on lbcexpress.com or in Parceler for live updates."
+    },
+    {
+      "q": "Does LBC deliver on weekends and holidays?",
+      "a": "Many LBC branches operate on Saturdays and some on Sundays, especially mall-based ones, but delivery coverage on weekends and public holidays varies by area. Transit estimates generally count business days, so a weekend can add a day or two to expected arrival."
+    }
+  ],
+  "reviewed": true
+}

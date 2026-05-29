@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/constants'
 import { listWpPosts, wpPostHref } from '@/lib/api/wordpress'
 import { TOOLS } from '@/shared/data/tools'
+import { CARRIER_CONTENT_SLUGS } from '@/features/carriers/data/carrierContent'
 
 const STATIC_PATHS: Array<{ path: string; changeFrequency: 'daily' | 'weekly' | 'monthly'; priority: number }> = [
   { path: '/', changeFrequency: 'weekly', priority: 1.0 },
@@ -28,9 +29,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: entry.priority,
   }))
 
+  // Only include carrier detail pages that have reviewed, indexable content.
+  const carrierEntries: MetadataRoute.Sitemap = Array.from(CARRIER_CONTENT_SLUGS).map(
+    (slug) => ({
+      url: `${SITE_URL}/carriers/${slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    }),
+  )
+
   const blogEntries = await collectBlogEntries()
 
-  return [...staticEntries, ...blogEntries]
+  return [...staticEntries, ...carrierEntries, ...blogEntries]
 }
 
 async function collectBlogEntries(): Promise<MetadataRoute.Sitemap> {

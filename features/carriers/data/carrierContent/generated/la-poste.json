@@ -1,0 +1,88 @@
+{
+  "slug": "la-poste",
+  "intro": "La Poste is France's national postal operator, and if you've ordered something from a French shop or have a parcel routed through France, this is usually the company that carries it the last leg. Whether your item ships as a Lettre Suivie, a Colissimo parcel, or a Chronopost express delivery, you can follow its journey with a single tracking number. Parceler pulls those La Poste scans into one timeline so you don't have to juggle the laposte.fr site for every order.",
+  "aboutLong": "La Poste traces its roots back centuries to the French royal postal service and today operates as Groupe La Poste, one of the largest postal and logistics organisations in Europe. Beyond letters and parcels, the group includes the parcel brands Colissimo and the express subsidiary Chronopost, runs La Banque Postale, and maintains a dense network of post offices and pickup points (points relais and consignes Pickup lockers) across France. For most online shoppers in France, \"La Poste tracking\" really means following a Colissimo parcel from a sorting hub to a local delivery round or a nearby relay point.\n\nA typical parcel is collected from a seller, routed through one of La Poste's regional sorting platforms, then handed to a local office or carrier (le facteur) for final delivery to the home, mailbox, post office, or a Pickup point. International items pass through customs and are often transferred to a partner postal operator in the destination country, which is why the final scans you see may come from a non-French carrier even though the shipment started with La Poste.",
+  "services": [
+    {
+      "name": "Colissimo",
+      "blurb": "La Poste's flagship trackable parcel service for domestic and international shipments, with delivery to home, post office, or a Pickup relay/locker."
+    },
+    {
+      "name": "Chronopost express",
+      "blurb": "The group's express arm for next-day and time-definite deliveries in France and expedited international shipping."
+    },
+    {
+      "name": "Lettre Suivie / tracked mail",
+      "blurb": "Tracked letter and small-packet service that adds scan events to ordinary mail without full parcel handling."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Cross-border parcels handed off to partner postal operators abroad, with customs clearance for items entering or leaving France."
+    },
+    {
+      "name": "eCommerce and returns",
+      "blurb": "Drop-off, label printing, and returns solutions through post offices and the Pickup point network for online merchants and shoppers."
+    }
+  ],
+  "facts": {
+    "hq": "Paris, France",
+    "shippingTypes": [
+      "Domestic parcels (Colissimo)",
+      "Express (Chronopost)",
+      "Tracked mail (Lettre Suivie)",
+      "International parcels",
+      "Returns and relay-point delivery"
+    ],
+    "trackingFormatNote": "La Poste tracking numbers are typically 13 characters: two letters, nine digits, and two letters (the UPU S10 format, e.g. 1A 234 567 890 FR), often ending in FR for items originating in France. Colissimo numbers are commonly all-numeric (around 13 digits)."
+  },
+  "trackingGuide": [
+    "Find your La Poste tracking number in the seller's shipping confirmation, a post office receipt, or your order details (a 13-character code or a long Colissimo number).",
+    "Go to laposte.fr and locate the tracking box, or open the 'Suivre un envoi' / tracking page directly.",
+    "Enter your number exactly as shown, with no spaces, and submit to see the latest status and scan history.",
+    "Check the timeline for events such as collection, sorting, out for delivery, or delivery to a Pickup point.",
+    "Or paste the same number into Parceler to follow it alongside your other carriers in one place, without switching back to laposte.fr."
+  ],
+  "faqs": [
+    {
+      "q": "What does a La Poste tracking number look like?",
+      "a": "Tracked mail and international items usually use the 13-character UPU format: two letters, nine digits, then two letters, often ending in FR (for example 1A234567890FR). Colissimo parcels typically use a longer all-numeric number. Enter it without spaces."
+    },
+    {
+      "q": "Where do I find my La Poste tracking number?",
+      "a": "It's in the shipping confirmation email from the seller, on the receipt if you posted the item at a bureau de poste, or in your account order details. For returns, it's printed on the label or drop-off slip."
+    },
+    {
+      "q": "Why is my La Poste tracking not updating?",
+      "a": "Parcels often sit between scans while moving through sorting platforms, over weekends, or during customs, so gaps of a day or two are normal. International items can also go quiet during the handoff to the destination country's postal operator. If there's no movement for several days, contact La Poste with your number."
+    },
+    {
+      "q": "How long does La Poste delivery take?",
+      "a": "Domestic Colissimo parcels in France are generally delivered within about 2 business days, Chronopost express is typically next business day, and international times vary widely by destination and customs. Tracked letters move on standard mail timelines, which are a bit slower than parcels."
+    },
+    {
+      "q": "What does 'remis au gardien' or delivered to a Pickup point mean?",
+      "a": "La Poste may leave a parcel with a building concierge (gardien), at your local post office, or at a chosen Pickup relay/locker if no one is home. The tracking status will name the location, and you'll usually need ID and the tracking number to collect it."
+    },
+    {
+      "q": "My La Poste parcel is stuck in customs. What now?",
+      "a": "International parcels entering or leaving France pass through customs, which can pause tracking for days and sometimes require you to pay duties or VAT before release. Watch for a notice from La Poste or customs; the package moves again once any fees are paid and clearance is complete."
+    },
+    {
+      "q": "Can I track a La Poste parcel sent from another country?",
+      "a": "Yes, if it carries a UPU-format number you can track it on laposte.fr once it reaches the French network, and the originating country's postal site may show earlier scans. Parceler stitches both ends together so you see the full journey under one number."
+    },
+    {
+      "q": "How do I contact La Poste about a delivery problem?",
+      "a": "You can reach La Poste through the customer service section on laposte.fr, by phone, or in person at a post office; have your tracking number ready. For lost or damaged parcels, you may need to open a claim (réclamation) online."
+    },
+    {
+      "q": "What's the difference between Colissimo, Chronopost, and Lettre Suivie?",
+      "a": "Colissimo is the standard trackable parcel service, Chronopost is the express option for faster guaranteed delivery, and Lettre Suivie is tracked mail for letters and small items. All three generate tracking events you can follow on laposte.fr or in Parceler."
+    },
+    {
+      "q": "Can I see all my La Poste shipments in one place?",
+      "a": "La Poste's site tracks numbers one at a time, but Parceler lets you save multiple La Poste numbers, and parcels from other carriers, in a single dashboard so you can monitor everything together."
+    }
+  ],
+  "reviewed": true
+}

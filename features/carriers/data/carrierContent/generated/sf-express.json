@@ -1,0 +1,94 @@
+{
+  "slug": "sf-express",
+  "intro": "SF Express (Shunfeng) is China's premium express courier, the one people pick when speed and reliability matter more than saving a few yuan. If you've ordered from a Chinese marketplace, bought direct from a brand in Shenzhen or Guangzhou, or you're shipping documents across Asia, there's a good chance your parcel is moving on SF's network. Drop your SF tracking number in below and Parceler pulls the live status without bouncing you between Chinese and English pages.",
+  "aboutLong": "SF Express was founded in 1993 in Shunde, Guangdong, and grew from a small Hong Kong-to-mainland courier into one of the largest integrated logistics companies in Asia. It's known for running its own infrastructure rather than relying entirely on third parties: a dedicated cargo airline (SF Airlines), a major air hub in Ezhou, thousands of ground vehicles, and a dense network of self-operated branches across China. That vertical integration is why SF is the carrier Chinese shoppers reach for when they want something to arrive fast and intact, and why higher-value electronics, fresh food, and time-sensitive documents often ship with it.\n\nFor recipients, an SF parcel typically starts at a collection point or merchant warehouse, moves through a regional sorting hub, and then travels by air or line-haul truck to a destination depot for last-mile delivery. International shipments add a customs clearance step in both the origin and destination country, which is the stage where tracking can sit quiet for a day or two. SF operates in China and Hong Kong under sf-express.com and serves overseas markets through SF International, so a single shipment can hand off between its domestic and cross-border systems before it reaches your door.",
+  "services": [
+    {
+      "name": "Domestic Express",
+      "blurb": "SF's core next-day and same-province courier service across mainland China, prized for speed and careful handling."
+    },
+    {
+      "name": "SF International",
+      "blurb": "Cross-border express to and from China covering much of Asia, Europe, and North America, with customs handling built in."
+    },
+    {
+      "name": "Same-Day & Instant Delivery",
+      "blurb": "Intra-city same-day options including SF Instant for urgent documents and goods picked up and delivered within hours."
+    },
+    {
+      "name": "Cold Chain & Fresh",
+      "blurb": "Temperature-controlled shipping for fresh food, seafood, and pharmaceuticals, a segment SF has invested in heavily."
+    },
+    {
+      "name": "Freight & Heavy Cargo",
+      "blurb": "Less-than-truckload and bulk freight services for larger or palletized shipments beyond standard parcels."
+    },
+    {
+      "name": "eCommerce Logistics",
+      "blurb": "Warehousing, fulfillment, and delivery for online sellers shipping out of China to domestic and overseas buyers."
+    }
+  ],
+  "facts": {
+    "founded": "1993",
+    "hq": "Shenzhen, Guangdong, China",
+    "shippingTypes": [
+      "Express",
+      "International",
+      "Same-day",
+      "Cold chain",
+      "Freight",
+      "eCommerce fulfillment"
+    ],
+    "trackingFormatNote": "SF Express tracking numbers (运单号) are usually 12 to 15 digits and all-numeric, often beginning with SF for international waybills. Domestic numbers are commonly 12 or 13 digits with no letters."
+  },
+  "trackingGuide": [
+    "Find your SF Express waybill number (运单号) on the shipping label, your order confirmation, or the merchant's dispatch email — it's the 12-15 digit number, sometimes prefixed with SF.",
+    "Go to sf-express.com (or the regional SF International site) and locate the tracking / 'Track' box on the homepage.",
+    "Enter the waybill number and submit; for some shipments SF asks for the last four digits of the sender's or recipient's phone number as a privacy check.",
+    "Read the status timeline from bottom to top — pickup, sorting hub, departure, customs clearance for international parcels, then out for delivery.",
+    "If the SF site is slow to load or stuck on Chinese, paste the same number into Parceler to see the unified status in one place without switching languages or sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does an SF Express tracking number look like?",
+      "a": "Most SF waybills are 12 to 15 digits and all numbers. International shipments often carry an SF prefix, while domestic mainland numbers are usually 12 or 13 plain digits. If your number has a different format, double-check whether the parcel was actually handed to SF or to a partner carrier for the last mile."
+    },
+    {
+      "q": "Why is my SF Express tracking not updating?",
+      "a": "The two most common reasons are customs and hub transit. International parcels can sit on the same status for 24-72 hours while clearing customs, and during peak periods like Singles' Day (11.11) or Chinese New Year, scans between sorting hubs can lag. If nothing changes for more than four or five days, contact SF or the seller. Parceler keeps polling for new scans so you don't have to refresh manually."
+    },
+    {
+      "q": "How long does SF Express delivery take?",
+      "a": "Within mainland China, SF's standard express is often next-day or even same-day for major cities, which is part of why it's the premium option. International delivery typically runs 3-7 business days depending on the destination and customs, though remote routes can take longer."
+    },
+    {
+      "q": "Does SF Express handle customs for international shipments?",
+      "a": "Yes — SF International includes customs clearance, and you'll usually see a 'customs' or 'clearance' entry in the tracking timeline. You may still be asked to pay import duties or VAT in the destination country, and the parcel can pause until that's settled. SF or its local partner will normally contact you if action is needed."
+    },
+    {
+      "q": "Why does my SF tracking sometimes show in Chinese?",
+      "a": "SF's domestic system (sf-express.com) defaults to Chinese, and some scan events are only recorded in Chinese even on the international view. Parceler translates and standardizes those events so you can read the full journey in your own language."
+    },
+    {
+      "q": "My SF parcel asks for a phone number to track — is that normal?",
+      "a": "Yes. For privacy, SF often requires the last four digits of the sender's or recipient's phone number before showing the full timeline. If you don't have it, ask the seller, or track through Parceler which surfaces the available status without that extra step."
+    },
+    {
+      "q": "How do I contact SF Express customer service?",
+      "a": "SF's mainland China hotline is 95338, and SF International has regional support lines and online chat through its local websites. Have your waybill number ready. If the issue is with the seller's dispatch rather than the delivery itself, contacting the merchant is often faster."
+    },
+    {
+      "q": "Can I track an SF Express parcel without going to the SF website?",
+      "a": "Yes. Paste your SF waybill number into Parceler and it fetches the live status directly, so you don't have to navigate the SF site, switch languages, or guess which regional portal to use. It's handy when one order moves between SF's domestic and international systems."
+    },
+    {
+      "q": "What does 'in transit' or a hub scan mean on SF tracking?",
+      "a": "A hub or sorting-center scan means your parcel has reached a regional facility and is being routed onward, usually by air or line-haul truck. It's a normal step and doesn't indicate a problem — the next meaningful update is typically the arrival scan at your destination city's depot."
+    },
+    {
+      "q": "Is SF Express the same as the seller's chosen courier?",
+      "a": "Not always. Many Chinese sellers offer SF as a faster paid upgrade, while cheaper shipping may use ePacket or another courier. Check your order's shipping method; if it says SF or your number matches the SF format, you can track it on sf-express.com or through Parceler."
+    }
+  ],
+  "reviewed": true
+}

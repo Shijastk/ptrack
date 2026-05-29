@@ -2,7 +2,6 @@ import type { DirectoryCarrier } from '@/features/carriers/data/carrierSource'
 import { GlobeIcon, MessageCircleIcon, PhoneIcon } from '@/components/ui/Icons'
 
 export function ContactSection({ carrier }: { carrier: DirectoryCarrier }) {
-  console.log(carrier,"carreies")
   return (
     <section className="mx-auto max-w-[1160px] px-6 py-20" data-reveal="up">
       <h2 className="text-2xl font-extrabold text-navy md:text-3xl">

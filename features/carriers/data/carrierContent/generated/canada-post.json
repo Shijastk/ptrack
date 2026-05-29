@@ -1,0 +1,89 @@
+{
+  "slug": "canada-post",
+  "intro": "Canada Post is the country's national postal service, the carrier behind most domestic letter mail and a huge share of the parcels that land on Canadian doorsteps. If you've ordered from a Canadian retailer or are waiting on something arriving from abroad, there's a good chance the final leg is being handled by a Canada Post letter carrier or one of its red-and-white delivery vans. Drop your tracking number into Parceler and we'll pull its latest scan without you having to hunt for the right website.",
+  "aboutLong": "Canada Post Corporation is the federal Crown corporation responsible for postal service across Canada, with roots in colonial mail systems and a national network that today reaches every address in the country — from dense urban condos to remote northern communities. It runs one of the most extensive last-mile delivery operations in North America, combining mechanized sorting plants, a fleet of delivery vehicles, and the familiar network of post offices and franchise outlets inside drugstores and convenience shops where Canadians pick up packages and buy postage.\n\nMost parcels move through a regional sorting plant after induction, get routed toward the destination community, and are delivered either to the door, a community mailbox, or held for pickup at a nearby outlet if no one is home. Canada Post is also the default handoff partner for many international shipments entering Canada: items sent through foreign postal systems and services like USPS are passed to Canada Post for customs processing and final delivery, which is why a tracking number that started life elsewhere often ends up showing Canada Post scans.",
+  "services": [
+    {
+      "name": "Regular Parcel",
+      "blurb": "Canada Post's economical ground service for domestic shipments, with delivery typically taking a few business days depending on distance."
+    },
+    {
+      "name": "Expedited Parcel",
+      "blurb": "A faster domestic option with delivery standards quicker than Regular Parcel, popular with online retailers for everyday orders."
+    },
+    {
+      "name": "Xpresspost",
+      "blurb": "Time-defined domestic delivery, often next-business-day within a city and a few days nationally, with a money-back delivery guarantee."
+    },
+    {
+      "name": "Priority",
+      "blurb": "Canada Post's fastest domestic service, offering next-business-day delivery to major centres with guaranteed timeframes and signature options."
+    },
+    {
+      "name": "International parcel & Xpresspost International",
+      "blurb": "Cross-border and overseas shipping with tracking to many destinations, including expedited international options for time-sensitive parcels."
+    },
+    {
+      "name": "FlexDelivery and pickup at postal outlets",
+      "blurb": "Lets recipients redirect parcels to a chosen post office for secure pickup rather than home delivery."
+    }
+  ],
+  "facts": {
+    "hq": "Ottawa, Ontario, Canada",
+    "shippingTypes": [
+      "Domestic parcel",
+      "Expedited parcel",
+      "Xpresspost",
+      "Priority",
+      "International parcel",
+      "Letter mail"
+    ],
+    "trackingFormatNote": "Canada Post tracking numbers are usually 16 digits (e.g. 1234 5678 9012 3456). International items handled through the postal system often use a 13-character UPU format with two letters, nine digits, and a country suffix ending in CA (e.g. RA123456785CA)."
+  },
+  "trackingGuide": [
+    "Find your tracking number — Canada Post calls it a 'tracking' or 'item' number; it's usually a 16-digit number or a 13-character code like RA123456785CA on your receipt or shipping confirmation email.",
+    "Go to canadapost-postescanada.ca and locate the 'Track' box on the homepage, or open the Track a Package page directly.",
+    "Enter your tracking number (multiple numbers can be checked at once) and submit to see the latest scan and delivery progress.",
+    "Review the status history, including the expected delivery date and whether the item is in transit, out for delivery, or held at an outlet for pickup.",
+    "Alternatively, paste the same number into Parceler to see Canada Post's updates alongside any other carrier involved, without switching sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Canada Post tracking number look like?",
+      "a": "Most domestic Canada Post numbers are 16 digits, often shown grouped like 1234 5678 9012 3456. International items routed through the postal network usually use a 13-character format: two letters, nine digits, and a CA country code at the end, such as RA123456785CA. Either type can be entered on Canada Post's site or into Parceler."
+    },
+    {
+      "q": "How long does Canada Post delivery take?",
+      "a": "It depends on the service. Priority and Xpresspost are time-defined — often next business day to major centres or within a few days nationally — while Expedited and Regular Parcel are slower and vary with distance, typically several business days. Deliveries to remote and northern communities take longer, and Canada Post publishes expected dates with each tracking result."
+    },
+    {
+      "q": "Why is my Canada Post tracking not updating?",
+      "a": "Gaps are normal between major scan points — a parcel can sit 'in transit' for a day or two while moving between sorting plants without a new scan. Weather, peak-season volume, or customs processing on international items can also pause updates. If there's been no movement for several business days past the expected date, it's worth contacting Canada Post. Parceler refreshes the status automatically so you'll see new scans as soon as they post."
+    },
+    {
+      "q": "My package is coming from the US or overseas — why does Canada Post show up?",
+      "a": "For most postal shipments, the origin country's service (like USPS) hands the item to Canada Post once it reaches Canada. Canada Post then handles customs clearance and final delivery, so the tracking often switches from foreign scans to Canada Post scans partway through the journey. Parceler links these together so you can follow the whole route under one number."
+    },
+    {
+      "q": "What does 'item being processed' or 'in transit' mean?",
+      "a": "'Item processed' means your parcel was scanned at a sorting facility and is moving through the network; 'in transit' means it's on its way between locations. Neither requires action from you — the next meaningful update is usually 'out for delivery,' which means a carrier has it on the truck that day."
+    },
+    {
+      "q": "How will Canada Post handle customs and duties on international parcels?",
+      "a": "Imported items may be assessed customs duties, GST/HST, and a small handling fee by the Canada Border Services Agency, collected on Canada Post's behalf. If charges apply, you'll typically pay them at delivery or when picking the parcel up at a postal outlet, and tracking may show the item held during customs review."
+    },
+    {
+      "q": "What happens if I'm not home for a Canada Post delivery?",
+      "a": "Depending on the item and your address, the carrier may leave it in a safe spot or community mailbox, or leave a delivery notice card and take the parcel to a nearby post office or franchise outlet for pickup. Tracking will show where it's held and how long you have to collect it, usually with ID required."
+    },
+    {
+      "q": "How do I contact Canada Post about a delayed or lost parcel?",
+      "a": "Canada Post offers online support through its website, including a help centre and the option to file a service ticket or delivery inquiry, plus a customer service phone line. Have your tracking number and, for purchases, your sender or order details ready. For guaranteed services like Priority and Xpresspost, ask about the delivery guarantee if it arrives late."
+    },
+    {
+      "q": "Can I track multiple Canada Post parcels at once?",
+      "a": "Yes — Canada Post's track tool accepts several tracking numbers in one search. If you're juggling shipments from different carriers, Parceler lets you keep them all on one screen and watch each one's status without re-entering numbers on multiple sites."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "thailand-post",
+  "intro": "Thailand Post (ไปรษณีย์ไทย) is the national postal operator that handles everything from a single postcard sent across Bangkok to international EMS parcels flying to a buyer overseas. If you've ordered from a Thai seller on Shopee, Lazada, or an independent shop, there's a good chance your package is moving through one of its thousands of post offices. Drop your tracking number into Parceler and follow it from pickup to your doorstep without juggling separate carrier sites.",
+  "aboutLong": "Thailand Post is the state-owned postal company of Thailand, with roots going back to the postal and telegraph service founded under King Chulalongkorn (Rama V) in 1883. It operates as Thailand Post Company Limited today, running a nationwide network of post offices and distribution centers that reaches every province, from central Bangkok to remote districts. Beyond traditional mail, it has become a major backbone for Thai eCommerce, moving a huge share of the country's online-order parcels.\n\nDomestically, items are collected at local post offices or via pickup, sorted through regional mail centers, and delivered by Thailand Post's own carriers. For international shipments, parcels are processed through Bangkok's main exchange and customs facilities before being handed off to the destination country's postal service, which is why an EMS or Registered Mail item tracked from abroad often shows a Thailand Post origin scan followed by gaps until it lands in the receiving network.",
+  "services": [
+    {
+      "name": "EMS (Express Mail Service)",
+      "blurb": "Thailand Post's fastest domestic and international option for time-sensitive parcels, with priority handling and end-to-end tracking."
+    },
+    {
+      "name": "Registered Mail",
+      "blurb": "Trackable, signature-backed delivery for documents and smaller items, both within Thailand and worldwide."
+    },
+    {
+      "name": "International Parcel & ePacket",
+      "blurb": "Cross-border shipping for eCommerce sellers and individuals, routed through customs and handed to the destination postal operator."
+    },
+    {
+      "name": "Domestic Parcel Service",
+      "blurb": "Standard nationwide parcel delivery covering every province, widely used to fulfill Shopee and Lazada orders."
+    },
+    {
+      "name": "Logispost / Same-day & Next-day",
+      "blurb": "Faster courier-style delivery tiers aimed at urban areas and online retailers needing quicker turnaround."
+    }
+  ],
+  "facts": {
+    "founded": "1883",
+    "hq": "Bangkok, Thailand",
+    "shippingTypes": [
+      "Domestic parcel",
+      "EMS express",
+      "Registered mail",
+      "International parcel",
+      "ePacket"
+    ],
+    "trackingFormatNote": "International items typically use the UPU S10 format: two letters indicating service (e.g. EMS often starts with E, Registered with R), nine digits, and a TH country suffix — for example EX123456789TH or RP123456789TH. Domestic-only barcodes may be all-numeric (around 13 digits)."
+  },
+  "trackingGuide": [
+    "Find your tracking number on your shipping receipt, seller confirmation, or marketplace order page (look for a 13-character code ending in TH for international items).",
+    "Go to track.thailandpost.co.th (the official Track & Trace page on thailandpost.co.th).",
+    "Enter your tracking number in the search box — you can paste several numbers at once, separated by commas, to check multiple parcels.",
+    "Complete any verification prompt, then submit to see the scan history and current status.",
+    "For a unified view across Thailand Post and any onward carrier, paste the same number into Parceler instead of switching between sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Thailand Post tracking number look like?",
+      "a": "International items follow the UPU format: two letters, nine digits, and TH at the end (for example EX123456789TH for EMS or RP123456789TH for registered mail). Domestic-only shipments may instead use an all-numeric barcode of about 13 digits. If your number ends in TH, it originated with Thailand Post."
+    },
+    {
+      "q": "Why is my Thailand Post tracking not updating?",
+      "a": "Gaps are common during transit, especially for international parcels. After the export scan in Bangkok, an item can go quiet for several days while it's in flight or waiting in destination-country customs before the local postal service scans it again. Domestic delays often clear within a day or two. Parceler keeps polling for new scans so you don't have to refresh manually."
+    },
+    {
+      "q": "How long does Thailand Post delivery take?",
+      "a": "Domestic EMS is typically 1–3 business days, while standard domestic parcels usually arrive within 2–5 days depending on the province. International EMS often runs about 5–14 days, but customs, holidays, and the destination postal service can push that longer."
+    },
+    {
+      "q": "How do I track an international Thailand Post (EMS) parcel after it leaves Thailand?",
+      "a": "Thailand Post tracking shows the journey up to export, then the destination country's postal carrier (such as USPS, Royal Mail, or Canada Post) takes over the scans. The same tracking number usually works on both sites — Parceler stitches these legs together so you see the whole route in one place."
+    },
+    {
+      "q": "Does Thailand Post handle customs for international shipments?",
+      "a": "Outbound items pass through Thailand's customs at the Bangkok exchange before departure, and inbound or destination-side duties are handled by the receiving country's customs and postal service. Any taxes owed are generally collected by the destination carrier, not Thailand Post."
+    },
+    {
+      "q": "What does 'item left the country of origin' or similar status mean?",
+      "a": "It means your parcel has cleared the export facility in Thailand and is in transit to the destination country. The next meaningful scan typically appears once it arrives and enters the local postal network, which can take several days for long-haul routes."
+    },
+    {
+      "q": "Can I track Shopee or Lazada orders shipped by Thailand Post here?",
+      "a": "Yes. Marketplace orders fulfilled via Thailand Post carry a standard tracking number you can enter on Parceler or on track.thailandpost.co.th. Some marketplaces also relabel parcels, so use the number shown on your order's shipping detail."
+    },
+    {
+      "q": "How do I contact Thailand Post about a delayed or lost parcel?",
+      "a": "Thailand Post operates a customer contact center (1545 within Thailand) and offers inquiries through its website at thailandpost.co.th, as well as in person at any post office. Have your tracking number and receipt ready, since claims for registered or EMS items reference those records."
+    },
+    {
+      "q": "My tracking number isn't recognized — what should I do?",
+      "a": "Newly created labels can take a few hours to appear in the system after the first scan, so wait and try again. Double-check for mistyped characters (the letter O versus zero is a common slip), and confirm the number actually ends in TH for Thailand Post items rather than belonging to another carrier."
+    }
+  ],
+  "reviewed": true
+}

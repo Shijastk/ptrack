@@ -1,31 +1,45 @@
 import type { Metadata } from 'next'
+import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import {
   CARRIER_BY_SLUG,
   CARRIER_DIRECTORY,
-  POPULAR_SLUGS,
 } from '@/features/carriers/data/carrierSource'
+import {
+  CARRIER_CONTENT_SLUGS,
+  getCarrierContent,
+  hasCarrierContent,
+} from '@/features/carriers/data/carrierContent'
+import { absoluteUrl } from '@/lib/seo/metadata'
 import { TrackingBox } from './TrackingBox'
-import { CarrierFAQ } from './CarrierFAQ'
+import { CarrierFAQ, type CarrierFAQItem } from './CarrierFAQ'
 import { ChevronRightIcon, HelpCircleIcon } from '@/components/ui/Icons'
 import { buildFAQ } from '@/features/carriers/utils/buildFAQ'
 import { CarrierHero } from '@/components/sections/carriers/detail/CarrierHero'
 import { CarrierAbout } from '@/components/sections/carriers/detail/CarrierAbout'
+import { CarrierServices } from '@/components/sections/carriers/detail/CarrierServices'
+import { CategoryHighlight } from '@/components/sections/carriers/detail/CategoryHighlight'
 import { HowToTrack } from '@/components/sections/carriers/detail/HowToTrack'
 import { ComparisonTable } from '@/components/sections/carriers/detail/ComparisonTable'
 import { WhyParceler } from '@/components/sections/carriers/detail/WhyParceler'
 import { ContactSection } from '@/components/sections/carriers/detail/ContactSection'
 import { MarketplaceStrip } from '@/components/sections/carriers/detail/MarketplaceStrip'
 import { RelatedCarriers } from '@/components/sections/carriers/detail/RelatedCarriers'
+import {
+  getCarrierAccent,
+  getCategoryProfile,
+  type CarrierSectionKey,
+} from '@/features/carriers/utils/carrierTheme'
 
 interface PageProps {
   params: Promise<{ id: string }>
 }
 
 export function generateStaticParams() {
-  return POPULAR_SLUGS.map((id) => ({ id }))
+  // Pre-render the carriers that have reviewed, indexable unique content.
+  return Array.from(CARRIER_CONTENT_SLUGS).map((id) => ({ id }))
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -42,7 +56,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       ? `Track your ${carrier.name} parcel in real time. ${carrier.description}`
       : `Track your ${carrier.name} parcel in real time with Parceler.`,
     alternates: { canonical: `/carriers/${carrier.id}` },
-    robots: { index: false, follow: true },
+    // Only index carriers that have reviewed, unique content — keeps thin/
+    // duplicate long-tail pages out of the index until they are filled in.
+    robots: { index: hasCarrierContent(id), follow: true },
   }
 }
 
@@ -52,15 +68,66 @@ export default async function CarrierDetailPage({ params }: PageProps) {
 
   if (!carrier) notFound()
 
-  const faqItems = buildFAQ(carrier)
+  const content = await getCarrierContent(id)
+
+  const faqItems: CarrierFAQItem[] = content?.faqs?.length
+    ? content.faqs.map((item, i) => ({
+        id: `faq-${i}`,
+        question: item.q,
+        answer: item.a,
+      }))
+    : buildFAQ(carrier)
 
   const related = CARRIER_DIRECTORY
     .filter((c) => c.category === carrier.category && c.id !== carrier.id)
     .sort((a, b) => (b.popular ? 1 : 0) - (a.popular ? 1 : 0))
     .slice(0, 6)
 
+  // Per-carrier brand accent + category-driven section order, so no two detail
+  // pages render as the same template.
+  const accent = getCarrierAccent(carrier)
+  const profile = getCategoryProfile(carrier.category)
+
+  const sectionMap: Record<CarrierSectionKey, ReactNode> = {
+    about: <CarrierAbout key="about" carrier={carrier} content={content} />,
+    services: <CarrierServices key="services" carrier={carrier} content={content} />,
+    highlight: <CategoryHighlight key="highlight" carrier={carrier} accent={accent} />,
+    howto: <HowToTrack key="howto" carrier={carrier} content={content} />,
+    comparison: <ComparisonTable key="comparison" carrier={carrier} />,
+  }
+
+  // Structured data — only emitted for indexed (content-having) carriers.
+  const jsonLd = content
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Carriers', item: absoluteUrl('/carriers') },
+              { '@type': 'ListItem', position: 2, name: carrier.name, item: absoluteUrl(`/carriers/${carrier.id}`) },
+            ],
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: faqItems.map((item) => ({
+              '@type': 'Question',
+              name: item.question,
+              acceptedAnswer: { '@type': 'Answer', text: item.answer },
+            })),
+          },
+        ],
+      }
+    : null
+
   return (
     <main>
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       <div className="mx-auto flex max-w-[1160px] items-center gap-2 px-6 py-4 text-sm text-muted">
         <Link href="/carriers" className="text-orange hover:underline">
           Carriers
@@ -69,15 +136,11 @@ export default async function CarrierDetailPage({ params }: PageProps) {
         <span className="text-slate">{carrier.name}</span>
       </div>
 
-      <CarrierHero carrier={carrier} />
+      <CarrierHero carrier={carrier} content={content} accent={accent} />
 
       <TrackingBox carrierName={carrier.name} carrierSlug={carrier.id} />
 
-      <CarrierAbout carrier={carrier} />
-
-      <HowToTrack carrier={carrier} />
-
-      <ComparisonTable carrier={carrier} />
+      {profile.sectionOrder.map((key) => sectionMap[key])}
 
       <WhyParceler carrier={carrier} />
 

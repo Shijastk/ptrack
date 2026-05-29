@@ -1,0 +1,90 @@
+{
+  "slug": "yamato",
+  "intro": "Yamato Transport is the company behind Japan's iconic \"Kuroneko\" (black cat) parcel service, the takkyubin door-to-door network that most online orders inside Japan ride on. If you're waiting on a package shipped from a Japanese shop or a Mercari/Rakuten seller, there's a good chance Yamato is the one carrying it. Drop your number into Parceler and we'll pull the latest scan so you don't have to wrestle with the Japanese-language tracking screen.",
+  "aboutLong": "Yamato Transport, known to almost everyone in Japan simply by its black-cat-carrying-a-kitten logo, more or less invented the modern Japanese parcel-delivery market when it launched its Takkyubin home-delivery service in 1976. Today it's the dominant last-mile carrier for domestic e-commerce in Japan, running a dense network of neighborhood sales offices, convenience-store drop-off points, and \"Kuroneko Members\" lockers and pickup spots. Its sorting hubs and the famous redelivery system (where a missed delivery slip lets you rebook a precise two-hour time window) are the reason it set the standard for reliable next-day shipping across the country.\n\nFor most recipients, a Yamato parcel flows from a seller or warehouse into a regional Yamato base, gets sorted, and is handed to a local driver for door-to-door delivery, often with the option to specify a delivery date and time slot. For shipments crossing borders, Yamato's international arm (UGX / International TA-Q-BIN) hands off to or from partner carriers and customs, which is where cross-border parcels can sit for a day or two before a domestic scan reappears.",
+  "services": [
+    {
+      "name": "TA-Q-BIN (Takkyubin)",
+      "blurb": "Yamato's flagship door-to-door home-delivery service for domestic parcels, with selectable delivery dates and two-hour time windows."
+    },
+    {
+      "name": "Nekopos",
+      "blurb": "A flat-rate small-packet service popular with Mercari and online sellers for thin items that fit in a mailbox, delivered without a signature."
+    },
+    {
+      "name": "Cool TA-Q-BIN",
+      "blurb": "Temperature-controlled chilled and frozen delivery for food, seafood, and perishables, a service Japanese gift and grocery shops lean on heavily."
+    },
+    {
+      "name": "International TA-Q-BIN / UGX",
+      "blurb": "Cross-border parcel and document delivery between Japan and overseas markets, with customs handling on the international leg."
+    },
+    {
+      "name": "Takkyubin Compact / EAZY",
+      "blurb": "E-commerce-focused options including compact flat-rate boxes and EAZY, which supports contactless drop-off at the door, lockers, or designated spots."
+    }
+  ],
+  "facts": {
+    "founded": "1919",
+    "hq": "Tokyo, Japan",
+    "shippingTypes": [
+      "Domestic parcel (TA-Q-BIN)",
+      "Small packet (Nekopos)",
+      "Cool/temperature-controlled",
+      "International parcel"
+    ],
+    "trackingFormatNote": "Yamato slip numbers (oazukari/伝票番号) are typically 12 digits, usually shown grouped as 4-4-4 (e.g. 1234-5678-9012).",
+    "supportHours": "Yamato's customer service phone lines generally operate daily, roughly 8:00 to 21:00 Japan time (JST); hours can vary by line and holidays."
+  },
+  "trackingGuide": [
+    "Find your 12-digit Yamato slip number (伝票番号) on the shipping receipt, the seller's confirmation email, or your marketplace order page.",
+    "Go to kuronekoyamato.co.jp and look for the tracking box labeled 'お荷物お問い合わせ' (parcel inquiry) on the homepage.",
+    "Enter the slip number (you can paste it with or without the dashes) and submit to see the latest status and scan history.",
+    "Read the status line: '配達完了' means delivered, '配達中' means out for delivery, and '輸送中' means in transit between bases.",
+    "If a delivery was missed, use the same screen or the slip's QR code to rebook a delivery date and time window.",
+    "To skip the Japanese interface entirely, paste the same number into Parceler and track it in your own language alongside any other carriers."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Yamato Transport tracking number look like?",
+      "a": "It's normally a 12-digit slip number (伝票番号), often printed in three groups of four like 1234-5678-9012. You can enter it with or without the dashes; both Yamato's site and Parceler accept either."
+    },
+    {
+      "q": "Where do I find my Yamato slip number?",
+      "a": "It's on the paper shipping receipt if you mailed something, or in the dispatch/shipping email from the shop. On marketplaces like Mercari, Rakuten, or Amazon Japan it appears on the order's shipping details once the seller hands the parcel to Yamato."
+    },
+    {
+      "q": "My Yamato tracking isn't updating — what's wrong?",
+      "a": "The most common reasons are that the seller created the label but hasn't physically dropped the parcel off yet, or it's mid-transfer between sorting bases and hasn't been scanned. International parcels can also go quiet for a day or two while clearing customs. If there's no movement for several days after the ship date, contact the seller first, then Yamato."
+    },
+    {
+      "q": "What do Yamato's status messages mean?",
+      "a": "Common ones: '荷物受付' (parcel accepted), '輸送中' (in transit), '配達中' or '配達予定' (out for / scheduled for delivery), '配達完了' (delivered), and '持戻り' (returned to depot after a missed delivery). Parceler translates these into plain status labels so you don't have to decode the Japanese."
+    },
+    {
+      "q": "Can I choose or change my delivery time with Yamato?",
+      "a": "Yes — Takkyubin lets you pick a delivery date and a two-hour time slot, and if you miss a delivery you can rebook using the slip number, the QR code on the absence notice, or the Kuroneko Members app/LINE account."
+    },
+    {
+      "q": "How long does Yamato delivery take inside Japan?",
+      "a": "Domestic TA-Q-BIN is often next-day or within a couple of days depending on the route; deliveries between nearby regions can arrive the day after pickup. Remote islands, peak seasons, and weather can add time."
+    },
+    {
+      "q": "Does Yamato deliver internationally, and what about customs?",
+      "a": "Yes, through International TA-Q-BIN / UGX. International shipments pass through customs in the destination country, which can cause a pause in scans and may involve duties or taxes payable by the recipient before the parcel is released for local delivery."
+    },
+    {
+      "q": "What's the difference between Nekopos and regular TA-Q-BIN?",
+      "a": "Nekopos is a flat-rate service for small, thin items that fit in a mailbox and is delivered without a signature — it's what many Mercari and small online sellers use. Regular TA-Q-BIN is the full door-to-door parcel service with time-slot selection and handover at the door."
+    },
+    {
+      "q": "How do I contact Yamato Transport?",
+      "a": "You can reach Yamato through its customer service phone lines, the Kuroneko Members account, or its official LINE account for redelivery and inquiries; details are on kuronekoyamato.co.jp. For a missed delivery, the absence notice slip itself has the fastest rebooking options."
+    },
+    {
+      "q": "Can I track a Yamato parcel without using the Japanese website?",
+      "a": "Yes. Parceler reads the same Yamato slip number and shows the status in your language, which is handy if you ordered from a Japanese shop and don't read Japanese — and you can watch it next to parcels from other carriers in one place."
+    }
+  ],
+  "reviewed": true
+}

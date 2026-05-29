@@ -1,0 +1,87 @@
+{
+  "slug": "tnt",
+  "intro": "TNT Express is the Dutch-born express network that became a household name across Europe for fast door-to-door delivery, particularly for business shipments and time-sensitive parcels. Since 2016 it has been part of FedEx, so a TNT label you receive today is increasingly handled through FedEx's global infrastructure. If you're holding a TNT consignment number and waiting on a package, this page shows how to read it and where to follow your shipment in real time.",
+  "aboutLong": "TNT Express grew out of Australian roots but built its modern identity in the Netherlands, with operations headquartered in Hoofddorp near Amsterdam. For decades it ran one of Europe's densest road and air express networks, known especially for next-day and time-definite delivery between European countries and for moving freight and documents for businesses. Its yellow-and-white vans and the heavily used Liège air hub in Belgium made it a backbone of intra-European express logistics. FedEx acquired TNT Express in 2016, and the two networks have been progressively integrated.\n\nIn practice, a TNT parcel is usually collected from a business or shipper, consolidated at a regional depot, then moved by road across Europe or flown internationally before being handed to a local TNT/FedEx courier for the final leg. Because of the ongoing FedEx integration, many shipments now cross between the two systems, which is why a tracking number that starts on tnt.com sometimes surfaces fuller detail on the FedEx side. Parceler pulls these statuses together so you don't have to guess which portal to check.",
+  "services": [
+    {
+      "name": "European Road Express",
+      "blurb": "TNT's signature strength: time-definite next-day and economy road delivery between European countries via its dense depot and line-haul network."
+    },
+    {
+      "name": "International Air Express",
+      "blurb": "Worldwide door-to-door express through air hubs like Liège, with deadline-based options for urgent international parcels and documents."
+    },
+    {
+      "name": "Freight and Heavyweight",
+      "blurb": "Pallet and heavyweight freight services for B2B shippers moving larger consignments across Europe and beyond."
+    },
+    {
+      "name": "Time-Definite Delivery",
+      "blurb": "Guaranteed delivery windows such as before 9:00, 10:00, or 12:00 the next business day for shipments where timing matters."
+    },
+    {
+      "name": "Customs and Brokerage",
+      "blurb": "Import/export clearance support for international shipments, increasingly handled jointly with FedEx for cross-border parcels."
+    }
+  ],
+  "facts": {
+    "hq": "Hoofddorp, Netherlands",
+    "shippingTypes": [
+      "European road express",
+      "International air express",
+      "Freight",
+      "Time-definite delivery"
+    ],
+    "trackingFormatNote": "TNT consignment numbers are most often 9 digits (e.g. 123456789). You may also see longer alphanumeric references; since the FedEx integration, some shipments carry FedEx-style 12-digit numbers that track on fedex.com."
+  },
+  "trackingGuide": [
+    "Find your TNT consignment number on the shipping confirmation, label, or invoice from the sender (usually a 9-digit number).",
+    "Go to tnt.com and locate the tracking box on the homepage, or open the Track section.",
+    "Enter your consignment number and submit to see the latest scan, location, and estimated delivery.",
+    "If TNT shows little detail, try the same number on fedex.com, since many TNT shipments now move through FedEx's network.",
+    "Or paste the number into Parceler to track it in one place without deciding which portal to use."
+  ],
+  "faqs": [
+    {
+      "q": "What does a TNT Express tracking number look like?",
+      "a": "Most TNT consignment numbers are 9 digits, like 123456789. Some shipments use longer alphanumeric references, and because TNT is now part of FedEx, you may also receive a 12-digit FedEx-style number that tracks on fedex.com instead."
+    },
+    {
+      "q": "My TNT tracking isn't updating — what should I do?",
+      "a": "Scans can pause for a day or two during long road line-hauls, customs holds, or hub transfers, which is normal for cross-border express. If it's stuck for several days, check the same number on fedex.com, since the FedEx integration sometimes shows more recent detail. Parceler checks both for you automatically."
+    },
+    {
+      "q": "How long does TNT Express delivery take?",
+      "a": "Within Europe, TNT's road express typically delivers in 1-3 business days depending on distance, with time-definite options for next-business-day before 9:00, 10:00, or 12:00. International air express varies by destination and customs but is generally a few business days."
+    },
+    {
+      "q": "Why does my TNT shipment now show up on FedEx?",
+      "a": "FedEx acquired TNT Express in 2016 and has been merging the networks. As a result, many parcels booked under TNT are physically handled by FedEx, so tracking detail can appear on fedex.com even when the number came from a TNT label."
+    },
+    {
+      "q": "My TNT package is held in customs — what happens next?",
+      "a": "For international shipments, TNT (or FedEx as the integrated handler) clears your parcel through customs and may contact you for duties, taxes, or documents. The status usually reads as a customs clearance event; once cleared and any charges are paid, it returns to the delivery network. Delays of a day or two here are common."
+    },
+    {
+      "q": "Can I change the delivery or redirect a TNT parcel?",
+      "a": "Options depend on your country and whether the shipment is business or residential. Many TNT/FedEx deliveries offer rescheduling, a neighbour drop, or pickup-point collection via notifications or the tracking page. Contact TNT customer service for your region if the options don't appear online."
+    },
+    {
+      "q": "What do TNT statuses like 'In transit' or 'At depot' mean?",
+      "a": "'In transit' means your parcel is moving between facilities on road or air; 'At depot' or 'At delivery facility' means it has reached a local hub and is being prepared for the courier; 'Out for delivery' means it's on the van that day. A 'consignment received' scan is the first pickup event."
+    },
+    {
+      "q": "How do I contact TNT Express about my parcel?",
+      "a": "TNT has country-specific customer service contacts reachable through tnt.com, and for FedEx-integrated shipments you can also use FedEx support in your country. Have your consignment number ready, as it's the fastest way for an agent to locate your shipment."
+    },
+    {
+      "q": "Do I need an account to track a TNT shipment?",
+      "a": "No. You can track any TNT parcel with just the consignment number on tnt.com — no login required. Parceler also lets you follow it without an account or having to know whether to check TNT or FedEx."
+    },
+    {
+      "q": "Why is my TNT parcel taking longer than the estimate?",
+      "a": "Common causes are customs clearance on international parcels, peak-season volume, address or recipient issues, and handoffs during the ongoing FedEx network integration. The tracking history usually shows the most recent event explaining the holdup."
+    }
+  ],
+  "reviewed": true
+}

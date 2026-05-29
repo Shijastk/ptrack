@@ -1,0 +1,88 @@
+{
+  "slug": "inpost",
+  "intro": "If you shop online in Poland or much of Europe, there's a good chance your order is arriving in an InPost Paczkomat — one of those bright yellow parcel lockers you've probably passed on a street corner. InPost built its whole business around self-service locker delivery, so tracking an InPost parcel is usually about knowing when your code lands in your inbox and which locker to walk to. Drop your tracking number in below and Parceler pulls the latest status, no matter which store you ordered from.",
+  "aboutLong": "InPost is a Polish logistics company best known for pioneering the Paczkomat (parcel locker) network — automated lockers where shoppers collect and send packages 24/7 using a code instead of waiting for a courier at home. What started in Poland has grown into one of Europe's largest out-of-home delivery networks, with tens of thousands of lockers across Poland and a strong presence in markets like the UK, Italy, France, Spain, and the Benelux countries. For a huge share of online retailers in these regions, \"InPost locker\" is simply the default cheap, convenient shipping option at checkout.\n\nA typical InPost parcel flows from the retailer to a regional sorting depot, then out to the specific locker (or local courier route) the buyer chose. Once it's loaded into your chosen Paczkomat, InPost sends an SMS and email with a pickup code and PIN; you tap the code into the locker screen, a door pops open, and you grab your parcel. Home delivery and locker-to-locker sending work the same way under the hood, with each handoff scanned so the tracking timeline updates as the package moves.",
+  "services": [
+    {
+      "name": "Parcel Locker (Paczkomat) delivery",
+      "blurb": "InPost's signature service — your parcel is delivered to a self-service locker you collect from 24/7 using an SMS code and PIN."
+    },
+    {
+      "name": "Courier (to-door) delivery",
+      "blurb": "Standard home or office delivery by an InPost courier for shoppers who'd rather not collect from a locker."
+    },
+    {
+      "name": "Locker-to-locker sending",
+      "blurb": "Drop a package at one Paczkomat and have the recipient pick it up at another, paid and labelled through the InPost app."
+    },
+    {
+      "name": "eCommerce fulfilment & returns",
+      "blurb": "InPost integrates with thousands of online stores as a checkout shipping option and handles easy locker-based returns for retailers."
+    },
+    {
+      "name": "International delivery",
+      "blurb": "Cross-border shipping between InPost's European markets, connecting locker and courier networks across countries."
+    }
+  ],
+  "facts": {
+    "hq": "Kraków, Poland",
+    "shippingTypes": [
+      "Parcel locker (Paczkomat)",
+      "Courier to-door",
+      "Locker-to-locker",
+      "International / cross-border",
+      "Returns"
+    ],
+    "trackingFormatNote": "InPost tracking numbers are typically long numeric strings (often around 16-24 digits). For locker deliveries you'll also receive a separate short pickup code and PIN by SMS and email — that code is for opening the locker, not for tracking."
+  },
+  "trackingGuide": [
+    "Find your InPost tracking number — it's in the shipping confirmation email or SMS from the store, or in your InPost account/app.",
+    "Go to inpost.eu (or your country's InPost site) and locate the parcel tracking box on the homepage.",
+    "Paste your tracking number into the box and submit to see the current status and movement history.",
+    "For locker deliveries, watch for the SMS and email with your pickup code and PIN — that means the parcel has arrived at your Paczkomat.",
+    "Or skip the hunting and enter your number on Parceler to see the same InPost status in one place, alongside any other carriers handling your order."
+  ],
+  "faqs": [
+    {
+      "q": "What does my InPost tracking number look like?",
+      "a": "It's usually a long numeric string, commonly in the 16-24 digit range. Don't confuse it with the short pickup code and PIN you get by SMS — those are only for opening the locker, while the long number is what you enter to track the parcel."
+    },
+    {
+      "q": "My InPost tracking isn't updating — what's wrong?",
+      "a": "Status often pauses between scan points, like while a parcel sits at a sorting depot or moves between cities, so a gap of a day or so is normal. If it's stuck for several days, the label may have been created before the parcel was actually handed over, or there's a sorting backlog. Checking on Parceler can help since it shows the latest scan from InPost in one view."
+    },
+    {
+      "q": "How do I collect a parcel from an InPost locker?",
+      "a": "When your parcel reaches the Paczkomat you chose, InPost texts and emails you a pickup code and PIN. Go to that locker, enter the code (or scan it in the InPost app), enter the PIN if prompted, and the door with your parcel opens automatically."
+    },
+    {
+      "q": "How long does InPost delivery take?",
+      "a": "Within a single country, locker and courier deliveries are usually fast — often next-day or within a couple of business days once the retailer ships. Cross-border deliveries between InPost's European markets take longer. The retailer's checkout estimate is the best guide for your specific order."
+    },
+    {
+      "q": "How long do I have to pick up my parcel from the locker?",
+      "a": "InPost gives you a limited collection window — commonly around 48 hours after the parcel arrives, though this can vary by market and service. If you don't collect in time, the parcel is usually returned, so grab it promptly or check the app for any extension options."
+    },
+    {
+      "q": "Does InPost handle customs on international parcels?",
+      "a": "For cross-border shipments, customs clearance can add time and, for orders from outside the EU, possible duties or VAT. InPost's tracking will typically show a customs-related status while this is processed; any charges are usually settled before final delivery or collection."
+    },
+    {
+      "q": "Can I track an InPost parcel if the store used InPost behind the scenes?",
+      "a": "Yes. Many online stores ship via InPost without making it obvious, so your confirmation might just list a tracking number. Enter that number on Parceler and we'll detect InPost automatically and show the live status."
+    },
+    {
+      "q": "How do I contact InPost about a problem?",
+      "a": "InPost offers support through its app, website help centre, and customer service channels for the country you're in. Have your tracking number and pickup code ready, since support will ask for them to locate your parcel."
+    },
+    {
+      "q": "What does 'ready for pickup' or 'in locker' mean on InPost tracking?",
+      "a": "It means your parcel has been loaded into your chosen Paczkomat and is waiting for you. You should have received an SMS and email with the code and PIN — head to the locker and collect it before the pickup window closes."
+    },
+    {
+      "q": "Can I change my delivery locker or address after shipping?",
+      "a": "In some cases yes, through the InPost app while the parcel is still in transit, but options depend on the retailer and how far along the delivery is. Once a parcel is already at a locker it generally can't be redirected, so set your preferred Paczkomat at checkout when possible."
+    }
+  ],
+  "reviewed": true
+}

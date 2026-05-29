@@ -1,0 +1,85 @@
+{
+  "slug": "dhl",
+  "intro": "DHL Express is the part of DHL built for speed across borders — the yellow-and-red vans and planes that show up when something needs to clear customs and land on the other side of the world in a day or two. If you're tracking a DHL Express shipment, you usually got a 10-digit waybill number after an international order, a document courier, or a business sending you something urgent. Drop that number below and Parceler pulls the live status without bouncing you between sites.",
+  "aboutLong": "DHL Express is the international courier and time-definite delivery arm of Deutsche Post DHL Group, headquartered in Bonn, Germany. The brand traces back to 1969, when Adrian Dalsey, Larry Hillblom, and Robert Lynn (the D, H, and L) started flying shipping paperwork between San Francisco and Honolulu ahead of the cargo itself. That door-to-door, cross-border DNA is still the whole point: DHL Express specializes in fast international parcels and documents, with its own fleet of aircraft and a global hub network — most famously the European hub at Leipzig and the Americas hub in Cincinnati — that lets it move shipments between countries on a guaranteed timetable.\n\nWhen a DHL Express parcel is headed to you, it's typically scanned at origin, flown through one of these intercontinental hubs, cleared through customs in the destination country, then handed to a local DHL Express courier for the final leg. Because so much of its volume is international, customs clearance and duties are a normal part of the journey rather than an exception — which is why DHL Express status updates often include clearance events you won't see on a purely domestic carrier.",
+  "services": [
+    {
+      "name": "Express Worldwide",
+      "blurb": "DHL Express's flagship international service, delivering documents and parcels door-to-door across countries on a time-definite, usually next-possible-business-day basis."
+    },
+    {
+      "name": "Express 9:00 / 12:00",
+      "blurb": "Time-critical options that guarantee delivery by 9:00 or 12:00 the next possible business day for shipments to eligible destinations."
+    },
+    {
+      "name": "Express Domestic",
+      "blurb": "Same-country urgent delivery in markets where DHL Express operates a domestic network, for fast point-to-point shipping within national borders."
+    },
+    {
+      "name": "Customs & Import Express",
+      "blurb": "Managed import services that handle duties, taxes, and clearance paperwork so international shipments move through customs with minimal hold-ups."
+    },
+    {
+      "name": "DHL Express Easy / eCommerce parcels",
+      "blurb": "Streamlined options aimed at small businesses and online sellers shipping internationally without a complex logistics setup."
+    }
+  ],
+  "facts": {
+    "founded": "1969",
+    "hq": "Bonn, Germany",
+    "shippingTypes": [
+      "International express",
+      "Time-definite delivery",
+      "Document courier",
+      "Customs clearance",
+      "Domestic express"
+    ],
+    "trackingFormatNote": "DHL Express waybill (tracking) numbers are typically 10 digits, e.g. 1234567890. Some shipments use formats prefixed with letters such as JJD or JVGL, which are common for DHL eCommerce/Parcel rather than core Express."
+  },
+  "trackingGuide": [
+    "Find your DHL Express waybill number — it's the 10-digit number on your shipping confirmation, invoice, or receipt (sometimes labeled 'Waybill' or 'AWB').",
+    "Go to dhl.com and locate the 'Track' box at the top of the page, or open the dedicated tracking page.",
+    "Paste your 10-digit number into the tracking field and submit to see the latest scan, location, and estimated delivery.",
+    "Review the event history — watch for customs clearance events on international shipments, since these can pause movement temporarily.",
+    "To skip carrier sites entirely, enter the same number into Parceler and get the live DHL Express status alongside any other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does a DHL Express tracking number look like?",
+      "a": "Core DHL Express waybills are usually 10 digits with no letters, like 1234567890. If your number starts with letters such as JJD, JVGL, or GM, it's likely a DHL eCommerce or DHL Parcel shipment rather than Express — both can still be tracked on dhl.com or through Parceler."
+    },
+    {
+      "q": "How long does DHL Express delivery take?",
+      "a": "DHL Express is time-definite, so most international shipments arrive within 1–3 business days between major markets, and premium services like Express 9:00 or 12:00 guarantee delivery by a specific time the next possible business day. Actual timing depends on the route, customs, and the service level your sender chose."
+    },
+    {
+      "q": "Why is my DHL Express tracking not updating?",
+      "a": "The most common reason is that the parcel is sitting in transit between hub scans or waiting in customs clearance, where it can stall for a day or more without new events. If there's been no movement for several days, contact DHL Express with your waybill number — Parceler will also surface the latest scan so you can confirm whether it's truly stuck."
+    },
+    {
+      "q": "What does 'Clearance processing' or 'Customs status updated' mean on DHL Express?",
+      "a": "It means your international shipment is going through import clearance in the destination country. DHL Express often handles this on your behalf, but you may be asked to pay duties or taxes, or to provide ID or documents before it can be released for delivery."
+    },
+    {
+      "q": "Will I have to pay duties or taxes on a DHL Express shipment?",
+      "a": "For international parcels, often yes — import duties and VAT/taxes are set by the destination country, not by DHL. DHL Express typically advances these charges and either collects them before delivery or invoices you afterward, so watch your tracking and email for a payment request to avoid delays."
+    },
+    {
+      "q": "My DHL Express delivery is delayed — what can I do?",
+      "a": "Check the tracking history first: weather, customs holds, missing paperwork, or a failed delivery attempt are the usual causes and the status will usually say which. If it's a customs or duty issue, resolving the payment or paperwork is what releases the parcel; for other delays, DHL Express customer service can give a route-specific update."
+    },
+    {
+      "q": "Can I change the delivery address or reschedule a DHL Express parcel?",
+      "a": "Often yes, through DHL Express's On Demand Delivery options, which let you redirect to a neighbor or service point, set a preferred day, or leave delivery instructions. Availability depends on your country and how far the shipment has progressed."
+    },
+    {
+      "q": "How do I contact DHL Express about my shipment?",
+      "a": "Use the customer service contact options on dhl.com for your specific country, and have your 10-digit waybill number ready since support is organized by region. For a quick status check first, you can look up the same number on Parceler before reaching out."
+    },
+    {
+      "q": "Can I track a DHL Express parcel without an account?",
+      "a": "Yes. You only need the waybill number — no login is required on dhl.com's track box, and Parceler lets you check DHL Express alongside any other carrier from a single search."
+    }
+  ],
+  "reviewed": true
+}

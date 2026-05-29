@@ -1,0 +1,86 @@
+{
+  "slug": "bpost",
+  "intro": "bpost is Belgium's national postal operator, so if you've ordered from a Belgian webshop or had something land at a parcel point in Brussels, Antwerp or Ghent, there's a good chance bpost handled the last leg. Most people meet it via a \"Track & Trace\" code that arrives by email or SMS once the seller drops the parcel into bpost's network. Paste that code below and Parceler will pull the latest scan for you, no hopping between sender sites required.",
+  "aboutLong": "bpost (officially bpost group) is the designated universal postal service provider for Belgium, with roots going back to the country's historic Régie des Postes. Beyond letters, it runs one of the densest delivery and pick-up networks in Belgium, combining home delivery with thousands of Post Points, post offices, and the orange bpost parcel lockers (Cubee/parcel machines) where shoppers collect packages on their own schedule. Over the years it has grown well past Belgium's borders, building a large cross-border eCommerce arm — its acquisition of US-based Radial and its Landmark Global network mean bpost also moves international parcels for online merchants far beyond Belgium.\n\nFor a typical recipient, a parcel flows from the merchant into a bpost sorting centre, gets a Track & Trace barcode, and is then routed either to your home (often next business day for domestic Belgian shipments) or to a nearby pick-up location. International items pass through customs and may be handed off to or from partner carriers, which is why a single bpost code sometimes shows part of its journey under another postal operator. Parceler stitches those scans into one timeline so you don't lose the thread.",
+  "services": [
+    {
+      "name": "Domestic parcel delivery",
+      "blurb": "Standard next-business-day parcel delivery across Belgium, with home delivery or collection at Post Points, post offices and bpost parcel lockers."
+    },
+    {
+      "name": "International & cross-border eCommerce",
+      "blurb": "Outbound and inbound international shipping, including the Landmark Global network bpost uses to handle merchant parcels well beyond Belgium."
+    },
+    {
+      "name": "Pick-up point & locker delivery",
+      "blurb": "Delivery to Post Points, post offices and the orange bpost parcel machines (Cubee) so you can grab parcels at a time that suits you."
+    },
+    {
+      "name": "Mail & letter post",
+      "blurb": "As Belgium's universal service provider, bpost still handles everyday letters, registered mail and prior/non-prior stamped post nationwide."
+    },
+    {
+      "name": "Returns",
+      "blurb": "Easy webshop returns dropped at any Post Point or post office, often with a prepaid label tied to the original order."
+    }
+  ],
+  "facts": {
+    "hq": "Brussels, Belgium",
+    "shippingTypes": [
+      "Domestic parcels",
+      "International eCommerce",
+      "Pick-up point / locker",
+      "Letter mail",
+      "Returns"
+    ],
+    "trackingFormatNote": "bpost Track & Trace codes are typically displayed as an item code shown on your receipt or shipping email. International items often use a standard UPU format of 13 characters — two letters, nine digits, and two letters ending in BE (e.g. RR123456785BE) — while domestic barcode references can be longer numeric strings.",
+    "supportHours": "bpost customer service is generally reachable on weekdays (Monday to Friday) during business hours, with self-service tracking and chat available on bpost.be at any time."
+  },
+  "trackingGuide": [
+    "Find your Track & Trace code in the confirmation email or SMS from the sender, or on the receipt if you dropped the parcel off yourself.",
+    "Go to bpost.be and open the Track & Trace box (also labelled 'Track your item') on the homepage.",
+    "Enter your item code; if asked, add the destination postal code to unlock full delivery details.",
+    "Read the timeline to see the latest scan — accepted, in sorting, out for delivery, or ready at a pick-up point.",
+    "For international parcels, check whether the status mentions customs or a partner carrier handling the next leg.",
+    "Prefer one screen for everything? Paste the same code into Parceler to follow it alongside your other carriers."
+  ],
+  "faqs": [
+    {
+      "q": "What does a bpost tracking number look like?",
+      "a": "It depends on the service. International items often follow the universal postal format of two letters, nine digits and two more letters ending in BE, such as RR123456785BE. Domestic Belgian parcels usually use a longer numeric barcode shown on your receipt or shipping email. If you're unsure which you have, just paste it into Parceler and we'll try to resolve it."
+    },
+    {
+      "q": "Why is my bpost tracking not updating?",
+      "a": "Scans usually appear when a parcel is accepted, sorted, and out for delivery, so quiet gaps between those stages are normal — especially overnight or while an item is in transit between sorting centres. New labels can also take several hours to register after the seller creates them. If nothing changes for a few business days, contact the sender or bpost customer service."
+    },
+    {
+      "q": "How long does bpost delivery take in Belgium?",
+      "a": "Standard domestic parcels are typically delivered the next business day after bpost accepts them, though busy periods like the holidays can add a day. Delivery to a pick-up point or locker follows the same general timing, with a notification sent when your parcel is ready to collect."
+    },
+    {
+      "q": "My parcel is stuck in customs — what happens with bpost international shipments?",
+      "a": "For items arriving from outside the EU, bpost clears them through Belgian customs, and you may need to pay VAT or import duties before delivery. The tracking will usually show a customs-related status, and bpost often contacts you if a payment or extra information is needed. International parcels can also be visible under a partner carrier earlier in the journey."
+    },
+    {
+      "q": "What does 'ready for collection' or 'available at pick-up point' mean?",
+      "a": "It means your parcel has reached a Post Point, post office or bpost parcel locker (Cubee) instead of being delivered to your door. Bring the notification or ID/code provided to collect it; parcels are usually held for a limited number of days before being returned to the sender."
+    },
+    {
+      "q": "Can I track a bpost parcel without an account?",
+      "a": "Yes. You can enter your Track & Trace code on bpost.be without logging in, though adding the destination postal code sometimes unlocks more detail. Parceler also lets you follow a bpost code with no account and no sign-in."
+    },
+    {
+      "q": "How do I change my bpost delivery or redirect a parcel?",
+      "a": "If the merchant enabled it, bpost's 'My Preferences' / delivery options let you redirect to a neighbour, a pick-up point, or choose a delivery day via your bpost account or the app. Options vary by sender and aren't available once a parcel is already out for delivery."
+    },
+    {
+      "q": "Who do I contact about a missing or delayed bpost parcel?",
+      "a": "Start with the sender, since they hold the contract with bpost and can open an investigation. You can also reach bpost customer service through bpost.be, generally on weekdays during business hours. Keep your Track & Trace code handy — you can copy it straight from your Parceler timeline."
+    },
+    {
+      "q": "Why does my bpost parcel show up under another carrier?",
+      "a": "For cross-border shipments bpost works with partner postal operators and its own Landmark Global network, so part of the journey may be scanned by a different carrier before or after bpost handles it. This is normal for international eCommerce. Parceler merges those scans into a single timeline so you see the whole route."
+    }
+  ],
+  "reviewed": true
+}

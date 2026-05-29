@@ -1,0 +1,89 @@
+{
+  "slug": "an-post",
+  "intro": "An Post is the Republic of Ireland's national postal service, and if a parcel is landing on a doorstep anywhere from Dublin to a townland in Donegal, there's a good chance it travelled the last mile in an An Post van. Whether you're waiting on a package posted domestically or an international order clearing Irish customs, you can follow its journey with the tracking number printed on your label or sent in your dispatch email.",
+  "aboutLong": "An Post is Ireland's state-owned postal operator, with roots stretching back to the founding of the Irish state and a postal tradition on the island that goes back centuries. It runs the country's largest delivery network, reaching every home and business in the Republic through a vast fleet of letter carriers, postmen and women, and the familiar green-liveried An Post post offices found in towns and villages nationwide. Beyond letters, it has grown into Ireland's dominant parcel carrier, handling the enormous surge of eCommerce deliveries that now make up a huge share of its daily volume.\n\nA typical An Post parcel is collected or lodged at a Delivery Service Unit, sorted through a regional mail centre, and then loaded onto a local delivery route for the final hop to the recipient. International items arriving into Ireland pass through An Post's customs and import handling before being released for domestic delivery, which is where any duty or VAT charges are flagged. Throughout that flow, scan events are recorded against your tracking number so you can see where the item is and when delivery is expected.",
+  "services": [
+    {
+      "name": "Standard Post & Parcels",
+      "blurb": "Everyday domestic letter and parcel delivery to every address in the Republic of Ireland, the backbone of An Post's network."
+    },
+    {
+      "name": "Express Post",
+      "blurb": "A faster guaranteed next-working-day service for time-sensitive letters and packets within Ireland."
+    },
+    {
+      "name": "Registered Post",
+      "blurb": "A tracked and signed-for service that provides proof of posting and delivery for valuable or important items."
+    },
+    {
+      "name": "International Post",
+      "blurb": "Outbound and inbound cross-border delivery, connecting Ireland to the rest of the world through partner postal operators."
+    },
+    {
+      "name": "eCommerce & Returns",
+      "blurb": "Dedicated parcel solutions for online retailers, including home delivery, parcel lockers, and easy returns drop-off at post offices."
+    },
+    {
+      "name": "Address Pal",
+      "blurb": "A forwarding service that gives Irish shoppers a UK and US address so they can buy from retailers that don't ship to Ireland."
+    }
+  ],
+  "facts": {
+    "hq": "Dublin, Ireland",
+    "shippingTypes": [
+      "Domestic post",
+      "Express Post",
+      "Registered Post",
+      "International post",
+      "eCommerce parcels"
+    ],
+    "trackingFormatNote": "An Post and international postal items typically use the 13-character UPU format: two letters indicating service, nine digits, then a two-letter country code ending in IE for items handled by Ireland (e.g. RR123456785IE). Domestic eCommerce parcels may use other numeric reference formats supplied by the retailer."
+  },
+  "trackingGuide": [
+    "Find your tracking number on your An Post receipt, dispatch confirmation email, or the retailer's order page.",
+    "Go to anpost.com and open the Track & Trace box on the homepage (look for the 'Track' option in the navigation).",
+    "Enter your tracking number exactly as shown, with no spaces, and submit.",
+    "Review the scan history to see the latest status, location, and the estimated or completed delivery.",
+    "For international items, check whether the status mentions customs so you know if a duty/VAT payment is needed before release.",
+    "Alternatively, paste the same number into Parceler to follow it alongside parcels from other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does an An Post tracking number look like?",
+      "a": "For tracked postal and international items it's usually the standard 13-character format: two letters, nine digits, and a two-letter country code, ending in IE for items handled in Ireland (for example RR123456785IE). Parcels booked through online retailers can use different numeric references, so always copy the exact number from your dispatch email or receipt."
+    },
+    {
+      "q": "How long does An Post delivery take?",
+      "a": "Standard domestic post is generally delivered the next working day or within a couple of working days across Ireland. Express Post aims for guaranteed next-working-day delivery, while international items depend on the destination country and any customs processing, so they can take anywhere from a few days to a couple of weeks."
+    },
+    {
+      "q": "Why is my An Post tracking not updating?",
+      "a": "Tracking can sit on the same status for a day or two while an item moves between sorting and a local delivery unit, especially over weekends or busy periods like Christmas. International parcels often pause during customs clearance. If there's been no scan for several days, contact An Post customer service with your tracking number to investigate."
+    },
+    {
+      "q": "Will I have to pay customs charges on an international An Post parcel?",
+      "a": "Possibly. Items coming into Ireland from outside the EU may attract customs duty and VAT, plus An Post's handling fee. When a charge applies, An Post notifies you (often by text, email, or a card) and the parcel is held until you pay online before it's released for delivery."
+    },
+    {
+      "q": "What does 'item received' or 'pre-advice' mean on An Post tracking?",
+      "a": "A 'pre-advice' or electronic notification status means An Post has been told about your item and is expecting it, but hasn't physically scanned it yet. The status will move on once the parcel is actually received into the network and sorted."
+    },
+    {
+      "q": "What happens if I miss my An Post delivery?",
+      "a": "If no one's available, the postman or woman usually leaves a card and either attempts redelivery, leaves the item with a neighbour, or holds it for collection at your local Delivery Service Unit or post office. Your tracking will note the failed attempt and where the item is being held."
+    },
+    {
+      "q": "Can I track an An Post parcel sent from another country?",
+      "a": "Yes. Once an inbound international item enters Ireland, An Post scans it and you can track it on anpost.com using the same number provided by the sender's postal service. Before it reaches Ireland, you may need to track it on the origin carrier's site, which is where a universal tracker like Parceler is handy."
+    },
+    {
+      "q": "How do I contact An Post about a delivery problem?",
+      "a": "An Post offers customer support by phone and through the contact and help sections on anpost.com, and staff at any post office can assist with collections and queries. Have your tracking number ready so they can look up the item's history quickly."
+    },
+    {
+      "q": "Can I track multiple An Post parcels at once?",
+      "a": "An Post's own Track & Trace handles one number at a time, but if you're juggling several deliveries, you can add all your An Post tracking numbers to Parceler and watch them alongside parcels from other carriers on a single dashboard."
+    }
+  ],
+  "reviewed": true
+}

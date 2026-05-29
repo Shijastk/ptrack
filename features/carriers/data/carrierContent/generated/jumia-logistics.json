@@ -1,0 +1,89 @@
+{
+  "slug": "jumia-logistics",
+  "intro": "Jumia Logistics is the delivery arm behind Jumia, the e-commerce marketplace often called \"the Amazon of Africa.\" If you've ordered something on Jumia in Nigeria, Kenya, Egypt, or one of the other markets it serves, there's a good chance your package moved through Jumia Logistics' own pickup stations, warehouses, and last-mile riders. This page covers how to track those orders and what the status updates actually mean.",
+  "aboutLong": "Jumia Logistics grew out of necessity rather than ambition. When Jumia launched in 2012, reliable third-party delivery across many African cities simply didn't exist at the scale online retail demanded, so the company built its own fulfillment and last-mile network. Today that network spans warehouses, sortation hubs, neighborhood pickup stations, and a fleet of riders and partner couriers operating across Jumia's active markets in Africa. Beyond shipping its own marketplace orders, Jumia opened the platform up as a logistics-as-a-service offering, letting third-party sellers and businesses tap the same delivery rails.\n\nFor a typical shopper, a parcel flows like this: a seller's item is collected or shipped into a Jumia warehouse, sorted, then dispatched to a local hub close to the buyer. From there it either goes out for door-to-door delivery by a rider or is routed to a Jumia pickup station where the customer collects it in person. Because so much of the journey happens inside Jumia's own ecosystem, the most detailed tracking lives in the Jumia account itself rather than on a separate carrier site.",
+  "services": [
+    {
+      "name": "Marketplace last-mile delivery",
+      "blurb": "Door-to-door delivery of Jumia orders by in-house riders and vetted local courier partners across its African markets."
+    },
+    {
+      "name": "Pickup station collection",
+      "blurb": "Customers can route orders to a nearby Jumia pickup station and collect them in person, which is often faster and avoids missed-delivery issues."
+    },
+    {
+      "name": "Warehousing and fulfillment",
+      "blurb": "Storage, inventory management, and order processing for marketplace sellers who fulfill through Jumia's warehouses."
+    },
+    {
+      "name": "Logistics-as-a-service for sellers",
+      "blurb": "Third-party businesses can ship their own packages using Jumia's pickup, sortation, and last-mile network."
+    },
+    {
+      "name": "Cash-on-delivery handling",
+      "blurb": "Riders collect payment on delivery in markets where cash-on-delivery remains a common and trusted payment method."
+    }
+  ],
+  "facts": {
+    "founded": "2012",
+    "hq": "Lagos, Nigeria",
+    "shippingTypes": [
+      "E-commerce last-mile",
+      "Pickup station collection",
+      "Warehousing & fulfillment",
+      "Cash-on-delivery"
+    ],
+    "trackingFormatNote": "Jumia orders are usually tracked by an order number tied to your Jumia account rather than a standalone airwaybill; order references are often alphanumeric and may be prefixed with the order ID shown in your order confirmation email."
+  },
+  "trackingGuide": [
+    "Open jumia.com (or the Jumia app) and sign in to the account you used to place the order.",
+    "Go to 'My Account' and then 'Orders' to see your order history.",
+    "Select the specific order you want to follow to open its detail page.",
+    "Use the 'Track Order' or 'Track Package' option on that order to see the latest movement and delivery status.",
+    "If you only have an order reference and no account access, paste it into Parceler to pull the latest status in one place.",
+    "For pickup-station orders, watch for the 'Ready for pickup' status and the collection code sent to you before heading to the station."
+  ],
+  "faqs": [
+    {
+      "q": "Where do I find my Jumia Logistics tracking number?",
+      "a": "Jumia ties tracking to your order rather than a separate parcel number. Sign in at jumia.com, open 'My Account' then 'Orders', and the order reference and its tracking are on the order detail page. The same reference appears in your order confirmation email."
+    },
+    {
+      "q": "What does the Jumia Logistics tracking number look like?",
+      "a": "Most shoppers track by their Jumia order number, which is an alphanumeric reference shown in your confirmation email and order page. Because deliveries happen mainly inside Jumia's own network, you usually won't get a long carrier-style airwaybill like you would with an international courier."
+    },
+    {
+      "q": "How long does Jumia Logistics delivery take?",
+      "a": "It depends on where you are and where the item ships from. Orders fulfilled locally within a major city can arrive in a few days, while items shipping from another region or overseas seller take longer. Your order page shows an estimated delivery window specific to that item and your address."
+    },
+    {
+      "q": "My Jumia Logistics tracking is not updating. What should I do?",
+      "a": "Status often pauses while a parcel sits in a warehouse or waits for the next dispatch, so a day or two of silence is normal. If it's stuck longer than the promised window, contact Jumia customer care through your order page, or check Parceler, which surfaces the latest scan without you having to log in repeatedly."
+    },
+    {
+      "q": "What does 'Ready for pickup' mean on my Jumia order?",
+      "a": "It means your parcel has reached the Jumia pickup station you selected and is waiting for you to collect it. You'll typically get a collection code or order ID to present at the station, and stations hold packages for a limited number of days before returning them."
+    },
+    {
+      "q": "Can I track a Jumia order without logging in?",
+      "a": "Jumia's own detailed tracking expects you to sign in to the account that placed the order. If you'd rather not log in each time, you can enter the order reference on Parceler to check the current status from one dashboard."
+    },
+    {
+      "q": "Does Jumia Logistics handle international and customs clearance?",
+      "a": "Some Jumia items ship from international sellers and pass through customs before reaching the local network. When that happens, expect extra time and possible import charges; the order page will show stages like 'In transit' or customs-related holds before it enters local delivery."
+    },
+    {
+      "q": "How do I contact Jumia about a delayed delivery?",
+      "a": "Use the help or customer-care section linked from your order on jumia.com or the app, where support is tied directly to that order. Having your order number ready makes it much faster for an agent to locate your parcel."
+    },
+    {
+      "q": "Can I pay cash on delivery with Jumia Logistics?",
+      "a": "In several of Jumia's markets, cash-on-delivery is supported, and the rider collects payment when they hand over your parcel. Whether it's available depends on your country, the seller, and the item, and it's shown at checkout."
+    },
+    {
+      "q": "Why does Parceler show my Jumia order status?",
+      "a": "Parceler pulls Jumia order updates alongside dozens of other carriers so you can follow everything in one place. It's handy when you're juggling a Jumia delivery plus parcels from other couriers and don't want to check several sites."
+    }
+  ],
+  "reviewed": true
+}

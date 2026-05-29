@@ -1,0 +1,87 @@
+{
+  "slug": "egypt-post",
+  "intro": "Egypt Post is the national postal operator of Egypt, the carrier behind most letters, government mail, and budget international parcels moving in and out of the country. If you bought something cheap from AliExpress, eBay, or a small overseas seller, there's a good chance it was handed to Egypt Post for the final leg to your door. Drop your tracking number in below and Parceler will pull the latest status so you don't have to wrestle with the carrier's own site.",
+  "aboutLong": "Egypt Post (البريد المصري) is one of the oldest postal services in the world, with roots stretching back to the mid-1800s, and today it operates as a state-owned authority with a vast branch network spread across every governorate in Egypt. Beyond delivering mail, it functions as a major financial institution in the country, running savings accounts and pension and pension-style payouts through its post offices, which is why its branches are often as much about banking as parcels.\n\nFor international shipments, Egypt Post is the local arm of the global postal network — items posted abroad via another country's post office are passed to Egypt Post once they reach Egypt, clear customs, and then get sorted at a national exchange center before heading to the destination governorate and local office for delivery. Inbound parcels typically wait on Egyptian Customs clearance, after which they move to the recipient's nearest post office, where the addressee may be notified to collect or arrange final delivery.",
+  "services": [
+    {
+      "name": "Domestic Mail & Parcels",
+      "blurb": "Standard letters and packages delivered to addresses and post offices across all of Egypt's governorates."
+    },
+    {
+      "name": "International Post (Inbound & Outbound)",
+      "blurb": "Cross-border letters and parcels exchanged through the global postal network, including the common low-cost option for goods bought from overseas sellers."
+    },
+    {
+      "name": "EMS Express Mail",
+      "blurb": "Egypt Post's expedited courier service for faster domestic and international delivery of documents and parcels with priority handling."
+    },
+    {
+      "name": "Registered & Insured Mail",
+      "blurb": "Trackable, signature-based delivery for valuable or important items that need proof of posting and receipt."
+    },
+    {
+      "name": "Postal Financial Services",
+      "blurb": "Savings accounts, money transfers, bill payment, and pension disbursement handled through post office branches nationwide."
+    },
+    {
+      "name": "eCommerce & COD Delivery",
+      "blurb": "Last-mile delivery for online orders, including cash-on-delivery handling for local marketplaces and merchants."
+    }
+  ],
+  "facts": {
+    "hq": "Cairo, Egypt",
+    "shippingTypes": [
+      "Domestic mail & parcels",
+      "International post",
+      "EMS express",
+      "Registered/insured mail"
+    ],
+    "trackingFormatNote": "International items usually follow the UPU S10 format: 13 characters — two letters for the service, nine digits, then 'EG' for Egypt (e.g. RA123456789EG). EMS items typically start with E. Domestic shipments may use a different all-numeric reference."
+  },
+  "trackingGuide": [
+    "Find your tracking number — on an outbound item it's the 13-character code (like RA123456789EG) on your posting receipt; for an inbound order it's whatever the overseas seller gave you.",
+    "Go to egyptpost.org and look for the track-and-trace box on the homepage (the site offers an Arabic and English interface).",
+    "Type or paste the tracking number exactly, with no spaces, and submit.",
+    "Read the latest scan and status — note that updates can be sparse, especially while an item sits in customs or transit.",
+    "If the carrier site is slow or only shows partial history, paste the same number into Parceler to see a unified timeline pulled together for you."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Egypt Post tracking number look like?",
+      "a": "International items use the standard postal format of two letters, nine digits, and the country code EG — for example RA123456789EG. EMS express items usually begin with the letter E. Purely domestic shipments may instead use an all-numeric reference printed on your receipt."
+    },
+    {
+      "q": "Why is my Egypt Post tracking not updating?",
+      "a": "Long gaps are common with postal mail. The most frequent reasons are an item sitting in Egyptian Customs awaiting clearance, a slow handoff between the origin country's post and Egypt Post, or simply few scan points along the route. If days pass with no movement on an inbound parcel, it's often stuck at customs rather than lost."
+    },
+    {
+      "q": "How long does Egypt Post delivery take?",
+      "a": "Domestic mail typically lands within a few days. International parcels are far less predictable — economy postal shipments can take anywhere from two to six weeks or more depending on the origin country, customs clearance, and the final governorate, while EMS express is considerably faster."
+    },
+    {
+      "q": "My package is stuck in customs — what should I do?",
+      "a": "Inbound goods must clear Egyptian Customs, and duties or VAT may apply depending on the item's value. If it's held, you may be contacted to provide an invoice, pay charges, or collect from a designated office. Keep your purchase receipt handy, as proof of value speeds clearance."
+    },
+    {
+      "q": "Can I track an international order on egyptpost.org if it shipped from another country?",
+      "a": "Yes, once the item enters Egypt the same tracking number is recognized by Egypt Post's system. Before it arrives in Egypt, though, the origin country's postal service holds the most detail. Parceler is handy here because it stitches together both ends of the journey under one number."
+    },
+    {
+      "q": "Where do I collect a parcel if I missed delivery?",
+      "a": "Undelivered or notification-card items are usually held at your nearest local post office for pickup. Bring the notification slip and a valid photo ID, and for some items the tracking number, to claim it."
+    },
+    {
+      "q": "Does Egypt Post offer express shipping?",
+      "a": "Yes — EMS (Express Mail Service) is Egypt Post's priority option for faster, trackable delivery of documents and parcels both within Egypt and internationally, with better scan visibility than economy mail."
+    },
+    {
+      "q": "How do I contact Egypt Post about a delayed item?",
+      "a": "You can reach out through the contact details on egyptpost.org or visit your local branch in person, which is often the quickest way to ask about a held or undelivered item. Have your tracking number and posting receipt ready."
+    },
+    {
+      "q": "Why does my tracking only show 'item processed' with no recent scans?",
+      "a": "Postal networks scan at fewer checkpoints than private couriers, so you may see a status, then silence, then a delivery scan. As long as the last status was a processing or transit event and not a return, the item is generally still moving — Parceler will surface any new scan as soon as it appears."
+    }
+  ],
+  "reviewed": true
+}

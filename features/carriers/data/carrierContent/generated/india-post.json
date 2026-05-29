@@ -1,0 +1,88 @@
+{
+  "slug": "india-post",
+  "intro": "India Post is the government-run postal service that reaches more corners of India than any private courier could dream of — from metro high-rises to villages a jeep ride off the nearest highway. If you've ordered something shipped by Speed Post or Registered Post, or you're waiting on an international packet routed through the postal network, this is where your tracking number comes from. Drop that 13-character consignment number into the tracker below to see where your parcel is right now.",
+  "aboutLong": "India Post, operated by the Department of Posts under the Ministry of Communications, runs the largest postal network in the world with well over 150,000 post offices, the bulk of them serving rural areas. Its roots stretch back to the colonial-era postal system formalized in the mid-19th century, and today it handles everything from ordinary letters to express parcels, money orders, banking through India Post Payments Bank, and the international exchange of mail under Universal Postal Union agreements.\n\nFor parcels, the flow usually starts when a sender books a Speed Post or Registered item at a post office (or an eCommerce shipment is handed over in bulk by a seller). The item moves through a network of mail sorting hubs and railway mail service routes, gets scanned at each major transit point, and is finally handed to the local delivery post office, where a postman delivers it to the address. International items arrive through a foreign post office, clear Indian customs, and then join the same domestic delivery chain.",
+  "services": [
+    {
+      "name": "Speed Post",
+      "blurb": "India Post's flagship express service for time-sensitive domestic parcels and documents, with tracking and delivery typically within a few days across most of the country."
+    },
+    {
+      "name": "Registered Post",
+      "blurb": "A secure, tracked service requiring a signature on delivery, often used for legal documents, valuables, and anything needing proof of receipt."
+    },
+    {
+      "name": "Business Parcel & eCommerce delivery",
+      "blurb": "Bulk parcel solutions used by online sellers and marketplaces to deliver orders to buyers, including cash-on-delivery, riding on India Post's deep rural reach."
+    },
+    {
+      "name": "International mail (EMS & postal parcels)",
+      "blurb": "Outbound and inbound express and ordinary parcels exchanged with other countries' postal operators under Universal Postal Union arrangements, subject to customs clearance."
+    },
+    {
+      "name": "Logistics Post",
+      "blurb": "A door-to-door logistics and freight service for businesses moving larger consignments and supply-chain shipments."
+    }
+  ],
+  "facts": {
+    "hq": "New Delhi, India",
+    "shippingTypes": [
+      "Express (Speed Post)",
+      "Registered Post",
+      "Ordinary parcel",
+      "International (EMS / postal parcels)",
+      "Logistics / freight"
+    ],
+    "trackingFormatNote": "India Post consignment numbers are usually 13 characters: two letters, nine digits, then two letters indicating the country of origin (e.g. EE123456789IN for a domestic Speed Post item, or letters ending in IN for India). International items follow the same UPU S10 pattern, with the final two letters showing the origin country."
+  },
+  "trackingGuide": [
+    "Find your 13-character consignment number on the booking receipt, the seller's shipping confirmation, or the SMS India Post sends after booking.",
+    "Go to the official India Post website at indiapost.gov.in and locate the 'Track Consignment' box on the homepage.",
+    "Type or paste the consignment number into the tracking field, complete the captcha if shown, and submit.",
+    "Read the status timeline, which shows booking, transit/dispatch scans, arrival at the delivery post office, and final delivery.",
+    "Alternatively, paste the same number into Parceler to see the India Post status in one place alongside any other carriers handling your order."
+  ],
+  "faqs": [
+    {
+      "q": "What does an India Post tracking number look like?",
+      "a": "Most India Post tracking (consignment) numbers are 13 characters long: two letters at the start, nine digits in the middle, and two letters at the end. The last two letters are usually 'IN' for items originating in India. You'll find this number on your booking receipt or in the SMS sent at the time of booking."
+    },
+    {
+      "q": "How long does India Post Speed Post take to deliver?",
+      "a": "For local and metro-to-metro deliveries, Speed Post often arrives within one to three days. Longer routes, remote or rural destinations, and periods around festivals can push that out to a week or more. There is no firm guaranteed time for ordinary deliveries, so treat published windows as estimates."
+    },
+    {
+      "q": "Why is my India Post tracking not updating?",
+      "a": "Postal items are scanned at booking and at major transit and delivery points, not continuously, so gaps of a day or two between updates are normal — especially in transit or rural delivery legs. If there's been no movement for several days, the item may be held at a sorting hub, awaiting customs (for international), or simply not yet scanned. Contact the booking or delivery post office for a manual check."
+    },
+    {
+      "q": "My international parcel is stuck in customs — what should I do?",
+      "a": "Inbound international items clear through a Foreign Post Office and Indian customs, where duties may be assessed. If it's held, you may need to pay applicable customs duty or provide documents like an invoice or ID. India Post or the customs office usually notifies the recipient; if it sits for a while, contact the Foreign Post Office handling your region."
+    },
+    {
+      "q": "What's the difference between Speed Post and Registered Post?",
+      "a": "Speed Post is the faster, express service with end-to-end tracking, aimed at quick delivery of parcels and documents. Registered Post is more about security and proof — it's tracked, requires a signature on delivery, and is commonly used for legal or important documents rather than speed."
+    },
+    {
+      "q": "What does 'Item Bagged' or 'Item Dispatched' mean in my tracking?",
+      "a": "'Item Bagged' means your parcel has been sorted and placed in a mail bag for the next leg of its journey, and 'Dispatched'/'Despatched' means that bag has left the office toward the next hub or the delivery post office. Both are normal in-transit statuses — your item is moving through the network."
+    },
+    {
+      "q": "Can I track an India Post parcel without the website?",
+      "a": "Yes. You can check status via the India Post mobile app, by SMS in some cases, or by visiting any post office. You can also paste the consignment number into Parceler, which pulls the India Post status for you and keeps it next to other carriers if your order changed hands along the way."
+    },
+    {
+      "q": "How do I contact India Post about a delayed or lost parcel?",
+      "a": "India Post runs a customer care helpline (1800 266 6868) and a complaint portal on indiapost.gov.in where you can register a grievance using your consignment number. For faster help, the booking or destination post office can often check the item physically and tell you what's holding it up."
+    },
+    {
+      "q": "Does India Post deliver on Sundays and holidays?",
+      "a": "Regular parcel and Speed Post delivery generally runs on working days, and most post offices are closed on Sundays and public/national holidays. Some larger Speed Post centres operate extended or limited weekend hours, so timing can vary by city — don't count on a Sunday delivery for ordinary items."
+    },
+    {
+      "q": "Why did I get a tracking number that Parceler can't find yet?",
+      "a": "A freshly booked consignment number sometimes takes a few hours (occasionally up to a day) to appear in India Post's system after the first scan. If Parceler or the India Post site shows nothing, wait a bit and try again — and double-check you've entered all 13 characters with no spaces."
+    }
+  ],
+  "reviewed": true
+}

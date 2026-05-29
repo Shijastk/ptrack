@@ -1,0 +1,89 @@
+{
+  "slug": "startrack",
+  "intro": "StarTrack is Australia Post's road-and-air freight arm, the name you'll usually see when a larger online order, a bulky item, or a business-to-business shipment is moving across the country. If you've got a StarTrack consignment number and want to know where your parcel is, you can follow it here on Parceler without bouncing between courier sites.",
+  "aboutLong": "StarTrack is one of Australia's best-known parcel and freight networks, and since its full acquisition by Australia Post it operates as that group's premium business-focused delivery brand. Where the standard Australia Post network leans toward everyday letters and smaller parcels, StarTrack is built for heavier, higher-volume and time-sensitive freight: think pallets, bulky goods, and the back-end logistics for big online retailers shipping across metro and regional Australia. It runs a combination of road linehaul and domestic air freight, plus a deep depot and contract-carrier footprint that reaches well beyond the major cities.\n\nFor a recipient, a StarTrack parcel typically starts life when a retailer or business books a consignment, which generates a tracking ID. The item is collected, moves through StarTrack's depot and linehaul network between states or regions, and is then handed to a local delivery run for the final leg to your door. Because StarTrack and Australia Post share infrastructure, some parcels can be looked up on either system, but StarTrack's own Track & Trace is the most reliable place for consignment-level detail.",
+  "services": [
+    {
+      "name": "Premium Express",
+      "blurb": "Time-definite express delivery aimed at businesses that need fast, prioritised transit between Australian metro and regional centres."
+    },
+    {
+      "name": "Road Freight",
+      "blurb": "Cost-effective road linehaul for parcels, cartons and pallets where speed matters less than reliable, economical interstate delivery."
+    },
+    {
+      "name": "Air Freight",
+      "blurb": "Domestic air services for urgent shipments that need to cross long distances or reach remote parts of Australia quickly."
+    },
+    {
+      "name": "eCommerce Fulfilment",
+      "blurb": "High-volume parcel delivery and returns handling for online retailers, often the unseen carrier behind big Australian shopping orders."
+    },
+    {
+      "name": "Pallet and Bulky Freight",
+      "blurb": "Handling for oversized, palletised and heavy consignments that don't fit standard small-parcel networks."
+    }
+  ],
+  "facts": {
+    "hq": "Australia",
+    "countriesServed": "Australia (domestic network)",
+    "shippingTypes": [
+      "Express",
+      "Road freight",
+      "Air freight",
+      "eCommerce parcels",
+      "Pallet/bulky freight"
+    ],
+    "trackingFormatNote": "StarTrack consignment numbers are commonly seen as 'AU' followed by 10 digits (e.g. AU1234567890). Some consignments use longer alphanumeric reference codes depending on the service and the business that booked them."
+  },
+  "trackingGuide": [
+    "Find your StarTrack consignment number — it's usually in your retailer's shipping confirmation email or order page, often formatted as AU followed by ten digits.",
+    "Go to startrack.com.au and open the Track & Trace box on the homepage (or visit startrack.com.au/track directly).",
+    "Paste your consignment number into the tracking field and submit to see the latest scan, location and delivery status.",
+    "If StarTrack shows nothing, try the same number on Parceler — it can also surface Australia Post events for shipments that move across both networks.",
+    "For a clearer timeline, enter the number on Parceler to see all scans in one unified view instead of refreshing the carrier page."
+  ],
+  "faqs": [
+    {
+      "q": "What does a StarTrack tracking number look like?",
+      "a": "Most StarTrack consignment numbers appear as the letters 'AU' followed by 10 digits, for example AU1234567890. Some business shipments use longer alphanumeric reference codes set by the sender, so always copy the exact number from your shipping confirmation."
+    },
+    {
+      "q": "Where do I track a StarTrack parcel?",
+      "a": "The official spot is the Track & Trace box at startrack.com.au (or startrack.com.au/track). You can also enter the same consignment number into Parceler, which pulls StarTrack's updates so you don't have to keep reloading the carrier site."
+    },
+    {
+      "q": "Why isn't my StarTrack tracking updating?",
+      "a": "Scans usually only appear at key points — collection, depot arrival, linehaul between states, and out-for-delivery — so it's normal to see gaps of a day or more during interstate transit. If it's been several days with no movement, the parcel may be sitting at a depot or awaiting a delivery run, and StarTrack customer service can investigate by consignment number."
+    },
+    {
+      "q": "Can I track a StarTrack parcel on the Australia Post website?",
+      "a": "Sometimes. StarTrack is an Australia Post business and the two share infrastructure, so certain consignments will show up on Australia Post's tracking too. For full consignment-level detail, though, StarTrack's own Track & Trace is the most dependable source."
+    },
+    {
+      "q": "How long does StarTrack take to deliver?",
+      "a": "It depends on the service and the route. Premium Express between major metro areas can be next business day, while road freight to regional or interstate destinations typically takes a few business days. The retailer who booked the shipment chooses the service, so your estimate comes from your order confirmation."
+    },
+    {
+      "q": "Does StarTrack handle international shipments?",
+      "a": "StarTrack is fundamentally a domestic Australian freight and parcel network, so it doesn't run its own international door-to-door service. International orders into Australia are usually carried by another courier and may be handed to StarTrack or Australia Post only for the final domestic leg — so customs clearance happens before StarTrack gets involved."
+    },
+    {
+      "q": "My StarTrack parcel says delivered but I don't have it — what now?",
+      "a": "Check around your property and with neighbours first, since drivers sometimes leave items in a safe place or with a co-tenant. If it's still missing, contact StarTrack customer service with your consignment number; for business orders, also let the retailer know so they can raise an enquiry from their account."
+    },
+    {
+      "q": "What's the difference between StarTrack and regular Australia Post?",
+      "a": "Australia Post's standard network handles everyday letters and smaller parcels, while StarTrack is the premium, business-oriented brand built for heavier freight, pallets, express B2B delivery and high-volume eCommerce. If your order is bulky or comes from a large retailer, there's a good chance it's moving on StarTrack."
+    },
+    {
+      "q": "Can I change my StarTrack delivery address or redirect a parcel?",
+      "a": "Delivery options on a StarTrack consignment are usually controlled by the sender's account rather than the recipient, so the fastest route is to contact the retailer or business that shipped your item. They can request redirection or address changes through StarTrack's business tools."
+    },
+    {
+      "q": "How do I contact StarTrack about a delivery?",
+      "a": "StarTrack offers a tracking enquiry and support service through its website at startrack.com.au/support, where you can raise a query using your consignment number. For consumer orders, going back to the retailer who arranged the shipment is often quicker since they hold the booking account."
+    }
+  ],
+  "reviewed": true
+}

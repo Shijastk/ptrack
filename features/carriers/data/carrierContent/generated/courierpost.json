@@ -1,0 +1,91 @@
+{
+  "slug": "courierpost",
+  "intro": "CourierPost is New Zealand Post's express courier network, the orange-and-white vans you see darting between Auckland's suburbs and the rural mailboxes of the South Island. If you've bought something from a Kiwi online store, there's a good chance it's riding with CourierPost. Drop your ticket number below and Parceler will pull the latest scan, no matter which retailer sent it.",
+  "aboutLong": "CourierPost is the courier and parcel arm of New Zealand Post (NZ Post), the country's national postal operator. It runs as the faster, trackable cousin to standard letter post, handling the bulk of domestic eCommerce parcels alongside business-to-business deliveries. Because it plugs directly into NZ Post's depots, air links and rural delivery contractors, CourierPost reaches addresses across both the North and South Islands, including the harder-to-serve rural delivery (RD) routes that purely metro couriers skip.\n\nA typical CourierPost journey starts when a sender prints a label and lodges the parcel at a depot, PostShop or via a scheduled pickup. From there it's scanned into the network, moved by road or domestic air freight between regional hubs, then handed to a local courier or rural contractor for the final leg. Each scan updates the tracking timeline, ending with a delivery scan or, for signature-required items, a record of who signed. International items handed off to or received from overseas posts also pass through this same network.",
+  "services": [
+    {
+      "name": "Domestic courier (overnight & economy)",
+      "blurb": "Trackable parcel delivery across New Zealand, with overnight service between main centres and economy options for non-urgent items."
+    },
+    {
+      "name": "Rural delivery (RD)",
+      "blurb": "Extended reach to rural delivery addresses via NZ Post's contractor network, covering areas many metro-only couriers won't service."
+    },
+    {
+      "name": "eCommerce & business parcels",
+      "blurb": "Bulk parcel solutions for online retailers and businesses, integrated with NZ Post account tools and label printing."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Outbound and inbound international parcels handled through NZ Post's global postal partnerships, including customs processing for items entering New Zealand."
+    },
+    {
+      "name": "Signature & age-verified delivery",
+      "blurb": "Options requiring a signature or proof of identity on delivery for higher-value or restricted goods."
+    }
+  ],
+  "facts": {
+    "hq": "Wellington, New Zealand",
+    "countriesServed": "New Zealand (domestic), with international reach via NZ Post partners",
+    "shippingTypes": [
+      "Domestic overnight",
+      "Economy",
+      "Rural delivery",
+      "International",
+      "Signature-required"
+    ],
+    "trackingFormatNote": "CourierPost tracking numbers are typically alphanumeric, commonly around 13 characters and often beginning with letters such as a two-letter prefix; international items routed through NZ Post may use the standard UPU S10 format (two letters, nine digits, then 'NZ', e.g. RR123456789NZ).",
+    "supportHours": "NZ Post / CourierPost phone support generally operates during New Zealand business hours, Monday to Friday."
+  },
+  "trackingGuide": [
+    "Find your CourierPost ticket (tracking) number — it's on the courier ticket, your order confirmation email, or the retailer's dispatch notice.",
+    "Go to courierpost.co.nz (or nzpost.co.nz, which uses the same tracking system).",
+    "Enter the number in the 'Track' box at the top of the page and submit.",
+    "Read the timeline of scans, from 'lodged' through transit hubs to 'out for delivery' and 'delivered'.",
+    "If a signature was required, check the delivery details to see who accepted the parcel.",
+    "Prefer one place for every order? Paste the same number into Parceler to track CourierPost alongside parcels from other carriers."
+  ],
+  "faqs": [
+    {
+      "q": "What does a CourierPost tracking number look like?",
+      "a": "Most CourierPost ticket numbers are alphanumeric and around 13 characters long, often starting with a letter prefix. International parcels moving through NZ Post may instead use the universal postal format of two letters, nine digits and 'NZ' on the end (for example RR123456789NZ). If your number matches either pattern, it'll track on courierpost.co.nz."
+    },
+    {
+      "q": "Where do I find my CourierPost ticket number?",
+      "a": "Check the courier ticket stuck to the parcel, the dispatch or shipping confirmation email from the store you bought from, or your order history on the retailer's site. New Zealand retailers usually paste the CourierPost number directly into the 'your order has shipped' email."
+    },
+    {
+      "q": "How long does CourierPost take to deliver?",
+      "a": "Overnight service between main centres (like Auckland to Wellington or Christchurch) typically arrives the next business day after lodgement. Economy and rural delivery (RD) addresses take longer, and parcels going to or from the South Island or remote areas can add a day or two. Weather and peak periods such as Christmas also stretch timeframes."
+    },
+    {
+      "q": "My CourierPost tracking isn't updating — what's wrong?",
+      "a": "Tracking only moves when the parcel is physically scanned, so gaps are normal during long road or air legs between hubs, over weekends, and in rural areas where scans happen less frequently. If there's been no movement for several business days, contact the sender first since they hold the lodgement details, or reach out to CourierPost/NZ Post directly."
+    },
+    {
+      "q": "What does 'out for delivery' mean on CourierPost?",
+      "a": "It means the parcel has reached your local depot and is loaded on a courier or rural contractor's run for that day. For most metro addresses it should arrive the same day; rural delivery runs may not reach every address every day, so allow a little extra time."
+    },
+    {
+      "q": "Does CourierPost handle customs for international parcels?",
+      "a": "International items entering New Zealand are processed through NZ Post's network and may be held for New Zealand Customs and biosecurity (MPI) checks. If duties, GST or fees apply, you'll usually be contacted to pay before the parcel is released. Tracking will often show a customs or 'held' status during this stage."
+    },
+    {
+      "q": "Is CourierPost the same as NZ Post?",
+      "a": "CourierPost is the express courier service operated by New Zealand Post. They share depots, infrastructure and the same tracking system, which is why CourierPost numbers also track on nzpost.co.nz. Standard letter post and CourierPost parcels are different services within the same company."
+    },
+    {
+      "q": "Do CourierPost deliveries need a signature?",
+      "a": "It depends on what the sender chose. Many standard parcels are left in a safe place or a delivery photo is taken, while higher-value or restricted items require a signature or age verification on delivery. The tracking details will note if a signature was captured."
+    },
+    {
+      "q": "How do I contact CourierPost about a missing or late parcel?",
+      "a": "Start with the retailer or sender, since they lodged the parcel and can open an enquiry on your behalf. You can also use the contact and enquiry options on courierpost.co.nz / nzpost.co.nz, or phone NZ Post support during New Zealand business hours."
+    },
+    {
+      "q": "Can I track a CourierPost parcel without visiting courierpost.co.nz?",
+      "a": "Yes. Paste your CourierPost ticket number into Parceler and it pulls the same scan history, which is handy when you're juggling parcels from several different carriers and don't want to remember each one's website."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "grab-express",
+  "intro": "Grab Express is the on-demand delivery service built into the Grab super-app, the platform millions across Southeast Asia already use for rides and food. Instead of dropping a parcel at a depot, you book a nearby driver-partner who picks it up and runs it across town, often within the hour. Because everything lives inside the Grab app, most people track Grab Express deliveries right on the live map rather than typing in a long tracking code.",
+  "aboutLong": "Grab Express grew out of Grab, the Singapore-headquartered technology company that started as a ride-hailing app in 2012 and expanded into food (GrabFood), payments (GrabPay), and courier delivery. GrabExpress repurposes that same fleet of bike and car driver-partners to move documents, food, e-commerce orders, and personal parcels on demand. It operates across Grab's Southeast Asian markets — including Singapore, Malaysia, Indonesia, the Philippines, Thailand, Vietnam, Cambodia, and Myanmar — so the exact options and coverage depend on the city you're in.\n\nA typical GrabExpress delivery is hyper-local and same-day: a sender books a courier in the app, a driver-partner accepts the job and collects the item, and the recipient watches that driver move toward them in real time on the in-app map. For e-commerce, many regional online shops and marketplaces offer GrabExpress as a same-day or instant-delivery option at checkout, which is how a lot of recipients first encounter it without ever opening the Grab app themselves.",
+  "services": [
+    {
+      "name": "Instant / On-Demand Delivery",
+      "blurb": "A dedicated driver-partner picks up your item and takes it straight to the recipient, usually within the hour and tracked live on the map."
+    },
+    {
+      "name": "Same-Day Delivery",
+      "blurb": "For less urgent parcels, GrabExpress offers a cheaper same-day window where the booking is fulfilled later in the day."
+    },
+    {
+      "name": "Bike vs. Car Courier",
+      "blurb": "Senders choose a motorbike for small documents and packages or a car for larger or bulkier items that won't fit on a bike."
+    },
+    {
+      "name": "eCommerce & Merchant Delivery",
+      "blurb": "Online stores and marketplaces plug into GrabExpress so shoppers can pick same-day or instant delivery at checkout."
+    },
+    {
+      "name": "Cash-on-Delivery & Doorstep Handling",
+      "blurb": "In several markets GrabExpress supports cash collection and door-to-door handoff, useful for small businesses selling locally."
+    }
+  ],
+  "facts": {
+    "founded": "2012",
+    "hq": "Singapore",
+    "shippingTypes": [
+      "Instant / on-demand courier",
+      "Same-day delivery",
+      "Bike and car courier",
+      "eCommerce same-day"
+    ],
+    "supportHours": "In-app Help Centre support, typically available daily during operating hours per market"
+  },
+  "trackingGuide": [
+    "Open the Grab app and go to the Express (delivery) section, or tap the link in the booking confirmation you received.",
+    "Find your active delivery — GrabExpress shows the assigned driver-partner and a live map of their location in real time.",
+    "Follow the status as it moves from driver assigned to picked up and out for delivery, and use the in-app chat or call to reach the driver directly.",
+    "If you booked through an online store, check that merchant's order page first — they often surface the GrabExpress status and driver details there.",
+    "For a completed or older delivery, open your Grab activity/history to see the delivery record and receipt."
+  ],
+  "faqs": [
+    {
+      "q": "How do I track a Grab Express delivery?",
+      "a": "GrabExpress is built for live tracking inside the Grab app: once a driver-partner accepts the job, you see them move on a real-time map toward the pickup and then the drop-off, rather than refreshing a status page. If you ordered through an online shop, the store's order page usually shows the same GrabExpress status and the driver's details."
+    },
+    {
+      "q": "Does Grab Express have a tracking number like other couriers?",
+      "a": "GrabExpress is app- and booking-based rather than barcode-based, so most deliveries are identified by a booking ID and the live driver map instead of a traditional long tracking number. If a merchant gives you a reference code, keep it — you can use it on their order page, and Parceler can help you keep that reference in one place alongside your other shipments."
+    },
+    {
+      "q": "How long does Grab Express take to deliver?",
+      "a": "Instant GrabExpress deliveries are hyper-local and typically arrive within an hour, since a single driver-partner carries your item directly from sender to recipient. Same-day options are cheaper but deliver later in the day, and actual times depend on traffic, distance, and how quickly a driver is matched."
+    },
+    {
+      "q": "Why is my Grab Express tracking not updating?",
+      "a": "The most common reasons are that no driver-partner has been matched yet, the driver paused (traffic, another stop), or the app lost connection. Try reopening the Grab app or the merchant's order page; if it's stuck for a long time, use the in-app chat to message the driver or contact Grab's Help Centre."
+    },
+    {
+      "q": "Can Grab Express ship internationally or handle customs?",
+      "a": "No — GrabExpress is a local, same-city on-demand courier within Grab's Southeast Asian markets, so it doesn't handle cross-border shipping or customs clearance. For international parcels you'd use a global carrier, and Parceler can track those alongside any local GrabExpress deliveries in one view."
+    },
+    {
+      "q": "What do the Grab Express statuses mean?",
+      "a": "You'll typically see stages like 'finding a driver' (your booking is being matched), 'driver assigned', 'item picked up', 'on the way', and 'delivered'. Because it's one driver door-to-door, the live map is usually the most accurate signal of where your parcel actually is."
+    },
+    {
+      "q": "How do I contact Grab Express about a delivery?",
+      "a": "The fastest route is the in-app chat or call button to reach the assigned driver-partner directly during an active delivery. For booking problems, refunds, or missing items, use the Help Centre inside the Grab app, which routes you to support for your specific market."
+    },
+    {
+      "q": "My online order shipped with Grab Express — where do I track it?",
+      "a": "Start with the store or marketplace you bought from: they usually display the GrabExpress driver and live status on the order page. If they share a tracking reference, you can save it in Parceler so it sits with the rest of your orders instead of being scattered across different apps."
+    },
+    {
+      "q": "Is Grab Express available in my country?",
+      "a": "GrabExpress runs in the markets where Grab operates across Southeast Asia, including Singapore, Malaysia, Indonesia, the Philippines, Thailand, Vietnam, Cambodia, and Myanmar. Availability and exact service options vary by city, so the booking screen in the Grab app shows what's offered where you are."
+    },
+    {
+      "q": "Can I send a parcel myself with Grab Express?",
+      "a": "Yes — anyone with the Grab app can book a courier: enter the pickup and drop-off addresses, choose bike or car based on size, and a nearby driver-partner collects and delivers it. It's commonly used by small businesses and individuals for quick same-city sends."
+    }
+  ],
+  "reviewed": true
+}

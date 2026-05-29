@@ -4,18 +4,32 @@ import {
   isLightColor,
   type DirectoryCarrier,
 } from '@/features/carriers/data/carrierSource'
+import type { CarrierContent } from '@/features/carriers/data/carrierContent'
+import { getCategoryProfile } from '@/features/carriers/utils/carrierTheme'
 import { GlobeIcon, LinkIcon, MapPinIcon } from '@/components/ui/Icons'
 
-export function CarrierHero({ carrier }: { carrier: DirectoryCarrier }) {
+export function CarrierHero({
+  carrier,
+  content,
+  accent,
+}: {
+  carrier: DirectoryCarrier
+  content?: CarrierContent | null
+  accent: string
+}) {
   const initials = getInitials(carrier.name)
   const light = carrier.color ? isLightColor(carrier.color) : true
+  const profile = getCategoryProfile(carrier.category)
 
   return (
     <>
       <section className="border-y border-border bg-bg py-16">
         <div className="mx-auto flex max-w-[1160px] flex-col items-center justify-center gap-5 px-6 text-center md:flex-row md:text-left">
           {carrier.logoUrl ? (
-            <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-border bg-white p-2">
+            <div
+              className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-2 ring-2"
+              style={{ ['--tw-ring-color' as string]: `${accent}33` }}
+            >
               <Image
                 src={carrier.logoUrl}
                 alt={`${carrier.name} logo`}
@@ -34,20 +48,37 @@ export function CarrierHero({ carrier }: { carrier: DirectoryCarrier }) {
             </div>
           )}
 
-          <h1 className="text-3xl font-extrabold tracking-tight text-navy sm:text-4xl md:text-5xl">
-            {carrier.name} Tracking
-          </h1>
+          <div>
+            <div
+              className="text-xs font-bold uppercase tracking-[0.14em]"
+              style={{ color: accent }}
+            >
+              {profile.eyebrow}
+            </div>
+            <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl md:text-5xl">
+              {carrier.name} Tracking
+            </h1>
+          </div>
         </div>
       </section>
 
       <div className="px-6 pt-12">
         <p className="mx-auto max-w-3xl text-center leading-relaxed text-muted">
-          Track your {carrier.name} parcel with unparalleled ease and precision.
-          Enter your {carrier.name} tracking number below for live status updates
-          that bring you into the heart of the delivery process. As your shipment
-          arrives from origin to your doorstep, our tracking service provides
-          real-time insights every step of the journey.
-          {carrier.description ? ` ${carrier.description}` : ''}
+          {content?.intro ? (
+            content.intro
+          ) : (
+            <>
+              Track your {carrier.name} parcel with unparalleled ease and precision.
+              Enter your {carrier.name} tracking number below for live status updates
+              that bring you into the heart of the delivery process. As your shipment
+              arrives from origin to your doorstep, our tracking service provides
+              real-time insights every step of the journey.
+              {carrier.description ? ` ${carrier.description}` : ''}
+            </>
+          )}
+        </p>
+        <p className="mx-auto mt-4 max-w-2xl text-center text-sm font-semibold text-slate">
+          {profile.tagline.replace(/\{name\}/g, carrier.name)}
         </p>
       </div>
 

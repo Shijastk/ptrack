@@ -1,0 +1,95 @@
+{
+  "slug": "swiss-post",
+  "intro": "Swiss Post (Die Schweizerische Post) is Switzerland's national postal operator and the carrier behind the vast majority of letters and parcels moving inside the country. If you've ordered from a Swiss online shop or are awaiting a package crossing into Switzerland, there's a strong chance Swiss Post is handling the final leg. Drop your tracking number into Parceler and follow it across borders without bouncing between websites.",
+  "aboutLong": "Swiss Post traces its roots back to the founding of the modern Swiss federal state in 1849, when the cantonal postal services were unified under federal control. Today it is one of Switzerland's largest employers and runs the country's densest logistics network, combining a long-standing letter and parcel business with a banking arm (PostFinance) and the well-known yellow PostBus service. Its parcels are sorted in a handful of large national sorting centres and then distributed through local delivery rounds and the network of post offices and self-service My Post 24 terminals.\n\nFor recipients, a Swiss Post parcel typically flows from the sender's drop-off or pickup, through a regional sorting centre, and out for home delivery — usually within one to two working days domestically thanks to Switzerland's compact geography. International items arriving in Switzerland are handed to Swiss Post by the origin postal operator, pass through customs clearance, and then enter the same domestic delivery network for the last mile.",
+  "services": [
+    {
+      "name": "PostPac Priority",
+      "blurb": "Swiss Post's fast domestic parcel service, with most items delivered the next working day across Switzerland."
+    },
+    {
+      "name": "PostPac Economy",
+      "blurb": "A more economical domestic parcel option, typically delivered within two working days for shipments that aren't time-critical."
+    },
+    {
+      "name": "International parcels & letters",
+      "blurb": "Outbound and inbound cross-border shipping, with priority and economy tiers and integration into the global postal (UPU) network."
+    },
+    {
+      "name": "Pickup & PickPost / My Post 24",
+      "blurb": "Collection points, post office pickup and self-service 24/7 terminals so recipients can grab parcels at their convenience."
+    },
+    {
+      "name": "Same-day and courier (Swiss Post Same Day)",
+      "blurb": "Time-definite and same-day delivery options in selected Swiss urban areas for urgent items."
+    },
+    {
+      "name": "Business & eCommerce logistics",
+      "blurb": "Bulk shipping, returns handling and fulfilment services tailored to Swiss online retailers."
+    }
+  ],
+  "facts": {
+    "founded": "1849",
+    "hq": "Bern, Switzerland",
+    "shippingTypes": [
+      "Domestic parcels",
+      "International parcels",
+      "Letters & registered mail",
+      "Express / same-day",
+      "eCommerce & returns"
+    ],
+    "trackingFormatNote": "Swiss Post domestic parcel numbers are often 18 digits (sometimes shown grouped, e.g. 99.00.123456.12345678). Inbound international items usually use the 13-character UPU format: two letters, nine digits, then a two-letter country code ending in CH (e.g. RR123456789CH).",
+    "supportHours": "Customer service is generally reachable during Swiss business hours on weekdays, with reduced or no weekend availability."
+  },
+  "trackingGuide": [
+    "Find your tracking number — Swiss Post calls it the 'item number' (Sendungsnummer). It's on your shipping confirmation, post office receipt or the shop's order email.",
+    "Go to post.ch and use the 'Track consignments' / search box on the homepage, or open the dedicated tracking page.",
+    "Enter the item number exactly as shown, including any digits after a dot, and submit.",
+    "Review the status timeline — you'll see acceptance, sorting, 'out for delivery' and delivery or pickup-point events.",
+    "For inbound international items, check for a customs-clearance step, which can add time before domestic delivery begins.",
+    "Alternatively, paste the same number into Parceler to follow it in one place, especially handy for parcels that start with another postal operator before reaching Swiss Post."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Swiss Post tracking number look like?",
+      "a": "Domestic parcels typically carry an 18-digit item number, sometimes displayed in groups separated by dots. Inbound international shipments usually follow the 13-character UPU format — two letters, nine digits and a country-code suffix ending in CH, such as RR123456789CH."
+    },
+    {
+      "q": "How long does Swiss Post delivery take?",
+      "a": "Domestically, PostPac Priority is usually delivered the next working day and PostPac Economy within about two working days, helped by Switzerland's small size. International delivery depends on the origin country and customs, ranging from a few days within Europe to a couple of weeks from further afield."
+    },
+    {
+      "q": "Why is my Swiss Post tracking not updating?",
+      "a": "Gaps are most common with international parcels that are still with the origin postal operator, in transit between countries, or waiting in customs — status only refreshes when an item is scanned. Domestic parcels usually update at acceptance, sorting and delivery, so quiet periods between scans are normal. If nothing changes for several days after the expected delivery date, contact Swiss Post."
+    },
+    {
+      "q": "My parcel is stuck in customs — what should I do?",
+      "a": "Inbound international items must clear Swiss customs before delivery, and you may be asked to pay VAT or import duties. Swiss Post (or its customs partner) will usually notify you if action or payment is needed; responding promptly is the fastest way to release the parcel."
+    },
+    {
+      "q": "Can I track a Swiss Post parcel that started with another carrier?",
+      "a": "Yes. Many international parcels are handed over to Swiss Post for the final leg in Switzerland. Parceler is useful here because it stitches together the journey across the origin operator and Swiss Post under a single tracking number."
+    },
+    {
+      "q": "What does 'ready for pickup' mean on Swiss Post?",
+      "a": "It means your item couldn't be delivered to your door or was sent to a collection point, and is now waiting at a post office, PickPost location or My Post 24 terminal. You'll typically need ID and the notification/item number to collect it, and items are held for a limited number of days."
+    },
+    {
+      "q": "How do I contact Swiss Post about a missing parcel?",
+      "a": "Use the contact and complaint options on post.ch, where you can submit an enquiry for a specific item number, or call their customer service line during weekday business hours. Have your item number and sender details ready."
+    },
+    {
+      "q": "Where can I find my Swiss Post item number?",
+      "a": "It's on your post office receipt, the shipping confirmation email from the shop, or the parcel label itself. Swiss Post refers to it as the Sendungsnummer (item number) rather than 'tracking number'."
+    },
+    {
+      "q": "Does Swiss Post deliver on Saturdays?",
+      "a": "Standard parcel and letter delivery in Switzerland generally runs on working days, with limited Saturday service depending on the product and region. Express and premium options can offer broader windows, so check the specific service used."
+    },
+    {
+      "q": "Can I change the delivery of a Swiss Post parcel?",
+      "a": "For many parcels you can redirect to a pickup point, postpone delivery or authorise a drop-off using Swiss Post's delivery instruction tools, often by logging in or using the item number. Availability depends on the service and whether the parcel has already gone out for delivery."
+    }
+  ],
+  "reviewed": true
+}

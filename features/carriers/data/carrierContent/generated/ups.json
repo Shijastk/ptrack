@@ -1,0 +1,90 @@
+{
+  "slug": "ups",
+  "intro": "UPS is the brown-truck giant most Americans picture when a package shows up at the door. Whether your order shipped UPS Ground from a warehouse two states over or came in overnight on a UPS Next Day Air flight, every shipment rides on a 1Z tracking number you can follow door to door. Drop that number here on Parceler and watch its progress without bouncing between carrier sites.",
+  "aboutLong": "United Parcel Service started in 1907 as a Seattle messenger company and grew into one of the largest package-delivery networks on the planet, moving tens of millions of parcels and documents every business day. It runs its own integrated air-and-ground operation, including a major air hub (Worldport) in Louisville, Kentucky, plus a vast fleet of brown delivery vans and access points like The UPS Store and pickup lockers.\n\nA typical UPS parcel is scanned when the shipper hands it off, sorted through regional hubs, and then loaded onto a local delivery vehicle for the final leg. Each scan along the way updates the 1Z tracking record, so you can see when it left the origin facility, cleared customs on international moves, reached your local center, and went \"out for delivery.\"",
+  "services": [
+    {
+      "name": "UPS Ground",
+      "blurb": "Cost-effective day-definite delivery across the U.S. for everyday packages, usually arriving in one to five business days depending on distance."
+    },
+    {
+      "name": "UPS Air (Next Day, 2nd Day, 3 Day Select)",
+      "blurb": "Time-guaranteed domestic express tiers when you need a parcel there overnight, in two days, or within three business days."
+    },
+    {
+      "name": "UPS Worldwide (International)",
+      "blurb": "Door-to-door international express and expedited service with customs clearance handling to more than 200 countries and territories."
+    },
+    {
+      "name": "UPS Freight / Less-Than-Truckload",
+      "blurb": "Heavy and palletized freight shipping for business cargo too large for standard parcel handling."
+    },
+    {
+      "name": "UPS My Choice & Access Point Delivery",
+      "blurb": "Recipient tools that let you reroute, reschedule, or redirect a package to a nearby pickup location like The UPS Store or a locker."
+    },
+    {
+      "name": "UPS eCommerce & Returns",
+      "blurb": "Fulfillment, label, and prepaid return solutions that power many online retailers' shipping and returns."
+    }
+  ],
+  "facts": {
+    "founded": "1907",
+    "hq": "Atlanta, Georgia, United States",
+    "countriesServed": "200+",
+    "shippingTypes": [
+      "Ground",
+      "Air express",
+      "International",
+      "Freight",
+      "Returns"
+    ],
+    "trackingFormatNote": "Most UPS tracking numbers begin with \"1Z\" followed by 16 alphanumeric characters (18 total), e.g. 1Z999AA10123456784. UPS also uses some shorter formats like a 9-digit Mail Innovations/InfoNotice number or 12-digit reference numbers for certain services."
+  },
+  "trackingGuide": [
+    "Find your UPS tracking number — it's the code starting with 1Z in your shipping confirmation email, retailer order page, or on a UPS InfoNotice slip left at your door.",
+    "Go to ups.com and locate the \"Track\" box near the top of the homepage (or open the Tracking section from the menu).",
+    "Paste the 1Z number into the field and submit to see the latest scan, the estimated delivery date, and the full movement history.",
+    "For a faster unified view, enter the same number on Parceler and we'll pull the UPS status automatically — handy if your order also moves through a partner carrier.",
+    "Optional: sign up for UPS My Choice to get delivery alerts and to reroute or reschedule before the parcel arrives."
+  ],
+  "faqs": [
+    {
+      "q": "What does a UPS tracking number look like?",
+      "a": "The classic format is \"1Z\" plus 16 more letters and numbers, 18 characters in total (for example 1Z999AA10123456784). You may also see 9-digit numbers for UPS Mail Innovations or door-tag/InfoNotice numbers, and longer reference numbers for some accounts."
+    },
+    {
+      "q": "How long does UPS delivery take?",
+      "a": "It depends on the service. UPS Ground typically runs one to five business days within the U.S., 3 Day Select is three business days, 2nd Day Air is two, and Next Day Air arrives the following business day. International transit varies by destination and customs."
+    },
+    {
+      "q": "Why is my UPS tracking not updating?",
+      "a": "Gaps are normal between scans — a package may travel for a day or more between hubs without a new update, especially over weekends or in transit on a truck. If there's no movement for several business days past the estimated delivery, contact UPS to open an inquiry. Parceler shows you the same scan timeline so you can confirm exactly when the last update happened."
+    },
+    {
+      "q": "What does \"Out for Delivery\" mean on UPS?",
+      "a": "It means your package is loaded on a delivery vehicle and scheduled to arrive that day, usually by end of day. UPS doesn't guarantee a specific hour for ground deliveries, though My Choice members can often see a narrower delivery window."
+    },
+    {
+      "q": "How do I track a UPS international shipment through customs?",
+      "a": "Use the same 1Z number — your tracking history will show events like \"Arrived at customs,\" \"Clearance in progress,\" and \"Released by customs.\" Delays here usually mean duties, taxes, or paperwork are pending; UPS may contact you or the shipper for documents or payment before it continues."
+    },
+    {
+      "q": "Can I change my UPS delivery address or time?",
+      "a": "Often yes, through UPS My Choice or the \"Change Delivery\" option on the tracking page — you can reroute to a UPS Access Point, reschedule the date, or leave delivery instructions. Some changes carry a fee, and they aren't available once the package is already out for delivery."
+    },
+    {
+      "q": "What's a UPS InfoNotice?",
+      "a": "It's the slip a driver leaves when no one is available to receive a package. It has its own tracking-style number you can enter at ups.com to see redelivery options or arrange pickup at a nearby location."
+    },
+    {
+      "q": "How do I contact UPS about a missing or late package?",
+      "a": "You can reach UPS support by phone (1-800-PICK-UPS in the U.S.), through the Help/Virtual Assistant on ups.com, or via chat. Have your 1Z tracking number ready, since support will ask for it to look up the shipment."
+    },
+    {
+      "q": "Why can I track my order on Parceler but it shows a UPS status?",
+      "a": "Many retailers and marketplaces hand off the final delivery to UPS, so the underlying carrier is UPS even if you bought elsewhere. Parceler detects the carrier from your tracking number and pulls the live UPS status into one place, so you don't have to guess which site to check."
+    }
+  ],
+  "reviewed": true
+}

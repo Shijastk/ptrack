@@ -1,0 +1,84 @@
+{
+  "slug": "correo-argentino",
+  "intro": "Correo Argentino is Argentina's national postal operator, and if you've bought something from abroad or sent a package across the country, there's a good chance it passed through its hands. It handles everything from registered letters to international parcels arriving through Aduana (customs), and its tracking updates can be slow once a package leaves the originating country. Drop your tracking code below and Parceler will pull the latest scans for you.",
+  "aboutLong": "Correo Argentino (officially Correo Oficial de la República Argentina S.A.) is the country's state-owned postal service, with roots in Argentina's earliest mail networks and a presence in cities and small towns across all 23 provinces. As the designated public postal operator, it carries domestic letters and parcels, handles pension and government payments through its branches, and acts as the local last-mile arm for a huge share of international mail and small packets entering the country.\n\nFor shoppers, Correo Argentino is most often the carrier you meet at the end of a cross-border purchase. International items handed off by USPS, China Post, Royal Mail and similar postal operators are passed to Correo Argentino once they reach Argentina, cleared through customs, and then delivered to your door or held for pickup at a local sucursal. Domestically, its Encomienda and OCA-style parcel products move packages between provinces, with delivery times that vary widely depending on whether you're in Buenos Aires or a remote interior location.",
+  "services": [
+    {
+      "name": "Encomienda Clásica",
+      "blurb": "Standard domestic parcel delivery between provinces, with door delivery or pickup at a local branch."
+    },
+    {
+      "name": "Encomienda Prioritaria",
+      "blurb": "A faster priority parcel tier for domestic shipments that need quicker transit than the classic service."
+    },
+    {
+      "name": "Correo Internacional",
+      "blurb": "Inbound and outbound international mail and parcels, including the last-mile handoff for packages arriving from foreign postal operators and clearing customs."
+    },
+    {
+      "name": "Carta Documento / Cartas Certificadas",
+      "blurb": "Registered and legally certified letter services widely used in Argentina for formal and legal notifications, with proof of delivery."
+    },
+    {
+      "name": "Correo Compras / eCommerce",
+      "blurb": "Shipping solutions for online sellers and marketplaces, covering pickup, delivery and returns for domestic eCommerce orders."
+    }
+  ],
+  "facts": {
+    "hq": "Buenos Aires, Argentina",
+    "shippingTypes": [
+      "Domestic parcels (encomiendas)",
+      "International mail and packets",
+      "Registered/certified letters",
+      "eCommerce delivery"
+    ],
+    "trackingFormatNote": "International postal items follow the UPU S10 format: two letters for the service, nine digits, and a two-letter country code ending in AR for items handled within Argentina (e.g. RA123456785AR or CP123456789AR). Domestic encomiendas use their own numeric reference codes."
+  },
+  "trackingGuide": [
+    "Find your tracking code: an international code looks like XX123456789AR (UPU format), while domestic encomiendas have a numeric reference from your shipping receipt or seller.",
+    "Go to the official site, correoargentino.com.ar, and open the seguimiento (tracking) section from the homepage.",
+    "Enter your code in the 'Seguí tu envío' / track box exactly as shown, with no spaces, and submit.",
+    "Review the event history to see whether the item is in customs (Aduana), in distribution, out for delivery, or held at a branch.",
+    "If it's an inbound international parcel stuck before delivery, check whether customs is asking for documents or duty payment via the Correo Argentino import portal.",
+    "Or skip the carrier site entirely and paste the same code into Parceler to see the latest status in one place, including upstream scans from the origin carrier."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Correo Argentino tracking number look like?",
+      "a": "International items use the universal UPU format: two letters, nine digits, and a country code, with AR at the end for items handled in Argentina (for example RA123456785AR or LZ123456789AR). Domestic encomiendas instead use a numeric reference printed on your shipping receipt. If your code ends in AR, it's an international postal item being delivered locally by Correo Argentino."
+    },
+    {
+      "q": "Why is my Correo Argentino tracking not updating?",
+      "a": "Long gaps are common, especially for international parcels. Once an item leaves the origin country it can sit in transit or at customs (Aduana) for days or even weeks with no new scan, because Correo Argentino typically only records events at major handoffs and during local distribution. If nothing has changed for more than two to three weeks on an inbound parcel, it's worth checking whether customs needs action from you."
+    },
+    {
+      "q": "How long does Correo Argentino delivery take?",
+      "a": "Domestic parcels usually arrive within a few business days, faster within and around Buenos Aires and slower to remote interior provinces. International parcels are far less predictable: after arriving in Argentina they must clear customs before local delivery, so total times of three to six weeks (or longer during peak periods) are normal."
+    },
+    {
+      "q": "My international package is stuck in customs (Aduana). What do I do?",
+      "a": "Argentina applies import rules and may charge duties on parcels over the duty-free threshold. If your item is held, Correo Argentino or AFIP/Aduana may require you to submit documentation or pay charges through the official Correo Argentino import portal before they release it for delivery. Check your tracking and any email or SMS notifications for instructions and deadlines."
+    },
+    {
+      "q": "Does Correo Argentino deliver to my door or do I pick it up?",
+      "a": "It depends on the service and your location. Many parcels are delivered to your address, but some international items and parcels that fail a delivery attempt are held at your nearest sucursal (branch) for pickup. The tracking status will indicate when an item is available for collection and which branch is holding it."
+    },
+    {
+      "q": "Can I track a Correo Argentino package that started with another carrier?",
+      "a": "Yes. Packages from USPS, China Post, Royal Mail and other postal operators are handed to Correo Argentino once they reach Argentina, and they usually keep the same UPU tracking number end to end. Pasting that single code into Parceler shows both the origin carrier's scans and Correo Argentino's local events together, so you don't have to check two sites."
+    },
+    {
+      "q": "What do common Correo Argentino tracking statuses mean?",
+      "a": "Statuses in Spanish like 'En tránsito' mean the item is moving, 'En Aduana' means it's in customs, 'En distribución' means it's out for local delivery, 'Entregado' means delivered, and 'Disponible para retiro' means it's waiting for pickup at a branch. A status hasn't changed simply because there's no new scan, not necessarily because the package is lost."
+    },
+    {
+      "q": "How do I contact Correo Argentino about a delayed or missing parcel?",
+      "a": "You can reach Correo Argentino through the contact and claims (reclamos) section on correoargentino.com.ar, by phone, or in person at a branch. For international items, have your AR tracking code and, if relevant, your customs reference ready, since those speed up any inquiry."
+    },
+    {
+      "q": "Is Correo Argentino the same as OCA or Andreani?",
+      "a": "No. Correo Argentino is the state-owned national postal operator, while OCA and Andreani are separate private courier companies operating in Argentina. They sometimes handle similar domestic and eCommerce deliveries, but international postal mail and the public postal mandate run through Correo Argentino. Parceler can track all of them, so you only need the tracking number to see which one has your package."
+    }
+  ],
+  "reviewed": true
+}

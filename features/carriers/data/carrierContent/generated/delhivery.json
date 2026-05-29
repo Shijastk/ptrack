@@ -1,0 +1,94 @@
+{
+  "slug": "delhivery",
+  "intro": "If you've bought something online in India, there's a good chance Delhivery moved it at some point. As one of the country's largest supply-chain players, it handles everything from a single Amazon or Meesho parcel to bulk freight across thousands of pin codes. Drop your waybill (AWB) number below to see where your shipment is right now.",
+  "aboutLong": "Delhivery started in 2011 as a hyperlocal delivery service in Gurugram and grew into one of India's biggest third-party logistics companies, serving the vast majority of the country's pin codes through a network of sortation centers, gateways, and last-mile hubs. It went public on the NSE/BSE in 2022 and is best known as the backbone behind a huge share of India's e-commerce shipments — when you order from a marketplace and the seller doesn't use the platform's own courier, Delhivery is often the one that picks up, sorts, and delivers it.\n\nA typical Delhivery parcel is collected from a seller or warehouse, routed through a regional sortation hub, line-hauled to the destination city's facility, and then handed to a local delivery executive for the final leg. Each consignment travels under a waybill (AWB) number, which is what you and the seller use to follow its journey from \"manifested\" all the way to \"delivered.\"",
+  "services": [
+    {
+      "name": "E-commerce Parcel Delivery",
+      "blurb": "Delhivery's core business: forward and reverse shipments for online marketplaces and D2C brands, including cash-on-delivery and pickup of returns."
+    },
+    {
+      "name": "Express Parcel",
+      "blurb": "Time-definite surface and air parcel movement between cities for individual and business shipments across India."
+    },
+    {
+      "name": "Part-Truckload (PTL) Freight",
+      "blurb": "Consolidated freight for businesses moving goods too large for a parcel but not enough to fill a full truck."
+    },
+    {
+      "name": "Full-Truckload (FTL) Freight",
+      "blurb": "Dedicated truck transport for bulk B2B cargo, managed through Delhivery's national trucking network."
+    },
+    {
+      "name": "Warehousing & Fulfillment",
+      "blurb": "Storage, inventory, and order-fulfillment services that let brands ship directly from Delhivery-operated warehouses."
+    },
+    {
+      "name": "Cross-Border Shipping",
+      "blurb": "International export and import logistics, including customs handling, for businesses shipping in and out of India."
+    }
+  ],
+  "facts": {
+    "founded": "2011",
+    "hq": "Gurugram, Haryana, India",
+    "shippingTypes": [
+      "E-commerce parcels",
+      "Express parcel",
+      "PTL freight",
+      "FTL freight",
+      "Cross-border"
+    ],
+    "trackingFormatNote": "Delhivery shipments travel under a waybill (AWB) number, usually an 11-to-14-digit numeric string. Sellers may also share an order or reference ID, but the AWB is what the Delhivery tracker accepts.",
+    "supportHours": "Customer support is generally available Monday to Saturday during business hours; self-service tracking on delhivery.com is available 24/7."
+  },
+  "trackingGuide": [
+    "Find your waybill (AWB) number — it's in your order confirmation, shipping email, or the SMS Delhivery sends when your parcel is picked up.",
+    "Go to delhivery.com and open the 'Track' option in the top menu (or use the package tracking box on the homepage).",
+    "Enter your AWB/waybill number in the track box and submit to pull up the latest scan and status.",
+    "Read the status timeline — it shows each scan, such as manifested, in transit, out for delivery, and delivered, with location and timestamp.",
+    "If you're juggling parcels from several carriers, paste the same number into Parceler to follow Delhivery alongside your other shipments in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does my Delhivery tracking number look like?",
+      "a": "It's the waybill (AWB) number assigned to your shipment — typically an 11-to-14-digit numeric code. Your seller or marketplace usually shares it by email or SMS once the parcel is picked up. An order ID from the shop is not the same thing; the AWB is what the Delhivery tracker reads."
+    },
+    {
+      "q": "How long does Delhivery take to deliver?",
+      "a": "For metro and intra-city e-commerce parcels, delivery is often 1-3 days; cross-state shipments to smaller towns can take 4-7 days depending on the route and weather. Surface freight (PTL/FTL) takes longer than express parcel. The estimated date on your order page is the most reliable guide."
+    },
+    {
+      "q": "Why is my Delhivery tracking not updating?",
+      "a": "Tracking can sit still for a while when a parcel is moving between sortation hubs on a long line-haul, during weekends or holidays, or if a scan was missed at a facility. A 24-48 hour gap is usually normal. If nothing changes for several days, contact the seller — they're Delhivery's direct client and can raise a query faster than you can."
+    },
+    {
+      "q": "What does 'manifested' or 'shipment created' mean?",
+      "a": "It means the seller has generated the waybill and the parcel is registered in Delhivery's system, but it may not have been physically picked up or scanned yet. The status usually moves to 'in transit' once it reaches the first sortation center."
+    },
+    {
+      "q": "What does 'out for delivery' mean on Delhivery?",
+      "a": "Your parcel has reached the local delivery hub and is with a delivery executive for the final leg that day. If it's a cash-on-delivery order, keep the exact amount ready, as some executives can't break large notes."
+    },
+    {
+      "q": "My Delhivery delivery failed or is 'undelivered' — what now?",
+      "a": "Common reasons are no one available at the address, an incomplete address, or a COD amount not ready. Delhivery typically reattempts delivery over the next day or two. You can usually reschedule or update instructions via the SMS link, or ask the seller to coordinate with Delhivery."
+    },
+    {
+      "q": "Does Delhivery handle international and customs shipments?",
+      "a": "Yes — Delhivery offers cross-border logistics for businesses exporting from and importing into India, and handles the associated customs clearance. For consumers, most international parcels are arranged through the seller, and Delhivery may handle only the India-side leg, so customs status often appears under the originating carrier."
+    },
+    {
+      "q": "How do I contact Delhivery about my parcel?",
+      "a": "Use the support/contact section on delhivery.com to raise a query with your AWB number, or check the SMS from Delhivery for a tracking and support link. For e-commerce orders, the fastest route is usually the seller or marketplace, since they're Delhivery's account holder."
+    },
+    {
+      "q": "Can I track a Delhivery parcel without the AWB number?",
+      "a": "Not directly on Delhivery's tracker, which needs the waybill number. If you only have an order ID, check your marketplace order page — it usually displays the AWB and a tracking link once the item ships."
+    },
+    {
+      "q": "Can I track Delhivery on Parceler instead?",
+      "a": "Yes. Enter your Delhivery waybill number on Parceler and you'll see the same scan history, which is handy when an order ships partly with Delhivery and partly with another courier — you can follow everything from a single screen."
+    }
+  ],
+  "reviewed": true
+}

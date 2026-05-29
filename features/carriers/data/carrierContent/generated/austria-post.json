@@ -1,0 +1,88 @@
+{
+  "slug": "austria-post",
+  "intro": "Austrian Post (Österreichische Post AG) is the national postal operator of Austria and the country's largest logistics company, handling the bulk of letters and parcels that move within Austria and across its borders. If you've ordered from an Austrian online shop or you're expecting a package routed through Vienna, there's a good chance it's riding on the Post's yellow network. Drop your tracking number below and Parceler will pull the latest scans for you, no jumping between sites.",
+  "aboutLong": "Austrian Post traces its roots back centuries to the imperial postal service of the Habsburg era, and today operates as a publicly listed company (Österreichische Post AG) headquartered in Vienna. It runs the densest postal and parcel network in Austria, combining branch post offices, thousands of self-service pickup stations and lockers, and a fleet that increasingly leans on electric delivery vehicles. Beyond letters, it has grown into the dominant parcel carrier in the Austrian eCommerce market, partnering with online retailers to handle the last mile to homes, lockers, and pickup points.\n\nMost parcels enter the network at a regional logistics center, get sorted overnight, and are delivered the next working day for domestic shipments. For international items, the Post hands off to or receives from foreign postal operators and customs, so a package from abroad will show a handover scan when it reaches Austria before going out for domestic delivery. Recipients can redirect parcels to a nearby post office or pickup box if they're not home, which is one reason \"delivered to pickup station\" statuses show up so often.",
+  "services": [
+    {
+      "name": "Domestic parcels (Paket)",
+      "blurb": "Standard parcel delivery across Austria, typically arriving the next working day after dispatch."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Outbound and inbound parcels exchanged with postal partners worldwide, including EU and overseas destinations with customs handling."
+    },
+    {
+      "name": "Letter mail (Brief)",
+      "blurb": "Everyday letters, priority mail, and registered/tracked letters (Einschreiben) for documents that need proof of delivery."
+    },
+    {
+      "name": "Pickup stations & lockers",
+      "blurb": "Self-service Post-Empfangsboxen and post office pickup so recipients can collect parcels on their own schedule."
+    },
+    {
+      "name": "eCommerce & business logistics",
+      "blurb": "Bulk shipping, returns handling, and last-mile fulfillment for online retailers across the Austrian market."
+    },
+    {
+      "name": "Express & same-day options",
+      "blurb": "Faster premium delivery tiers for time-sensitive parcels within Austria."
+    }
+  ],
+  "facts": {
+    "hq": "Vienna, Austria",
+    "shippingTypes": [
+      "Domestic parcels",
+      "International parcels",
+      "Letter & registered mail",
+      "Pickup station / locker delivery"
+    ],
+    "trackingFormatNote": "Austrian Post domestic parcel numbers are often long numeric strings, while international items frequently use the UPU S10 format: two letters, nine digits, and a two-letter country code ending in AT (e.g. RR123456789AT) for registered or tracked international mail.",
+    "supportHours": "Customer service is generally reachable during Austrian business hours, Monday to Friday; the online tracking and self-service tools are available 24/7."
+  },
+  "trackingGuide": [
+    "Find your tracking number on the shipping confirmation from the sender, or on the receipt if you sent the parcel yourself.",
+    "Go to post.at and open the 'Sendungsverfolgung' (track & trace) box on the homepage.",
+    "Enter your tracking number and submit to see the latest scan, current status, and expected delivery.",
+    "If the status is in German, look for terms like 'Zugestellt' (delivered), 'In Zustellung' (out for delivery), or 'Abholbereit' (ready for pickup).",
+    "Or paste the same number into Parceler to follow it alongside your other carriers in one place, without translating the Austrian Post site."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Austrian Post tracking number look like?",
+      "a": "Domestic parcels usually carry a long numeric code, while internationally tracked or registered mail follows the UPU format of two letters, nine digits, and a country code ending in AT, such as RR123456789AT. The exact format depends on the service used."
+    },
+    {
+      "q": "How long does Austrian Post delivery take?",
+      "a": "Domestic parcels within Austria are typically delivered the next working day after they enter the network. International deliveries vary widely depending on the destination country and customs, ranging from a few days within the EU to a couple of weeks for overseas items."
+    },
+    {
+      "q": "My Austrian Post tracking isn't updating — what should I do?",
+      "a": "Scans can pause for a day or two while a parcel sits in sorting, waits for the next transport, or clears customs on international shipments. Give it 24-48 hours before worrying. If there's been no movement for several days, contact the sender or Austrian Post customer service with your tracking number."
+    },
+    {
+      "q": "What does 'Abholbereit' or 'ready for pickup' mean?",
+      "a": "It means your parcel couldn't be delivered to your door (or was addressed to a pickup point) and is now waiting for you at a post office or Post pickup station. You'll usually need ID and the notification card or code to collect it within the holding period."
+    },
+    {
+      "q": "Will I have to pay customs or import fees?",
+      "a": "For parcels arriving from outside the EU, VAT and possibly duties can apply, and Austrian Post may charge a handling fee for processing the import. You'll typically be notified before delivery if a payment is due."
+    },
+    {
+      "q": "Can I track an Austrian Post parcel coming from another country?",
+      "a": "Yes. International items show a handover scan when they reach Austria, after which Austrian Post handles domestic delivery. Parceler is handy here because it can follow the parcel across both the origin carrier and Austrian Post in one view."
+    },
+    {
+      "q": "Can I redirect my parcel to a pickup station or different address?",
+      "a": "Austrian Post offers redirection to a nearby post office or pickup box, and in many cases you can manage delivery preferences before the parcel goes out. Options depend on the service the sender selected."
+    },
+    {
+      "q": "How do I contact Austrian Post about a delivery problem?",
+      "a": "You can reach Austrian Post through the customer service contact options on post.at or visit a local post office. Have your tracking number ready, as it speeds up any inquiry about a missing, delayed, or damaged parcel."
+    },
+    {
+      "q": "Why is my Austrian Post tracking in German?",
+      "a": "The post.at site defaults to German, so statuses like 'Zugestellt' (delivered) or 'In Zustellung' (out for delivery) appear in German. Parceler shows your shipment status in a clearer, unified format if you'd rather not translate each scan yourself."
+    }
+  ],
+  "reviewed": true
+}

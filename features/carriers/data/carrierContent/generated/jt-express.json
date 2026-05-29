@@ -1,0 +1,85 @@
+{
+  "slug": "jt-express",
+  "intro": "J&T Express is the courier behind a huge share of Southeast Asia's online orders — if you've bought something on Shopee, Lazada, Tokopedia, or TikTok Shop, there's a good chance J&T is the one carrying it to your door. Founded in Indonesia in 2015, it built its reputation on aggressive expansion and seven-days-a-week pickups. Drop your J&T waybill number in here and Parceler pulls the latest scan so you don't have to hunt across multiple country sites.",
+  "aboutLong": "J&T Express launched in Indonesia in 2015 and grew at an unusual pace for a logistics company, largely by tying itself to the e-commerce boom across Southeast Asia. Co-founded by former OPPO executives, it leaned on relationships with online marketplaces and a network of franchised drop-off points and sorting hubs to move parcels at scale. Today it operates well beyond Indonesia — across Malaysia, Vietnam, the Philippines, Thailand, Singapore, and into markets like China, and it listed on the Hong Kong Stock Exchange in 2023. Most people encounter J&T not by choosing it directly but because their marketplace order was assigned to it at checkout.\n\nA typical J&T parcel starts when a seller hands it to a J&T agent point or schedules a pickup. From there it's scanned into a regional sorting center, line-hauled toward the destination city, sorted again at a local drop point, and handed to a last-mile courier for delivery — usually with the recipient notified by SMS or in-app message. Because so much of J&T's volume runs through marketplace integrations, your tracking history will often show the same milestones whether you check the marketplace app or J&T directly.",
+  "services": [
+    {
+      "name": "Domestic Express (J&T EZ)",
+      "blurb": "Standard parcel delivery within a country, the workhorse service that handles most marketplace orders with daily pickups."
+    },
+    {
+      "name": "E-commerce Fulfillment",
+      "blurb": "Deep integrations with Shopee, Lazada, Tokopedia, and TikTok Shop so seller orders flow straight into J&T's network at checkout."
+    },
+    {
+      "name": "J&T International (J&T Cargo / Cross-border)",
+      "blurb": "Cross-border shipping that moves parcels between Southeast Asian countries and to/from China, including customs handling."
+    },
+    {
+      "name": "Same-Day & Next-Day Delivery",
+      "blurb": "Faster intra-city options offered in major metros for time-sensitive deliveries."
+    },
+    {
+      "name": "Cash on Delivery (COD)",
+      "blurb": "A widely used option in Southeast Asia where the courier collects payment from the recipient on delivery."
+    }
+  ],
+  "facts": {
+    "founded": "2015",
+    "hq": "Jakarta, Indonesia",
+    "shippingTypes": [
+      "Domestic express",
+      "E-commerce parcels",
+      "Cross-border / international",
+      "Same-day & next-day",
+      "Cash on delivery"
+    ],
+    "trackingFormatNote": "J&T waybill (resi) numbers are typically all-numeric and around 12-15 digits, often starting with a prefix like JT or JX on the printed label. The exact length can vary by country and service."
+  },
+  "trackingGuide": [
+    "Find your J&T waybill number (often called 'resi' or 'AWB') in your order confirmation, shipping email, or marketplace order page.",
+    "Go to jtexpress.com and choose your country site, or the local domain such as jet.co.id (Indonesia) or jtexpress.my (Malaysia).",
+    "Paste the number into the 'Track' box on the homepage and submit.",
+    "Read the scan history from bottom to top — pickup, sorting center, line-haul, out for delivery, then delivered.",
+    "If your order came from Shopee, Lazada, or TikTok Shop, you can also track inside that app, or just paste the same number into Parceler to see it in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does a J&T Express tracking number look like?",
+      "a": "It's usually an all-numeric code roughly 12-15 digits long, sometimes shown with a JT or JX prefix on the label. Sellers and marketplaces often call it the 'resi' or AWB number. If yours looks very different, double-check you didn't copy the marketplace order ID instead of the actual J&T waybill."
+    },
+    {
+      "q": "Why is my J&T Express tracking not updating?",
+      "a": "The most common reasons are that the parcel was just handed over and hasn't hit its first sorting scan yet, or it's sitting between hubs during line-haul where scans are sparse. Give it 24-48 hours. If it's stuck for several days with no movement, contact J&T's local customer service or the seller, since marketplace-shipped parcels are sometimes resolved through the platform."
+    },
+    {
+      "q": "How long does J&T Express delivery take?",
+      "a": "Within the same city or province, domestic express is often 1-3 days. Cross-island or remote-area deliveries (common in Indonesia and the Philippines) can take 3-7 days or more. Cross-border shipments between countries or to/from China add customs time on top of that."
+    },
+    {
+      "q": "How do I track a J&T international or cross-border parcel?",
+      "a": "Use the same waybill number on jtexpress.com, but be aware the status may switch between origin-country and destination-country systems as it clears customs. During that handoff, scans can pause. Parceler is handy here because it can surface updates without you guessing which country's J&T site to check."
+    },
+    {
+      "q": "What does 'in transit' or 'arrived at sorting center' mean on J&T?",
+      "a": "'Arrived at sorting center' means your parcel reached a hub and is being routed onward; 'in transit' means it's moving between facilities. Neither requires action from you — the status to watch for is 'out for delivery,' which means a courier has it for that day."
+    },
+    {
+      "q": "My J&T parcel says delivered but I didn't get it. What now?",
+      "a": "Check with household members, neighbors, building reception, or a designated pickup point, since couriers sometimes leave parcels with a guard or front desk. If it's truly missing, report it immediately to J&T's local hotline and, for marketplace orders, open a case in the app — claims are usually time-limited."
+    },
+    {
+      "q": "Does J&T Express offer cash on delivery (COD)?",
+      "a": "Yes. COD is widely used across J&T's Southeast Asian markets, so the courier may collect payment when handing over your parcel. Have the exact amount ready if your order was placed as COD."
+    },
+    {
+      "q": "How do I contact J&T Express customer service?",
+      "a": "Each country has its own J&T hotline and customer support channels, reachable through that country's J&T website (for example jet.co.id in Indonesia or jtexpress.my in Malaysia). For parcels shipped via a marketplace, contacting the seller or the platform's support often resolves issues faster."
+    },
+    {
+      "q": "Can I track J&T together with my other couriers?",
+      "a": "Yes — that's the point of Parceler. Instead of bouncing between J&T's country sites and various marketplace apps, you can paste your J&T waybill number alongside parcels from other carriers and follow everything from one screen."
+    }
+  ],
+  "reviewed": true
+}
