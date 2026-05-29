@@ -1,15 +1,15 @@
 import type { QueryClient } from '@tanstack/react-query'
-import { deviceLogin } from '@/shared/api/endpoints/auth'
-import { getProfile } from '@/shared/api/endpoints/users'
-import { isApiError } from '@/shared/api/errors'
+import { deviceLogin } from '@/lib/api/endpoints/auth'
+import { getProfile } from '@/lib/api/endpoints/users'
+import { isApiError } from '@/lib/api/errors'
 import {
   useAuthStore,
   waitForAuthReady,
   type AuthStatus,
-} from '@/shared/stores/authStore'
-import { getDeviceId } from '@/shared/stores/deviceStore'
-import { queryKeys } from '@/shared/query/keys'
-import { getTurnstileToken } from './TurnstileGate'
+} from '@/lib/stores/authStore'
+import { getDeviceId } from '@/lib/stores/deviceStore'
+import { queryKeys } from '@/lib/query/keys'
+import { getTurnstileToken } from '@/components/bootstrap/TurnstileGate'
 
 let inFlight: Promise<AuthStatus> | null = null
 

@@ -1,8 +1,8 @@
 'use client'
 
 import { keepPreviousData, useQuery } from '@tanstack/react-query'
-import { listParcels } from '@/shared/api/endpoints/parcels'
-import { queryKeys } from '@/shared/query/keys'
+import { listParcels } from '@/lib/api/endpoints/parcels'
+import { queryKeys } from '@/lib/query/keys'
 
 export const useParcels = (
   params: { page?: number; limit?: number; enabled?: boolean } = {},

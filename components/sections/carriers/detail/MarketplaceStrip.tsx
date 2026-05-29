@@ -1,5 +1,5 @@
 import { MARKETPLACES } from '@/features/carriers/utils/marketplaces'
-import { BrandLogo } from '@/shared/utils/brandLogo'
+import { BrandLogo } from '@/components/ui/BrandLogo'
 
 export function MarketplaceStrip() {
   return (

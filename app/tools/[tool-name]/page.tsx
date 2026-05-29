@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { TOOLS, TOOL_BY_SLUG } from '@/shared/data/tools'
+import { TOOLS, TOOL_BY_SLUG } from '@/data/tools'
 import { TOOL_PAGES } from '@/features/tools/pages'
 import { absoluteUrl, buildPageMetadata } from '@/lib/seo/metadata'
 import { breadcrumbLd, faqPageLd } from '@/lib/seo/jsonLd'

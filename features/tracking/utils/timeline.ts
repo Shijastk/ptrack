@@ -1,4 +1,4 @@
-import type { ParcelEvent, ParcelStatus, ParcelView } from '@/shared/api/types/parcel'
+import type { ParcelEvent, ParcelStatus, ParcelView } from '@/lib/api/types/parcel'
 
 export const PROGRESS_STEPS = ['Picked up', 'In transit', 'Out for delivery', 'Delivered'] as const
 

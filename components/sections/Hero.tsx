@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
 import { SearchIcon } from '@/components/ui/Icons'
-import { BrandLogo } from '@/shared/utils/brandLogo'
+import { BrandLogo } from '@/components/ui/BrandLogo'
 
 interface HeroProps {
   onTrackClick: (trackingNumber: string) => void

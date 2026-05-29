@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Button } from '@/components/ui/Button'
 import { carrierCategories } from '@/features/carriers/data/carriers'
 import type { Carrier } from '@/features/carriers/data/carriers'
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 import {
   CheckIcon,
   CloseIcon,

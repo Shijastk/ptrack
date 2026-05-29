@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { ComponentType } from 'react'
-import type { ToolDef } from '@/shared/data/tools'
+import type { ToolDef } from '@/data/tools'
 import { Card } from '@/components/ui/Card'
 import { Container } from '@/components/ui/Container'
 import { PageHero } from '@/components/ui/PageHero'

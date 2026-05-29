@@ -7,7 +7,7 @@ import {
   Sparkles,
   ShoppingBag,
 } from 'lucide-react'
-import { BrandLogo } from '@/shared/utils/brandLogo'
+import { BrandLogo } from '@/components/ui/BrandLogo'
 
 const CARRIER_LOGOS = {
   ups: 'https://res.17track.net/asset/carrier/logo/120x120/100002.png',

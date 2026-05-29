@@ -1,7 +1,7 @@
 import { env } from './env'
-import { useAuthStore } from '@/shared/stores/authStore'
-import { getDeviceId } from '@/shared/stores/deviceStore'
-import { getTurnstileToken } from '@/shared/bootstrap/TurnstileGate'
+import { useAuthStore } from '@/lib/stores/authStore'
+import { getDeviceId } from '@/lib/stores/deviceStore'
+import { getTurnstileToken } from '@/components/bootstrap/TurnstileGate'
 
 let inFlight: Promise<boolean> | null = null
 

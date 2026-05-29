@@ -1,5 +1,5 @@
 import { ReactNode } from 'react'
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 
 interface PageHeroProps {
   tag: ReactNode

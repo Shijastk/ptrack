@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Logo } from '@/components/ui/Logo'
 import { ContactForm } from '@/components/contact/ContactForm'
-import { footerColumns, footerBottom } from '@/shared/data/footer'
+import { footerColumns, footerBottom } from '@/data/footer'
 
 export const Footer = () => {
   return (

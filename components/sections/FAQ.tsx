@@ -1,8 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { faqItems } from '@/shared/data/faq'
-import { cn } from '@/shared/utils/cn'
+import { faqItems } from '@/data/faq'
+import { cn } from '@/lib/utils/cn'
 import { Plus } from 'lucide-react'
 
 export const FAQ = () => {

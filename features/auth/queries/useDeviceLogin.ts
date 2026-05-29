@@ -1,9 +1,9 @@
 'use client'
 
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { deviceLogin } from '@/shared/api/endpoints/auth'
-import type { DeviceLoginRequest } from '@/shared/api/types/auth'
-import { queryKeys } from '@/shared/query/keys'
+import { deviceLogin } from '@/lib/api/endpoints/auth'
+import type { DeviceLoginRequest } from '@/lib/api/types/auth'
+import { queryKeys } from '@/lib/query/keys'
 
 export const useDeviceLogin = () => {
   const queryClient = useQueryClient()

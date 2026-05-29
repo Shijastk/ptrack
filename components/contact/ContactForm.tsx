@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { Button } from '@/components/ui/Button'
 import { CheckIcon } from '@/components/ui/Icons'
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 
 export const CONTACT_EMAIL = 'hello@curiousobjects.dev'
 

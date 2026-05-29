@@ -1,4 +1,4 @@
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 
 type ShareIconButtonProps = {
   label: string

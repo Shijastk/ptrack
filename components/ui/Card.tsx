@@ -1,4 +1,4 @@
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 import { HTMLAttributes, ReactNode, forwardRef } from 'react'
 
 interface CardProps extends HTMLAttributes<HTMLDivElement> {

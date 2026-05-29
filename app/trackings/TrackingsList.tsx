@@ -22,10 +22,10 @@ import { resolveCarrierName } from '@/features/tracking/utils/mapCarrier'
 import {
   formatEstimatedDelivery,
   formatEventTime,
-} from '@/shared/utils/formatDate'
-import { isApiError } from '@/shared/api/errors'
-import { useAuthStore } from '@/shared/stores/authStore'
-import type { ParcelStatus, ParcelView } from '@/shared/api/types/parcel'
+} from '@/lib/utils/formatDate'
+import { isApiError } from '@/lib/api/errors'
+import { useAuthStore } from '@/lib/stores/authStore'
+import type { ParcelStatus, ParcelView } from '@/lib/api/types/parcel'
 
 const PAGE_SIZE = 20
 

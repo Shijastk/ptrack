@@ -1,8 +1,8 @@
 'use client'
 
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { deleteParcel } from '@/shared/api/endpoints/parcels'
-import { queryKeys } from '@/shared/query/keys'
+import { deleteParcel } from '@/lib/api/endpoints/parcels'
+import { queryKeys } from '@/lib/query/keys'
 
 export const useDeleteParcel = () => {
   const queryClient = useQueryClient()

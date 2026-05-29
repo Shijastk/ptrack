@@ -1,5 +1,5 @@
-import { featurePageRows } from '@/shared/data/featurePageRows'
-import { cn } from '@/shared/utils/cn'
+import { featurePageRows } from '@/data/featurePageRows'
+import { cn } from '@/lib/utils/cn'
 
 export const FeatureRows = () => {
   return (

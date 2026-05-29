@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { TOOLS, CATEGORY_LABELS } from '@/shared/data/tools'
+import { TOOLS, CATEGORY_LABELS } from '@/data/tools'
 import { buildPageMetadata } from '@/lib/seo/metadata'
 import { breadcrumbLd, itemListLd, collectionPageLd } from '@/lib/seo/jsonLd'
 import { JsonLd } from '@/components/seo/JsonLd'

@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react'
-import { steps } from '@/shared/data/steps'
+import { steps } from '@/data/steps'
 
 export const HowItWorks = () => {
   return (

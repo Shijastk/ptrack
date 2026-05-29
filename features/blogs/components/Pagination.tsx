@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 
 interface PaginationProps {
   page: number

@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import type { PendingImport } from '@/shared/api/types/auth'
+import type { PendingImport } from '@/lib/api/types/auth'
 
 export type AuthStatus = 'booting' | 'guest' | 'authed' | 'unauth'
 

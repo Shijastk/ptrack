@@ -1,4 +1,4 @@
-import { BrandLogo } from '@/shared/utils/brandLogo'
+import { BrandLogo } from '@/components/ui/BrandLogo'
 
 export interface OrderPlatform {
   id: string;

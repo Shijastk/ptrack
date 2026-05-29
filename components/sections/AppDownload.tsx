@@ -16,7 +16,7 @@ import {
 } from 'lucide-react'
 import { FaApple } from "react-icons/fa6";
 import { useComingSoonToast } from '@/components/ui/ComingSoonToast'
-import { BrandLogo } from '@/shared/utils/brandLogo'
+import { BrandLogo } from '@/components/ui/BrandLogo'
 
 export const AppDownload = () => {
   const { trigger: showComingSoon, ToastEl } = useComingSoonToast()

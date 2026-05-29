@@ -1,5 +1,5 @@
 import { QueryClient } from '@tanstack/react-query'
-import { isApiError } from '@/shared/api/errors'
+import { isApiError } from '@/lib/api/errors'
 
 let client: QueryClient | null = null
 

@@ -1,8 +1,8 @@
 'use client'
 
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { syncParcel } from '@/shared/api/endpoints/parcels'
-import { queryKeys } from '@/shared/query/keys'
+import { syncParcel } from '@/lib/api/endpoints/parcels'
+import { queryKeys } from '@/lib/query/keys'
 
 export const useSyncParcel = (parcelId: string) => {
   const queryClient = useQueryClient()

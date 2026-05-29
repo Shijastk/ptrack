@@ -1,6 +1,6 @@
 'use client'
 
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 import { ReactNode, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { CloseIcon } from '@/components/ui/Icons'

@@ -3,8 +3,8 @@
 import { forwardRef } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { navigationLinks } from '@/shared/data/navigation'
-import { cn } from '@/shared/utils/cn'
+import { navigationLinks } from '@/data/navigation'
+import { cn } from '@/lib/utils/cn'
 
 interface MobileMenuProps {
   isOpen: boolean

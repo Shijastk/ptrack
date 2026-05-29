@@ -1,6 +1,6 @@
 'use client'
 
-import { useAuthStore } from '@/shared/stores/authStore'
+import { useAuthStore } from '@/lib/stores/authStore'
 import { useAcceptImport, useDeclineImport } from '@/features/tracking/queries/usePendingImport'
 import { Button } from '@/components/ui/Button'
 

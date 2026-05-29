@@ -1,6 +1,6 @@
 'use client'
 
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 import { ChevronDownIcon } from '@/components/ui/Icons'
 import {
   useCallback,

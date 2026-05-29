@@ -1,9 +1,9 @@
 'use client'
 
 import { useQuery } from '@tanstack/react-query'
-import { getProfile } from '@/shared/api/endpoints/users'
-import { isApiError } from '@/shared/api/errors'
-import { queryKeys } from '@/shared/query/keys'
+import { getProfile } from '@/lib/api/endpoints/users'
+import { isApiError } from '@/lib/api/errors'
+import { queryKeys } from '@/lib/query/keys'
 
 export const useCurrentUser = () =>
   useQuery({

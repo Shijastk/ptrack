@@ -1,6 +1,6 @@
 import type { QueryClient } from '@tanstack/react-query'
-import { logout as logoutApi } from '@/shared/api/endpoints/auth'
-import { useAuthStore } from '@/shared/stores/authStore'
+import { logout as logoutApi } from '@/lib/api/endpoints/auth'
+import { useAuthStore } from '@/lib/stores/authStore'
 
 /**
  * Tear down the current session.

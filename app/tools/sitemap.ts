@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { buildSitemapEntry } from '@/lib/seo/sitemap'
-import { TOOLS } from '@/shared/data/tools'
+import { TOOLS } from '@/data/tools'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return TOOLS.map((tool) =>

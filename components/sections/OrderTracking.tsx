@@ -1,4 +1,4 @@
-import { orderPlatforms } from '@/shared/data/orderPlatforms'
+import { orderPlatforms } from '@/data/orderPlatforms'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import { ShoppingCartIcon } from '@/components/ui/Icons'
 

@@ -3,11 +3,11 @@
 import { useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { useQueryClient } from '@tanstack/react-query'
-import { listParcels } from '@/shared/api/endpoints/parcels'
-import { isApiError } from '@/shared/api/errors'
-import { ensureSession } from '@/shared/bootstrap/sessionBootstrap'
+import { listParcels } from '@/lib/api/endpoints/parcels'
+import { isApiError } from '@/lib/api/errors'
+import { ensureSession } from '@/lib/auth/sessionBootstrap'
 import { useRegisterParcel } from '@/features/tracking/queries/useRegisterParcel'
-import { queryKeys } from '@/shared/query/keys'
+import { queryKeys } from '@/lib/query/keys'
 import { carrierSlugToCode } from './mapCarrier'
 
 export type TrackingFlowInput = {

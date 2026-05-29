@@ -1,5 +1,5 @@
 import { v4 as uuidv4 } from 'uuid'
-import { safeLocalStorage } from '@/shared/utils/safeLocalStorage'
+import { safeLocalStorage } from '@/lib/utils/safeLocalStorage'
 
 const DEVICE_ID_KEY = 'pcl_device_id'
 

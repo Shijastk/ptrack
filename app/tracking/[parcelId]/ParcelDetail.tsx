@@ -42,7 +42,7 @@ import {
 import {
   formatEstimatedDelivery,
   formatEventTime,
-} from '@/shared/utils/formatDate'
+} from '@/lib/utils/formatDate'
 import { ProgressCard } from '@/components/sections/tracking/ProgressCard'
 import { Timeline } from '@/components/sections/tracking/Timeline'
 import { LoadingPanel, ErrorPanel } from '@/components/sections/tracking/StatePanels'

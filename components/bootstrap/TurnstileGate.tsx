@@ -2,7 +2,7 @@
 
 import { Turnstile, type TurnstileInstance } from '@marsidev/react-turnstile'
 import { useEffect, useRef } from 'react'
-import { env } from '@/shared/api/env'
+import { env } from '@/lib/api/env'
 
 type Resolver = (token: string | null) => void
 

@@ -1,9 +1,9 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import type { ParcelStatus } from '@/shared/api/types/parcel'
+import type { ParcelStatus } from '@/lib/api/types/parcel'
 import { PROGRESS_STEPS, statusToStepIndex } from '@/features/tracking/utils/timeline'
-import { cn } from '@/shared/utils/cn'
+import { cn } from '@/lib/utils/cn'
 import { CheckIcon, DotIcon, TruckIcon } from '@/components/ui/Icons'
 
 const STEP_DELAY_MS = 550

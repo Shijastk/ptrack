@@ -1,8 +1,8 @@
-import type { ParcelView } from '@/shared/api/types/parcel'
+import type { ParcelView } from '@/lib/api/types/parcel'
 import { sortedEvents } from '@/features/tracking/utils/timeline'
 import { resolveCarrierName } from '@/features/tracking/utils/mapCarrier'
-import { formatEventDate, formatEventTime } from '@/shared/utils/formatDate'
-import { cn } from '@/shared/utils/cn'
+import { formatEventDate, formatEventTime } from '@/lib/utils/formatDate'
+import { cn } from '@/lib/utils/cn'
 import { ClockHandsIcon, MapPinIcon } from '@/components/ui/Icons'
 
 export const Timeline = ({ parcel }: { parcel: ParcelView }) => {
