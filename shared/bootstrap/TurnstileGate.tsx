@@ -11,6 +11,16 @@ let pending: Resolver | null = null
 let pendingTimeoutId: number | null = null
 let queuedExecute = false
 let executedOnce = false
+let errorRetries = 0
+
+const MAX_ERROR_RETRIES = 3
+
+// Turnstile 300*/600* codes are generic, retryable challenge failures
+// (vs 110*/105* which signal sitekey/domain misconfig and won't recover).
+const isRetryableError = (code: unknown) => {
+  const str = String(code)
+  return str.startsWith('300') || str.startsWith('600')
+}
 
 const settle = (token: string | null) => {
   if (pendingTimeoutId !== null) {
@@ -56,6 +66,7 @@ export const getTurnstileToken = (timeoutMs = 15_000): Promise<string | null> =>
       return
     }
     pending = resolve
+    errorRetries = 0
     console.log(
       '[turnstile] execute requested (widget ready=',
       widgetInstance !== null,
@@ -106,7 +117,7 @@ export const TurnstileGate = () => {
           }
         }}
         siteKey={env.turnstileSiteKey()}
-        options={{ size: 'invisible', execution: 'execute' }}
+        options={{ size: 'invisible', execution: 'execute', retry: 'never' }}
         onLoadScript={() => {
           console.log('[turnstile] script loaded')
         }}
@@ -125,7 +136,15 @@ export const TurnstileGate = () => {
           settle(token)
         }}
         onError={(err) => {
-          console.error('[turnstile] onError code=', err)
+          if (pending && isRetryableError(err) && errorRetries < MAX_ERROR_RETRIES) {
+            errorRetries += 1
+            console.warn(
+              `[turnstile] onError code= ${err} — retryable, attempt ${errorRetries}/${MAX_ERROR_RETRIES}`,
+            )
+            runExecute()
+            return
+          }
+          console.error('[turnstile] onError code=', err, '— giving up')
           settle(null)
         }}
         onExpire={() => {
