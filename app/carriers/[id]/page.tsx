@@ -109,6 +109,15 @@ export default async function CarrierDetailPage({ params }: PageProps) {
             ],
           },
           {
+            '@type': 'Service',
+            name: `${carrier.name} tracking`,
+            serviceType: 'Package tracking',
+            description: `Track ${carrier.name} parcels in real time with Parceler.`,
+            areaServed: carrier.country || carrier.region,
+            provider: { '@type': 'Organization', name: 'Parceler', url: absoluteUrl('/') },
+            url: absoluteUrl(`/carriers/${carrier.id}`),
+          },
+          {
             '@type': 'FAQPage',
             mainEntity: faqItems.map((item) => ({
               '@type': 'Question',
