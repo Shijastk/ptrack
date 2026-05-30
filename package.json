@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "build:carrier-formats": "node scripts/build-carrier-formats.mjs"
+    "build:carrier-formats": "node scripts/build-carrier-formats.mjs",
+    "build:countries": "node scripts/build-countries.mjs"
   },
   "dependencies": {
     "@marsidev/react-turnstile": "^1.5.2",

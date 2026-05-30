@@ -7,6 +7,10 @@ export async function GET() {
     { url: absoluteSiteUrl('/pages/sitemap.xml'), lastModified: now },
     { url: absoluteSiteUrl('/carriers/sitemap.xml'), lastModified: now },
     { url: absoluteSiteUrl('/tools/sitemap.xml'), lastModified: now },
+    {
+      url: absoluteSiteUrl('/tools/transit-time-estimator/sitemap.xml'),
+      lastModified: now,
+    },
     { url: absoluteSiteUrl('/blogs/sitemap.xml'), lastModified: now },
   ])
 
