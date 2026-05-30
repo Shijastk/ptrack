@@ -1,17 +1,20 @@
 import type { MetadataRoute } from 'next'
-import { buildSitemapEntry } from '@/lib/seo/sitemap'
-import { POPULAR_ROUTES } from '@/features/tools/data/routes'
+import { buildSitemapEntry, sitemapWithLimitGuard } from '@/lib/seo/sitemap'
+import { TRANSIT_SEED_LANES } from '@/features/tools/data/transitSeedLanes'
 
-// Only the popular lanes (the ones prerendered at build) are advertised here.
-// Every other country pair is still a valid, indexable page, but it is generated
-// on demand when a user picks it or a crawler follows an on-page "related routes"
-// link — so the long tail grows from real demand instead of flooding the sitemap
-// with ~37k templated URLs at once.
+// Curated SEED tier of the transit sitemap: high-value country pairs + marquee
+// city corridors we proactively advertise. The long tail of on-demand city pairs
+// is discovered via the live estimator + internal links, and (once a datastore is
+// wired) recorded into a paginated generated tier via generateSitemaps. Pages are
+// deduped by canonical slug, so listing a near-variant here is harmless.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return POPULAR_ROUTES.map((route) =>
-    buildSitemapEntry(`/tools/transit-time-estimator/${route.slug}`, {
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    }),
+  return sitemapWithLimitGuard(
+    'transit-time-estimator',
+    TRANSIT_SEED_LANES.map((slug) =>
+      buildSitemapEntry(`/tools/transit-time-estimator/${slug}`, {
+        changeFrequency: 'monthly',
+        priority: 0.6,
+      }),
+    ),
   )
 }

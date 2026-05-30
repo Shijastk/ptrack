@@ -8,10 +8,13 @@
 // commit the result as JSON, so builds/deploys never depend on the API being up
 // and the lane pages stay fully static. Re-run this script to refresh the list.
 //
-// We keep only sovereign (independent) countries that expose a usable latitude/
-// longitude centroid — the haversine transit estimate needs real coordinates,
-// and sub-national territories without a distinct shipping identity only add
-// near-duplicate lane pages.
+// We keep sovereign (independent) countries that expose a usable latitude/
+// longitude centroid — the haversine transit estimate needs real coordinates.
+// We ALSO include a curated allowlist of non-sovereign territories that have a
+// distinct shipping/customs identity (own postal operator, customs regime or
+// de-minimis rules), e.g. Hong Kong, Macau, Puerto Rico — dropping these would
+// be a real coverage gap for a logistics product. Territories without a distinct
+// shipping identity stay excluded so we don't add near-duplicate lane pages.
 
 import fs from 'node:fs'
 import path from 'node:path'
@@ -23,6 +26,27 @@ const OUT = path.join(ROOT, 'features', 'tools', 'data', 'countries.generated.js
 const ENDPOINT =
   'https://restcountries.com/v3.1/all?fields=name,cca2,latlng,region,independent'
 
+// Non-sovereign territories with their own shipping/customs identity.
+const TERRITORY_ALLOWLIST = new Set([
+  'HK', // Hong Kong
+  'MO', // Macau
+  'TW', // Taiwan
+  'PR', // Puerto Rico
+  'GU', // Guam
+  'VI', // US Virgin Islands
+  'GI', // Gibraltar
+  'JE', // Jersey
+  'GG', // Guernsey
+  'IM', // Isle of Man
+  'FO', // Faroe Islands
+  'GL', // Greenland
+  'AW', // Aruba
+  'CW', // Curaçao
+  'NC', // New Caledonia
+  'PF', // French Polynesia
+  'RE', // Réunion
+])
+
 async function main() {
   const res = await fetch(ENDPOINT)
   if (!res.ok) {
@@ -33,7 +57,9 @@ async function main() {
   const countries = raw
     .filter(
       (c) =>
-        c.independent === true &&
+        (c.independent === true ||
+          (typeof c.cca2 === 'string' &&
+            TERRITORY_ALLOWLIST.has(c.cca2.toUpperCase()))) &&
         typeof c.cca2 === 'string' &&
         c.cca2.length === 2 &&
         Array.isArray(c.latlng) &&
@@ -63,6 +89,9 @@ async function main() {
 }
 
 main().catch((err) => {
+  // The committed countries.generated.json is only overwritten on success, so a
+  // network failure here leaves the existing offline-safe snapshot untouched.
+  console.error('build:countries failed — keeping existing committed snapshot.')
   console.error(err)
   process.exit(1)
 })

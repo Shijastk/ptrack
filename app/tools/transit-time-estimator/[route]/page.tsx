@@ -11,11 +11,13 @@ import {
   ClockIcon,
   ArrowRightIcon,
 } from '@/components/ui/Icons'
-import { POPULAR_ROUTES, parseRouteSlug, relatedRoutes } from '@/features/tools/data/routes'
+import { relatedRoutes } from '@/features/tools/data/routes'
+import { resolveLane, laneCanonicalSlug } from '@/features/tools/data/laneResolve'
 import {
-  buildRouteData,
+  buildRouteDataFromPoints,
   buildRouteFaq,
   buildRouteIntro,
+  buildRouteSections,
   formatDistance,
 } from '@/features/tools/data/routeContent'
 import { COUNTRY_BY_CODE } from '@/features/tools/data/countries'
@@ -26,31 +28,36 @@ interface PageProps {
   params: Promise<{ route: string }>
 }
 
-// Prerender the popular lanes at build; the long tail (~37k pairs) renders on
-// first request and is cached as static HTML. Unknown/invalid slugs hit
-// notFound() in the page body and 404.
+// Lane pages are generated ON DEMAND. We prerender none at build time
+// (generateStaticParams returns []), so a page is rendered the first time it is
+// requested and then cached as static HTML, revalidated every 30 days (ISR).
+// Invalid slugs hit notFound() and 404.
 export function generateStaticParams() {
-  return POPULAR_ROUTES.map((r) => ({ route: r.slug }))
+  return [] as { route: string }[]
 }
+
+export const revalidate = 2592000
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { route } = await params
-  const pair = parseRouteSlug(route)
+  const lane = await resolveLane(route)
 
-  if (!pair) {
+  if (!lane) {
     return {
       title: 'Route not found — Parceler',
       robots: { index: false, follow: true },
     }
   }
 
-  const fromName = COUNTRY_BY_CODE.get(pair.from)?.name ?? pair.from
-  const toName = COUNTRY_BY_CODE.get(pair.to)?.name ?? pair.to
+  const fromName = lane.from.name
+  const toName = lane.to.name
 
   return buildPageMetadata({
     title: `Shipping Time from ${fromName} to ${toName}`,
-    description: `How long does it take to ship a parcel from ${fromName} to ${toName}? See typical transit times by express, standard and economy service — based on real geographic distance.`,
-    path: `/tools/transit-time-estimator/${route}`,
+    description: `How long does it take to ship a parcel from ${fromName} to ${toName}? See estimated transit times by express, standard and economy service based on real geographic distance.`,
+    // Canonical uses the resolved names so slug variants (e.g. delhi vs
+    // new-delhi) collapse onto one indexable URL.
+    path: `/tools/transit-time-estimator/${laneCanonicalSlug(lane)}`,
     keywords: [
       `${fromName} to ${toName} shipping time`,
       `how long shipping from ${fromName} to ${toName}`,
@@ -68,16 +75,16 @@ const TIER_ICON = {
 
 export default async function TransitRoutePage({ params }: PageProps) {
   const { route } = await params
-  const pair = parseRouteSlug(route)
-  if (!pair) notFound()
+  const lane = await resolveLane(route)
+  if (!lane) notFound()
 
-  const data = buildRouteData(pair.from, pair.to)
-  if (!data) notFound()
+  const data = buildRouteDataFromPoints(lane.from, lane.to)
 
   const intro = buildRouteIntro(data)
+  const sections = buildRouteSections(data)
   const faq = buildRouteFaq(data)
-  const related = relatedRoutes(pair.from, pair.to)
-  const path = `/tools/transit-time-estimator/${route}`
+  const related = relatedRoutes(lane.from.countryCode, lane.to.countryCode)
+  const path = `/tools/transit-time-estimator/${laneCanonicalSlug(lane)}`
 
   return (
     <main>
@@ -158,8 +165,8 @@ export default async function TransitRoutePage({ params }: PageProps) {
 
         <p className="mt-4 text-sm text-muted">
           {data.laneLabel} · ~{formatDistance(data.distanceKm)} · estimated from
-          country centroids. Customs, holidays and remote areas can add time. Not a
-          quote.
+          straight-line distance. Customs, holidays and remote areas can add time.
+          Not a quote.
         </p>
 
         <p className="mt-8 text-[15px] leading-relaxed text-slate">{intro}</p>
@@ -173,6 +180,19 @@ export default async function TransitRoutePage({ params }: PageProps) {
             <ArrowRightIcon className="h-4 w-4" />
           </Link>
         </div>
+
+        {/* Lane-specific editorial — derived context + reviewed overrides */}
+        <div className="mt-12 flex flex-col gap-8">
+          {sections.map((section) => (
+            <section key={section.heading}>
+              <h2 className="text-xl font-bold text-navy">{section.heading}</h2>
+              <p className="mt-3 text-[15px] leading-relaxed text-slate">
+                {section.body}
+              </p>
+            </section>
+          ))}
+        </div>
+
       </Container>
 
       {/* FAQ */}

@@ -3,33 +3,69 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRightIcon, MapPinIcon } from '@/components/ui/Icons'
-import { COUNTRY_BY_CODE } from '@/features/tools/data/countries'
-import { routeSlug } from '@/features/tools/data/routes'
+import { citySlug } from '@/features/tools/data/routes'
 import { searchPlaces, type PlaceResult } from '@/features/tools/logic/places'
+import {
+  estimateTransitFromPoints,
+  LANE_LABELS,
+  SERVICE_LABELS,
+  type Point,
+  type ServiceTier,
+} from '@/features/tools/logic/transit'
 
 const SEARCH_DEBOUNCE_MS = 350
+const TIERS: ServiceTier[] = ['express', 'standard', 'economy']
+
+function formatKm(km: number): string {
+  if (km < 100) return `${Math.round(km)} km`
+  return `${Math.round(km).toLocaleString('en-US')} km`
+}
+
+function placePoint(p: PlaceResult): Point {
+  return { lat: p.lat, lng: p.lng, source: 'postcode', label: p.label }
+}
 
 export function TransitEstimatorWidget() {
   const [from, setFrom] = useState<PlaceResult | null>(null)
   const [to, setTo] = useState<PlaceResult | null>(null)
 
-  // When both endpoints resolve to known countries, bridge to the static,
-  // indexable country-pair SEO page where the transit estimate is shown.
-  const countryLink = useMemo(() => {
-    const fc = from?.countryCode
-    const tc = to?.countryCode
-    if (!fc || !tc || fc === tc) return null
-    if (!COUNTRY_BY_CODE.has(fc) || !COUNTRY_BY_CODE.has(tc)) return null
+  // Live estimate from the real geocoded coordinates — works for ANY pair of
+  // places (same city, same country, or intercontinental), not just our country
+  // list. Distance is great-circle; the day windows are a distance heuristic.
+  const estimate = useMemo(() => {
+    if (!from || !to) return null
+    const a = placePoint(from)
+    const b = placePoint(to)
+    const tiers = TIERS.map((tier) => {
+      const est = estimateTransitFromPoints(a, b, tier)
+      return {
+        tier,
+        label: SERVICE_LABELS[tier],
+        minDays: est.minDays,
+        maxDays: est.maxDays,
+      }
+    })
+    const base = estimateTransitFromPoints(a, b, 'standard')
     return {
-      href: `/tools/transit-time-estimator/${routeSlug(fc, tc)}`,
-      from: COUNTRY_BY_CODE.get(fc)!.name,
-      to: COUNTRY_BY_CODE.get(tc)!.name,
+      distanceKm: base.distanceKm,
+      laneLabel: LANE_LABELS[base.lane],
+      tiers,
     }
   }, [from, to])
 
-  const buttonLabel = countryLink
-    ? `See the full ${countryLink.from} → ${countryLink.to} shipping guide`
-    : 'See the full shipping guide'
+  // Link to the indexable, on-demand city-to-city guide for this exact pair.
+  // Works for same-country pairs (Mumbai → Delhi) and international ones alike.
+  const guideLink = useMemo(() => {
+    if (!from?.countryCode || !to?.countryCode) return null
+    if (from.lat === to.lat && from.lng === to.lng) return null
+    const fromCity = from.label.split(',')[0].trim()
+    const toCity = to.label.split(',')[0].trim()
+    return {
+      href: `/tools/transit-time-estimator/${citySlug(fromCity, from.countryCode)}-to-${citySlug(toCity, to.countryCode)}`,
+      from: fromCity,
+      to: toCity,
+    }
+  }, [from, to])
 
   return (
     <div>
@@ -38,24 +74,43 @@ export function TransitEstimatorWidget() {
         <PlaceSearch label="Ships to" value={to} onSelect={setTo} />
       </div>
 
-      {countryLink ? (
-        <Link
-          href={countryLink.href}
-          className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-orange px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-orange-dark focus:outline-none focus:ring-2 focus:ring-orange/30"
-        >
-          {buttonLabel}
-          <ArrowRightIcon className="h-4 w-4" />
-        </Link>
+      {estimate ? (
+        <div className="mt-6">
+          <div className="grid gap-3 sm:grid-cols-3">
+            {estimate.tiers.map((t) => (
+              <div
+                key={t.tier}
+                className="flex flex-col rounded-xl bg-white p-4 shadow-sm ring-1 ring-border"
+              >
+                <span className="text-sm font-semibold text-navy">{t.label}</span>
+                <span className="mt-2 whitespace-nowrap text-2xl font-bold leading-none text-navy tabular-nums">
+                  {t.minDays}–{t.maxDays}
+                </span>
+                <span className="mt-1 text-[12px] text-muted">business days</span>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-3 text-[13px] text-muted">
+            {from!.label} → {to!.label} · ~{formatKm(estimate.distanceKm)} ·{' '}
+            {estimate.laneLabel}. Estimated from straight-line distance; customs,
+            holidays and remote areas can add time. Not a quote.
+          </p>
+
+          {guideLink && (
+            <Link
+              href={guideLink.href}
+              className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-orange hover:underline"
+            >
+              See the full {guideLink.from} → {guideLink.to} shipping guide
+              <ArrowRightIcon className="h-4 w-4" />
+            </Link>
+          )}
+        </div>
       ) : (
-        <button
-          type="button"
-          disabled
-          aria-disabled="true"
-          className="mt-6 flex w-full cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-border bg-gray-50 px-5 py-3.5 text-sm font-semibold text-gray-400"
-        >
-          {buttonLabel}
-          <ArrowRightIcon className="h-4 w-4" />
-        </button>
+        <div className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-border bg-gray-50 px-5 py-3.5 text-sm font-medium text-gray-400">
+          Pick an origin and destination to see the estimate
+        </div>
       )}
     </div>
   )

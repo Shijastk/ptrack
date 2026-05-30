@@ -1,16 +1,18 @@
-// Lane registry for the per‑country‑pair transit‑time pages.
+// Lane helpers for the transit‑time pages.
 //
-// Every ordered pair of COUNTRIES (from !== to) is a valid page at
-// /tools/transit-time-estimator/<slug>, e.g. `us-to-in`. Slugs use lowercase ISO
-// country codes joined by `-to-`. Codes are two letters with no dashes, so the
-// `-to-` split is unambiguous.
+// Lane pages are generated ON DEMAND: there is no build‑time registry and no
+// build‑time prerendering. A page at /tools/transit-time-estimator/<slug> is
+// rendered the first time someone visits it and then cached as static HTML
+// (ISR). Invalid slugs 404.
 //
-// The full set is ~195 countries -> ~37,830 lanes. We do NOT prerender all of
-// them at build time; POPULAR_ROUTES is the curated subset that is statically
-// generated up front, and the long tail is rendered on first request and cached
-// (still static HTML). Every valid lane is listed in the sitemap and indexable.
+// A lane has two endpoints joined by `-to-`. Each endpoint is either:
+//   • a 2‑letter ISO country code        — e.g. `us`            (country centroid)
+//   • a `<city>-<cc>` slug               — e.g. `mumbai-in`     (geocoded city)
+// so the same route segment serves country pairs (`us-to-in`), city pairs
+// (`mumbai-in-to-delhi-in`) and mixed pairs (`mumbai-in-to-gb`). Resolution of
+// city endpoints to coordinates happens server‑side in laneResolve.ts.
 
-import { COUNTRIES, COUNTRY_BY_CODE } from '@/features/tools/data/countries'
+import { COUNTRY_BY_CODE } from '@/features/tools/data/countries'
 
 export interface TransitRoute {
   /** Origin ISO country code, e.g. "US". */
@@ -23,80 +25,89 @@ export interface TransitRoute {
 
 const SEP = '-to-'
 
-/** Build the URL slug for a lane, e.g. routeSlug('US', 'IN') -> 'us-to-in'. */
+/** Build a country‑pair slug, e.g. routeSlug('US', 'IN') -> 'us-to-in'. */
 export function routeSlug(from: string, to: string): string {
   return `${from}${SEP}${to}`.toLowerCase()
 }
 
-/**
- * Parse a lane slug back into validated country codes, or null if the slug is
- * malformed, references an unknown country, or has the same origin/destination.
- */
-export function parseRouteSlug(
-  slug: string,
-): { from: string; to: string } | null {
-  const parts = slug.toLowerCase().split(SEP)
-  if (parts.length !== 2) return null
-  const from = parts[0].toUpperCase()
-  const to = parts[1].toUpperCase()
-  if (from === to) return null
-  if (!COUNTRY_BY_CODE.has(from) || !COUNTRY_BY_CODE.has(to)) return null
-  return { from, to }
+/** Lowercase, dash‑separated slug fragment (e.g. "Mumbai" -> "mumbai"). */
+export function slugify(value: string): string {
+  return value
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '')
 }
 
-/** Every ordered country pair (from !== to). ~37,830 lanes. */
-export const ALL_ROUTES: TransitRoute[] = COUNTRIES.flatMap((origin) =>
-  COUNTRIES.filter((dest) => dest.code !== origin.code).map((dest) => ({
-    from: origin.code,
-    to: dest.code,
-    slug: routeSlug(origin.code, dest.code),
-  })),
-)
+/** Build a city endpoint slug, e.g. citySlug('Mumbai', 'IN') -> 'mumbai-in'. */
+export function citySlug(cityName: string, countryCode: string): string {
+  return `${slugify(cityName)}-${countryCode.toLowerCase()}`
+}
 
-// Major shipping nations — the lanes between these are prerendered at build time
-// (others render on demand and cache). Codes are filtered against the live list
-// so a code missing from the dataset is simply skipped.
-const POPULAR_CODES = [
-  'US', 'CN', 'IN', 'GB', 'DE', 'FR', 'IT', 'ES', 'NL', 'SE',
-  'PL', 'CA', 'MX', 'BR', 'AR', 'AU', 'NZ', 'JP', 'KR', 'SG',
-  'TH', 'MY', 'ID', 'VN', 'PH', 'AE', 'SA', 'ZA', 'EG', 'TR',
-  'CH', 'BE', 'AT', 'IE', 'PT', 'NO', 'DK', 'FI', 'GR', 'IL',
-] as const
+export type LaneEndpointSlug =
+  | { kind: 'country'; code: string }
+  | { kind: 'city'; city: string; code: string }
 
-export const POPULAR_COUNTRIES: string[] = POPULAR_CODES.filter((code) =>
-  COUNTRY_BY_CODE.has(code),
-)
+/** Validate a single endpoint slug fragment (no network). */
+function parseEndpoint(fragment: string): LaneEndpointSlug | null {
+  const f = fragment.toLowerCase()
+  if (f.length === 2 && COUNTRY_BY_CODE.has(f.toUpperCase())) {
+    return { kind: 'country', code: f.toUpperCase() }
+  }
+  const m = f.match(/^(.+)-([a-z]{2})$/)
+  if (m && COUNTRY_BY_CODE.has(m[2].toUpperCase())) {
+    return { kind: 'city', city: m[1], code: m[2].toUpperCase() }
+  }
+  return null
+}
 
-/** Ordered pairs among the popular countries — prerendered at build time. */
-export const POPULAR_ROUTES: TransitRoute[] = POPULAR_COUNTRIES.flatMap((from) =>
-  POPULAR_COUNTRIES.filter((to) => to !== from).map((to) => ({
-    from,
-    to,
-    slug: routeSlug(from, to),
-  })),
-)
+/**
+ * Parse a full lane slug into its two endpoints. Tries each `-to-` split
+ * position and returns the first where both sides are valid endpoints, so city
+ * names that happen to contain "to" don't break the split. Null if unparseable.
+ */
+export function parseTransitSlug(
+  slug: string,
+): { from: LaneEndpointSlug; to: LaneEndpointSlug } | null {
+  const lower = slug.toLowerCase()
+  let idx = lower.indexOf(SEP)
+  while (idx !== -1) {
+    const from = parseEndpoint(lower.slice(0, idx))
+    const to = parseEndpoint(lower.slice(idx + SEP.length))
+    if (from && to) return { from, to }
+    idx = lower.indexOf(SEP, idx + 1)
+  }
+  return null
+}
 
 export interface RelatedRouteGroup {
   title: string
   routes: TransitRoute[]
 }
 
+// Major shipping nations — used only to suggest recognisable related lanes for
+// internal linking. These are link suggestions, not a pre‑generated route set;
+// each suggested lane is itself generated on demand when followed.
+const MAJOR_COUNTRIES = [
+  'US', 'CN', 'IN', 'GB', 'DE', 'FR', 'CA', 'AU',
+  'JP', 'BR', 'AE', 'SG', 'NL', 'IT', 'ES', 'MX',
+] as const
+
 /**
  * Internal‑linking suggestions for a lane page: the reverse lane, other
- * destinations from the same origin, and other origins to the same destination.
- * Suggestions are drawn from the popular set so the links are recognisable.
+ * destinations from the same origin, and other origins to the same destination,
+ * drawn from the major‑country set so the links are recognisable.
  */
 export function relatedRoutes(from: string, to: string): RelatedRouteGroup[] {
   const fromName = COUNTRY_BY_CODE.get(from)?.name ?? from
   const toName = COUNTRY_BY_CODE.get(to)?.name ?? to
 
-  const pool = POPULAR_COUNTRIES.filter((c) => c !== from && c !== to)
+  const pool = MAJOR_COUNTRIES.filter(
+    (c) => c !== from && c !== to && COUNTRY_BY_CODE.has(c),
+  )
 
-  const reverse: TransitRoute = {
-    from: to,
-    to: from,
-    slug: routeSlug(to, from),
-  }
+  const reverse: TransitRoute = { from: to, to: from, slug: routeSlug(to, from) }
 
   const sameOrigin = pool
     .slice(0, 6)

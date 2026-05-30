@@ -9,7 +9,6 @@
 // itself is computed locally from the returned coordinates (there is no free API
 // that returns real carrier transit times).
 
-import type { Point } from '@/features/tools/logic/transit'
 
 export interface PlaceResult {
   /** Stable key for React lists. */
@@ -99,9 +98,4 @@ export async function searchPlaces(
   } catch {
     return []
   }
-}
-
-/** Convert a chosen place into the Point shape the transit estimator expects. */
-export function placeToPoint(place: PlaceResult): Point {
-  return { lat: place.lat, lng: place.lng, source: 'postcode', label: place.label }
 }

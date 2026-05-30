@@ -82,8 +82,3 @@ export function detectCarrierFormats(raw: string): FormatMatch[] {
 
   return matches
 }
-
-/** True when the number matches at least one known carrier format. */
-export function isValidFormat(raw: string): boolean {
-  return detectCarrierFormats(raw).length > 0
-}

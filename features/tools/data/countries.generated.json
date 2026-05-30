@@ -56,6 +56,13 @@
     "lng": 45
   },
   {
+    "code": "AW",
+    "name": "Aruba",
+    "region": "Americas",
+    "lat": 12.5,
+    "lng": -69.96666666
+  },
+  {
     "code": "AU",
     "name": "Australia",
     "region": "Oceania",
@@ -287,6 +294,13 @@
     "lng": -80
   },
   {
+    "code": "CW",
+    "name": "Curaçao",
+    "region": "Americas",
+    "lat": 12.116667,
+    "lng": -68.933333
+  },
+  {
     "code": "CY",
     "name": "Cyprus",
     "region": "Europe",
@@ -392,6 +406,13 @@
     "lng": 38
   },
   {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "region": "Europe",
+    "lat": 62,
+    "lng": -7
+  },
+  {
     "code": "FJ",
     "name": "Fiji",
     "region": "Oceania",
@@ -411,6 +432,13 @@
     "region": "Europe",
     "lat": 46,
     "lng": 2
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "region": "Oceania",
+    "lat": -17.6797,
+    "lng": -149.4068
   },
   {
     "code": "GA",
@@ -448,11 +476,25 @@
     "lng": -2
   },
   {
+    "code": "GI",
+    "name": "Gibraltar",
+    "region": "Europe",
+    "lat": 36.13333333,
+    "lng": -5.35
+  },
+  {
     "code": "GR",
     "name": "Greece",
     "region": "Europe",
     "lat": 39,
     "lng": 22
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "region": "Americas",
+    "lat": 72,
+    "lng": -40
   },
   {
     "code": "GD",
@@ -462,11 +504,25 @@
     "lng": -61.66666666
   },
   {
+    "code": "GU",
+    "name": "Guam",
+    "region": "Oceania",
+    "lat": 13.46666666,
+    "lng": 144.78333333
+  },
+  {
     "code": "GT",
     "name": "Guatemala",
     "region": "Americas",
     "lat": 15.5,
     "lng": -90.25
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "region": "Europe",
+    "lat": 49.46666666,
+    "lng": -2.58333333
   },
   {
     "code": "GN",
@@ -502,6 +558,13 @@
     "region": "Americas",
     "lat": 15,
     "lng": -86.5
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong",
+    "region": "Asia",
+    "lat": 22.267,
+    "lng": 114.188
   },
   {
     "code": "HU",
@@ -553,6 +616,13 @@
     "lng": -8
   },
   {
+    "code": "IM",
+    "name": "Isle of Man",
+    "region": "Europe",
+    "lat": 54.25,
+    "lng": -4.5
+  },
+  {
     "code": "IL",
     "name": "Israel",
     "region": "Asia",
@@ -586,6 +656,13 @@
     "region": "Asia",
     "lat": 36,
     "lng": 138
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "region": "Europe",
+    "lat": 49.25,
+    "lng": -2.16666666
   },
   {
     "code": "JO",
@@ -698,6 +775,13 @@
     "region": "Europe",
     "lat": 49.75,
     "lng": 6.16666666
+  },
+  {
+    "code": "MO",
+    "name": "Macau",
+    "region": "Asia",
+    "lat": 22.16666666,
+    "lng": 113.55
   },
   {
     "code": "MG",
@@ -854,6 +938,13 @@
     "lng": 5.75
   },
   {
+    "code": "NC",
+    "name": "New Caledonia",
+    "region": "Oceania",
+    "lat": -21.5,
+    "lng": 165.5
+  },
+  {
     "code": "NZ",
     "name": "New Zealand",
     "region": "Oceania",
@@ -973,6 +1064,13 @@
     "lng": -8
   },
   {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "region": "Americas",
+    "lat": 18.25,
+    "lng": -66.5
+  },
+  {
     "code": "QA",
     "name": "Qatar",
     "region": "Asia",
@@ -985,6 +1083,13 @@
     "region": "Africa",
     "lat": -1,
     "lng": 15
+  },
+  {
+    "code": "RE",
+    "name": "Réunion",
+    "region": "Africa",
+    "lat": -21.15,
+    "lng": 55.5
   },
   {
     "code": "RO",
@@ -1190,6 +1295,13 @@
     "lng": 38
   },
   {
+    "code": "TW",
+    "name": "Taiwan",
+    "region": "Asia",
+    "lat": 23.5,
+    "lng": 121
+  },
+  {
     "code": "TJ",
     "name": "Tajikistan",
     "region": "Asia",
@@ -1300,6 +1412,13 @@
     "region": "Americas",
     "lat": 38,
     "lng": -97
+  },
+  {
+    "code": "VI",
+    "name": "United States Virgin Islands",
+    "region": "Americas",
+    "lat": 18.35,
+    "lng": -64.933333
   },
   {
     "code": "UY",
