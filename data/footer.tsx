@@ -23,7 +23,7 @@ export const footerColumns = [
     links: [
       { href: '/tools/tracking-number-format-detector', label: 'Tracking Number Detector' },
       { href: '/tools/transit-time-estimator', label: 'Transit Estimator' },
-      { href: '/tools/holiday-shipping-deadline-calculator', label: 'Shipping Deadlines' },
+      { href: '/tools/dimensional-weight-calculator', label: 'Dimensional Weight' },
       { href: '/tools', label: 'All tools' },
     ],
   },
