@@ -63,7 +63,7 @@ const USE_CASES = [
 
 export function ShippingCurrencyConverterBody() {
   return (
-    <Container size="md" className="pb-16">
+    <Container size="lg" className="pb-16">
       <section>
         <p className="text-[15px] leading-relaxed text-slate">
           Cross-border shipping means juggling currencies — a quote in EUR, a buyer in USD, a duty in

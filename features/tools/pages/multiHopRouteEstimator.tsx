@@ -62,7 +62,7 @@ const STOPS = [
 
 export function MultiHopRouteEstimatorBody() {
   return (
-    <Container size="md" className="pb-16">
+    <Container size="lg" className="pb-16">
       <section>
         <p className="text-[15px] leading-relaxed text-slate">
           Real shipments rarely travel in a straight line. A parcel from a Chinese factory to a UK buyer

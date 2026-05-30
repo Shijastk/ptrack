@@ -134,7 +134,7 @@ const FORMAT_CARDS = [
 
 export function TrackingNumberFormatDetectorBody() {
   return (
-    <Container size="md" className="pb-16">
+    <Container size="lg" className="pb-16">
       <section>
         <p className="text-[15px] leading-relaxed text-slate">
           A tracking number isn’t random. Every carrier issues numbers in a documented shape so its own

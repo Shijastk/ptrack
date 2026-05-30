@@ -69,7 +69,7 @@ const FACTORS = [
 
 export function TransitTimeEstimatorBody() {
   return (
-    <Container size="md" className="pb-16">
+    <Container size="lg" className="pb-16">
       <section>
         <p className="text-[15px] leading-relaxed text-slate">
           Three variables decide how long a parcel takes: origin, destination, and service level. This

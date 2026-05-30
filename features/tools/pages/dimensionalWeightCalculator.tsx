@@ -46,7 +46,7 @@ const SAVINGS = [
 
 export function DimensionalWeightCalculatorBody() {
   return (
-    <Container size="md" className="pb-16">
+    <Container size="lg" className="pb-16">
       <section>
         <p className="text-[15px] leading-relaxed text-slate">
           Carriers don’t just charge by weight — they charge by whichever is greater, the actual weight

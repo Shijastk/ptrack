@@ -34,7 +34,7 @@ export function ToolPageShell({ tool, Body }: ToolPageShellProps) {
         className="pb-10 pt-12"
       />
 
-      <Container size="md" className="pb-8">
+      <Container size="lg" className="pb-8">
         <Card variant="default" padding="lg" className="shadow-sm">
           <ToolWidget slug={tool.slug} />
         </Card>
