@@ -1,12 +1,22 @@
 import type { MetadataRoute } from 'next'
 import { buildSitemapEntry } from '@/lib/seo/sitemap'
 import { CARRIER_CONTENT_SLUGS } from '@/features/carriers/data/carrierContent'
+import { CARRIER_SITEMAP_BATCHES } from '@/features/carriers/data/carrierContent/sitemapReleases'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
 
-  // Only carriers with reviewed, indexable content are listed.
-  return Array.from(CARRIER_CONTENT_SLUGS).map((slug) =>
+  // Carriers are drip-fed into the sitemap in batches (see sitemapReleases.ts)
+  // so search engines aren't hit with all the URLs at once. We still guard
+  // against listing a carrier that has no reviewed, indexable content, and
+  // de-duplicate in case a slug appears in more than one batch.
+  const released = new Set(
+    CARRIER_SITEMAP_BATCHES.flat().filter((slug) =>
+      CARRIER_CONTENT_SLUGS.has(slug),
+    ),
+  )
+
+  return Array.from(released).map((slug) =>
     buildSitemapEntry(`/carriers/${slug}`, {
       lastModified: now,
       changeFrequency: 'monthly',
