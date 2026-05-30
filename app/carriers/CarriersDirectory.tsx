@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useMemo, useRef, useState } from 'react'
-import { CARRIER_DIRECTORY } from '@/features/carriers/data/carrierSource'
+import { VISIBLE_CARRIERS } from '@/features/carriers/data/carrierSource'
 import { DirectoryHero } from '@/components/sections/carriers/DirectoryHero'
 import { CarrierCard } from '@/components/sections/carriers/CarrierCard'
 import { DirectoryPagination } from '@/components/sections/carriers/DirectoryPagination'
@@ -31,7 +31,7 @@ export function CarriersDirectory() {
   }, [])
 
   const filtered = useMemo(() => {
-    let list = [...CARRIER_DIRECTORY]
+    let list = [...VISIBLE_CARRIERS]
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase()
       list = list.filter(

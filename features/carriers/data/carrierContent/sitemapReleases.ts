@@ -17,8 +17,8 @@ export const CARRIER_SITEMAP_BATCHES: readonly (readonly string[])[] = [
     'ups',
     'usps',
     'aramex',
-    // 'sf-express',
-    // 'royal-mail',
+    'sf-express',
+    'royal-mail',
     // 'australia-post',
     // 'canada-post',
     // 'india-post',
@@ -80,3 +80,10 @@ export const CARRIER_SITEMAP_BATCHES: readonly (readonly string[])[] = [
   //   'yto',
   // ],
 ]
+
+// Flattened set of every slug currently released to the sitemap, derived from
+// CARRIER_SITEMAP_BATCHES. Used to filter which carriers are visible in the UI
+// directory (see carrierSource.ts → VISIBLE_CARRIERS).
+export const RELEASED_CARRIER_SLUGS: ReadonlySet<string> = new Set(
+  CARRIER_SITEMAP_BATCHES.flat(),
+)

@@ -2,6 +2,7 @@
 // Merges the 9,200-row carriers.json (17track) with the 114 curated overlay entries.
 
 import carriersJson from '@/carriers.json'
+import { RELEASED_CARRIER_SLUGS } from './carrierContent/sitemapReleases'
 
 export type CarrierCategory = 'express' | 'postal' | 'regional'
 
@@ -450,3 +451,13 @@ export const CARRIER_BY_SLUG = new Map(
 export const POPULAR_SLUGS: string[] = CARRIER_DIRECTORY
   .filter((c) => c.popular)
   .map((c) => c.id)
+
+/**
+ * Carriers surfaced in the UI directory. We only show carriers that have been
+ * released to the sitemap (see sitemapReleases.ts) so we don't expose pages
+ * that aren't yet advertised for indexing. Reveal more by extending the
+ * sitemap batches.
+ */
+export const VISIBLE_CARRIERS: DirectoryCarrier[] = CARRIER_DIRECTORY.filter(
+  (c) => RELEASED_CARRIER_SLUGS.has(c.id),
+)

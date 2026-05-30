@@ -1,5 +1,5 @@
 import { CarriersDirectory } from './CarriersDirectory'
-import { CARRIER_DIRECTORY } from '@/features/carriers/data/carrierSource'
+import { VISIBLE_CARRIERS } from '@/features/carriers/data/carrierSource'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { buildPageMetadata } from '@/lib/seo/metadata'
 import { breadcrumbLd, collectionPageLd } from '@/lib/seo/jsonLd'
@@ -21,7 +21,7 @@ export default function CarriersPage() {
           name: 'All Supported Carriers',
           description: DESCRIPTION,
           path: '/carriers',
-          count: CARRIER_DIRECTORY.length,
+          count: VISIBLE_CARRIERS.length,
         })}
       />
       <JsonLd

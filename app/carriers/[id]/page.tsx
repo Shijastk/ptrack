@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 import {
   CARRIER_BY_SLUG,
-  CARRIER_DIRECTORY,
+  VISIBLE_CARRIERS,
 } from '@/features/carriers/data/carrierSource'
 import {
   CARRIER_CONTENT_SLUGS,
@@ -78,7 +78,9 @@ export default async function CarrierDetailPage({ params }: PageProps) {
       }))
     : buildFAQ(carrier)
 
-  const related = CARRIER_DIRECTORY
+  // Only link out to carriers that are released to the sitemap, so we don't
+  // create crawl paths to pages that aren't yet advertised for indexing.
+  const related = VISIBLE_CARRIERS
     .filter((c) => c.category === carrier.category && c.id !== carrier.id)
     .sort((a, b) => (b.popular ? 1 : 0) - (a.popular ? 1 : 0))
     .slice(0, 6)
