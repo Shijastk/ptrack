@@ -4,7 +4,7 @@ import {
   getInitials,
   isLightColor,
   type DirectoryCarrier,
-} from '@/features/carriers/data/carrierSource'
+} from '@/features/carriers/data/carrierDirectory'
 
 export function CarrierCard({ carrier }: { carrier: DirectoryCarrier }) {
   const light = carrier.color ? isLightColor(carrier.color) : true

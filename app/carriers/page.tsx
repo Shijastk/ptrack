@@ -30,7 +30,7 @@ export default function CarriersPage() {
           { name: 'Carriers', path: '/carriers' },
         ])}
       />
-      <CarriersDirectory />
+      <CarriersDirectory carriers={VISIBLE_CARRIERS} />
     </>
   )
 }

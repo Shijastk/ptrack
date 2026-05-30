@@ -9,7 +9,7 @@ import {
   isLightColor,
   type CarrierCategory,
   type DirectoryCarrier,
-} from '@/features/carriers/data/carrierSource'
+} from '@/features/carriers/data/carrierDirectory'
 
 /** Parceler's house orange — the accent fallback. Mirrors --color-orange. */
 export const BRAND_ORANGE = '#F97316'

@@ -3,24 +3,25 @@
 
 import carriersJson from '@/carriers.json'
 import { RELEASED_CARRIER_SLUGS } from './carrierContent/sitemapReleases'
+import {
+  CATEGORY_LABELS,
+  getInitials,
+  isLightColor,
+  REGIONS,
+  type CarrierCategory,
+  type DirectoryCarrier,
+} from './carrierDirectory'
 
-export type CarrierCategory = 'express' | 'postal' | 'regional'
-
-export interface DirectoryCarrier {
-  id: string
-  name: string
-  country: string
-  region: string
-  category: CarrierCategory
-  popular: boolean
-  domain?: string
-  color?: string
-  accent?: string
-  description?: string
-  logoUrl?: string
-  website?: string
-  tel?: string
-  numericId?: string
+// Re-export the client-safe symbols so existing server-side importers of this
+// module keep working. Client components must import these from carrierDirectory
+// directly so they don't pull the 2 MB carriers.json into the browser bundle.
+export {
+  CATEGORY_LABELS,
+  getInitials,
+  isLightColor,
+  REGIONS,
+  type CarrierCategory,
+  type DirectoryCarrier,
 }
 
 export const CURATED_OVERLAY: DirectoryCarrier[] = [
@@ -119,40 +120,6 @@ export const CURATED_OVERLAY: DirectoryCarrier[] = [
   { id: 'fastway', name: 'Aramex (Fastway)', domain: 'fastway.com.au', country: 'Australia', region: 'Oceania', category: 'regional', popular: false, color: '#006633', accent: '#fff', description: 'Australian franchise-based courier service, now part of Aramex.' },
   { id: 'courierpost', name: 'CourierPost', domain: 'courierpost.co.nz', country: 'New Zealand', region: 'Oceania', category: 'regional', popular: false, color: '#E31837', accent: '#003DA5', description: "New Zealand's premier business courier for next-day parcel delivery." },
 ]
-
-export const REGIONS: string[] = [
-  'North America',
-  'Europe',
-  'Asia',
-  'Middle East & Africa',
-  'South America',
-  'Oceania',
-]
-
-export const CATEGORY_LABELS: Record<CarrierCategory, string> = {
-  express: 'Express Couriers',
-  postal: 'Postal Services',
-  regional: 'Regional Carriers',
-}
-
-export function getInitials(name: string): string {
-  const clean = name.replace(/\(.*?\)/g, '').trim()
-  if (clean.length <= 4 && !clean.includes(' ')) return clean
-  const words = clean.split(/\s+/)
-  if (words.length === 1) return clean.slice(0, 2).toUpperCase()
-  return (words[0][0] + words[1][0]).toUpperCase()
-}
-
-export function isLightColor(hex: string): boolean {
-  const h = String(hex).replace('#', '')
-  const x = h.length === 3 ? h.replace(/./g, (c) => c + c) : h.padEnd(6, '0')
-  const n = parseInt(x.slice(0, 6), 16)
-  if (isNaN(n)) return true
-  const r = (n >> 16) & 255
-  const g = (n >> 8) & 255
-  const b = n & 255
-  return r * 299 + g * 587 + b * 114 > 148000
-}
 
 interface RawCarrier {
   id: string
@@ -447,10 +414,6 @@ export const CARRIER_DIRECTORY: DirectoryCarrier[] = [
 export const CARRIER_BY_SLUG = new Map(
   CARRIER_DIRECTORY.map((c) => [c.id, c]),
 )
-
-export const POPULAR_SLUGS: string[] = CARRIER_DIRECTORY
-  .filter((c) => c.popular)
-  .map((c) => c.id)
 
 /**
  * Carriers surfaced in the UI directory. We only show carriers that have been

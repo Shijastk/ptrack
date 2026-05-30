@@ -37,8 +37,14 @@ interface PageProps {
   params: Promise<{ id: string }>
 }
 
+// Only carriers with reviewed, indexable content get a real page. Every other
+// directory slug (~3,100 of them) 404s instead of rendering a thin, near-
+// duplicate noindex page — no crawl-budget waste and no noindex/self-canonical
+// mixed signal. Released carriers are always a subset of the content set, so
+// nothing that is actually linked or in the sitemap is affected.
+export const dynamicParams = false
+
 export function generateStaticParams() {
-  // Pre-render the carriers that have reviewed, indexable unique content.
   return Array.from(CARRIER_CONTENT_SLUGS).map((id) => ({ id }))
 }
 
@@ -51,7 +57,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${carrier.name} Tracking — Parceler`,
+    // Bare title — the root layout's `%s · Parceler` template adds the brand,
+    // matching the separator used across tools/transit pages.
+    title: `${carrier.name} Tracking`,
     description: carrier.description
       ? `Track your ${carrier.name} parcel in real time. ${carrier.description}`
       : `Track your ${carrier.name} parcel in real time with Parceler.`,

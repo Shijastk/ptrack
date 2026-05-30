@@ -2,7 +2,7 @@ import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
 import { Select } from '@/components/ui/Select'
 import { PageHero } from '@/components/ui/PageHero'
-import { REGIONS } from '@/features/carriers/data/carrierSource'
+import { REGIONS } from '@/features/carriers/data/carrierDirectory'
 import { CloseIcon, SearchIcon, StarIcon } from '@/components/ui/Icons'
 
 interface DirectoryHeroProps {

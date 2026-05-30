@@ -5,7 +5,7 @@ import {
   getInitials,
   isLightColor,
   type DirectoryCarrier,
-} from '@/features/carriers/data/carrierSource'
+} from '@/features/carriers/data/carrierDirectory'
 
 export function RelatedCarriers({
   carrier,

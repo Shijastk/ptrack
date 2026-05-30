@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { buildSitemapEntry } from '@/lib/seo/sitemap'
+import { buildSitemapEntry, sitemapWithLimitGuard } from '@/lib/seo/sitemap'
 import { CARRIER_CONTENT_SLUGS } from '@/features/carriers/data/carrierContent'
 import { CARRIER_SITEMAP_BATCHES } from '@/features/carriers/data/carrierContent/sitemapReleases'
 
@@ -16,11 +16,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
   )
 
-  return Array.from(released).map((slug) =>
-    buildSitemapEntry(`/carriers/${slug}`, {
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    }),
+  return sitemapWithLimitGuard(
+    'carriers',
+    Array.from(released).map((slug) =>
+      buildSitemapEntry(`/carriers/${slug}`, {
+        lastModified: now,
+        changeFrequency: 'monthly',
+        priority: 0.7,
+      }),
+    ),
   )
 }

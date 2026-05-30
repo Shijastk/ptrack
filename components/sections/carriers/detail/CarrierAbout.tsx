@@ -1,7 +1,7 @@
 import {
   CATEGORY_LABELS,
   type DirectoryCarrier,
-} from '@/features/carriers/data/carrierSource'
+} from '@/features/carriers/data/carrierDirectory'
 import type { CarrierContent } from '@/features/carriers/data/carrierContent'
 import { LinkIcon } from '@/components/ui/Icons'
 

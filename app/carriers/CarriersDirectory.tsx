@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useMemo, useRef, useState } from 'react'
-import { VISIBLE_CARRIERS } from '@/features/carriers/data/carrierSource'
+import type { DirectoryCarrier } from '@/features/carriers/data/carrierDirectory'
 import { DirectoryHero } from '@/components/sections/carriers/DirectoryHero'
 import { CarrierCard } from '@/components/sections/carriers/CarrierCard'
 import { DirectoryPagination } from '@/components/sections/carriers/DirectoryPagination'
@@ -10,7 +10,11 @@ import { DirectoryCTA } from '@/components/sections/carriers/DirectoryCTA'
 
 const PER_PAGE = 20
 
-export function CarriersDirectory() {
+export function CarriersDirectory({
+  carriers,
+}: {
+  carriers: DirectoryCarrier[]
+}) {
   const [searchQuery, setSearchQueryState] = useState('')
   const [region, setRegionState] = useState('')
   const [category, setCategoryState] = useState('')
@@ -31,7 +35,7 @@ export function CarriersDirectory() {
   }, [])
 
   const filtered = useMemo(() => {
-    let list = [...VISIBLE_CARRIERS]
+    let list = [...carriers]
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase()
       list = list.filter(
@@ -48,7 +52,7 @@ export function CarriersDirectory() {
         (b.popular ? 1 : 0) - (a.popular ? 1 : 0) || a.name.localeCompare(b.name),
     )
     return list
-  }, [searchQuery, region, category])
+  }, [carriers, searchQuery, region, category])
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PER_PAGE))
   const paged = filtered.slice((page - 1) * PER_PAGE, page * PER_PAGE)

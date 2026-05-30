@@ -3,7 +3,7 @@ import {
   getInitials,
   isLightColor,
   type DirectoryCarrier,
-} from '@/features/carriers/data/carrierSource'
+} from '@/features/carriers/data/carrierDirectory'
 import type { CarrierContent } from '@/features/carriers/data/carrierContent'
 import { getCategoryProfile } from '@/features/carriers/utils/carrierTheme'
 import { GlobeIcon, LinkIcon, MapPinIcon } from '@/components/ui/Icons'
