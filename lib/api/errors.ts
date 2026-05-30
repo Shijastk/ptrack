@@ -35,8 +35,3 @@ export class ApiError extends Error {
 
 export const isApiError = (err: unknown): err is ApiError =>
   err instanceof ApiError
-
-export const isApiErrorCode = (
-  err: unknown,
-  code: ApiErrorCode,
-): err is ApiError => isApiError(err) && err.code === code
