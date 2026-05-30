@@ -7,6 +7,9 @@ export async function GET() {
     { url: absoluteSiteUrl('/pages/sitemap.xml'), lastModified: now },
     { url: absoluteSiteUrl('/carriers/sitemap.xml'), lastModified: now },
     { url: absoluteSiteUrl('/tools/sitemap.xml'), lastModified: now },
+    // Curated seed of transit lanes (country pairs + marquee city corridors).
+    // The on-demand long tail is discovered via internal links + the generated
+    // tier; see features/tools/data/transitSeedLanes.ts.
     {
       url: absoluteSiteUrl('/tools/transit-time-estimator/sitemap.xml'),
       lastModified: now,

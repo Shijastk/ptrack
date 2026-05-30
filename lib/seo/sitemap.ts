@@ -22,6 +22,32 @@ export function buildSitemapEntry(
   }
 }
 
+// A single sitemap file may hold at most 50,000 URLs (sitemaps.org). We're well
+// under that today (curated lanes + content carriers), so we don't paginate yet
+// — but guard the build so we split (via Next's generateSitemaps) BEFORE we ever
+// silently truncate. `label` identifies which sitemap tripped the guard.
+const SITEMAP_MAX_URLS = 50_000
+const SITEMAP_WARN_AT = 45_000
+
+export function sitemapWithLimitGuard(
+  label: string,
+  entries: MetadataRoute.Sitemap,
+): MetadataRoute.Sitemap {
+  if (entries.length > SITEMAP_MAX_URLS) {
+    throw new Error(
+      `Sitemap "${label}" has ${entries.length} URLs, over the ${SITEMAP_MAX_URLS} ` +
+        `per-file limit. Paginate it with generateSitemaps before deploying.`,
+    )
+  }
+  if (entries.length >= SITEMAP_WARN_AT) {
+    console.warn(
+      `[sitemap] "${label}" is at ${entries.length}/${SITEMAP_MAX_URLS} URLs — ` +
+        `plan generateSitemaps pagination soon.`,
+    )
+  }
+  return entries
+}
+
 function escapeXml(value: string): string {
   return value
     .replaceAll('&', '&amp;')
