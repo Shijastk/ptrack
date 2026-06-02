@@ -9,7 +9,11 @@ export async function proxy(request: NextRequest) {
 
   // /blogs (root) is rendered by the Next listing page.
   // /blogs/* (individual posts and WP assets) is proxied to WordPress.
-  if (pathname.startsWith('/blogs/')) {
+  // /blogs/sitemap.xml is the exception: it's served by the Next route
+  // (app/blogs/sitemap.ts) so it lists single-host parceler.com/blogs URLs.
+  // Proxying it would return WordPress's own sitemap (blog.parceler.com URLs),
+  // exposing the same posts on two hosts — duplicate content with no canonical.
+  if (pathname.startsWith('/blogs/') && pathname !== '/blogs/sitemap.xml') {
     return proxyWordPress(request)
   }
 
