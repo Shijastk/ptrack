@@ -12,6 +12,7 @@ export const websiteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE_NAME,
+  alternateName: 'parceler.com',
   url: SITE_URL,
   description: SITE_DESCRIPTION,
 }
