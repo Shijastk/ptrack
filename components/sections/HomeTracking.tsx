@@ -53,10 +53,33 @@ export const HomeTracking = () => {
     [trackingNumber],
   )
 
+  // Submit directly, bypassing the picker. Used when the carrier is already
+  // known (a confident single-format match). Explicit args avoid relying on
+  // the async state setters that run alongside the submit.
+  const startTracking = async (value: string, carrier: Carrier) => {
+    setTrackingNumber(value)
+    setSelectedCarrier(carrier)
+    setSearchQuery('')
+    setError(null)
+    const result = await submit({ trackingNumber: value, carrierSlug: carrier.id })
+    if (result.ok) {
+      setIsNavigating(true)
+      return
+    }
+    // Fall back to the picker so the user can adjust the carrier and retry.
+    setIsModalOpen(true)
+    setError(result.message)
+  }
+
   const openModal = (value: string) => {
     const detected = detectCarriersFromTracking(value)
+    // Exactly one matching carrier format → confident enough to skip the picker.
+    if (detected.length === 1) {
+      void startTracking(value, detected[0])
+      return
+    }
     setTrackingNumber(value)
-    setSelectedCarrier(detected.length === 1 ? detected[0] : null)
+    setSelectedCarrier(null)
     setSearchQuery('')
     setError(null)
     setIsModalOpen(true)
@@ -65,12 +88,12 @@ export const HomeTracking = () => {
   const closeModal = () => setIsModalOpen(false)
 
   const handleTrack = async () => {
-    if (!selectedCarrier) return
     setError(null)
     setIsModalOpen(false)
+    // carrierSlug may be undefined — the backend auto-detects when omitted.
     const result = await submit({
       trackingNumber,
-      carrierSlug: selectedCarrier.id,
+      carrierSlug: selectedCarrier?.id,
     })
     if (result.ok) {
       setIsNavigating(true)
@@ -94,6 +117,7 @@ export const HomeTracking = () => {
         onSearchChange={setSearchQuery}
         filteredCarriers={filteredCarriers}
         detectedCarriers={detectedCarriers}
+        allowAutoDetect
         onTrack={handleTrack}
         isTracking={isSubmitting || isNavigating}
       />

@@ -24,6 +24,12 @@ interface CarrierModalProps {
   filteredCarriers: Carrier[]
   /** Carriers auto-detected from the tracking-number format. */
   detectedCarriers?: Carrier[]
+  /**
+   * Allow submitting without a selected carrier — the backend then auto-detects
+   * it. Off by default so flows that require a carrier (e.g. changing the
+   * carrier on an existing parcel) keep the selection mandatory.
+   */
+  allowAutoDetect?: boolean
   onTrack: () => void
   isTracking?: boolean
   trackLabel?: string
@@ -39,6 +45,7 @@ export const CarrierModal = ({
   onSearchChange,
   filteredCarriers,
   detectedCarriers = [],
+  allowAutoDetect = false,
   onTrack,
   isTracking = false,
   trackLabel = 'Track Now',
@@ -458,7 +465,11 @@ export const CarrierModal = ({
                 </span>
               </div>
             ) : (
-              <span className="text-muted">Choose a carrier to continue</span>
+              <span className="text-muted">
+                {allowAutoDetect
+                  ? "No carrier? We'll detect it automatically."
+                  : 'Choose a carrier to continue'}
+              </span>
             )}
           </div>
 
@@ -473,13 +484,17 @@ export const CarrierModal = ({
             </Button>
             <Button
               onClick={onTrack}
-              disabled={!selectedCarrier}
+              disabled={!allowAutoDetect && !selectedCarrier}
               loading={isTracking}
             >
               {!isTracking && (
                 <SearchIcon width={15} height={15} strokeWidth="2.5" />
               )}
-              {isTracking ? 'Tracking…' : trackLabel}
+              {isTracking
+                ? 'Tracking…'
+                : selectedCarrier || !allowAutoDetect
+                  ? trackLabel
+                  : 'Track anyway'}
             </Button>
           </div>
         </div>

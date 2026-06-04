@@ -1,10 +1,11 @@
 'use client'
 
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Input } from '@/components/ui/Input'
 import { Button } from '@/components/ui/Button'
-import { SearchIcon } from '@/components/ui/Icons'
+import { SearchIcon, LightningIcon } from '@/components/ui/Icons'
 import { BrandLogo } from '@/components/ui/BrandLogo'
+import { detectCarriersFromTracking } from '@/features/carriers/utils/detectCarriers'
 
 interface HeroProps {
   onTrackClick: (trackingNumber: string) => void
@@ -22,6 +23,14 @@ const TRUSTED_CARRIERS = [
 export const Hero = ({ onTrackClick }: HeroProps) => {
   const [trackingNumber, setTrackingNumber] = useState('')
   const hasInput = trackingNumber.trim().length > 0
+
+  // When the typed number matches exactly one carrier's format we surface it
+  // inline, so the user sees the carrier we'll use before pressing Track (and
+  // the home flow can then skip the carrier picker entirely).
+  const detectedCarrier = useMemo(() => {
+    const matches = detectCarriersFromTracking(trackingNumber)
+    return matches.length === 1 ? matches[0] : null
+  }, [trackingNumber])
 
   const handleTrack = () => {
     if (hasInput) onTrackClick(trackingNumber)
@@ -88,26 +97,43 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
               Track
             </Button>
           </div>
+
+          {detectedCarrier && (
+            <div
+              className="mt-2.5 flex items-center justify-center gap-1.5 text-[12.5px] text-muted"
+              aria-live="polite"
+            >
+              <LightningIcon width={13} height={13} className="text-orange" />
+              <span>
+                Detected carrier:{' '}
+                <strong className="font-semibold text-navy">
+                  {detectedCarrier.name}
+                </strong>
+              </span>
+            </div>
+          )}
         </form>
 
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
-          <span className="mr-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+        <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-3 sm:gap-y-2">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted sm:mr-1">
             Works with
           </span>
-          {TRUSTED_CARRIERS.map((carrier) => (
-            <div
-              key={carrier.name}
-              className="relative h-9 w-9"
-            >
-              <BrandLogo
-                domain={carrier.domain}
-                name={carrier.name}
-                size={96}
-                className="h-full w-full object-contain object-center"
-              />
-            </div>
-          ))}
-          <span className="ml-1 text-[13px] text-muted">+ 3,194 more</span>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
+            {TRUSTED_CARRIERS.map((carrier) => (
+              <div
+                key={carrier.name}
+                className="relative h-9 w-9 shrink-0"
+              >
+                <BrandLogo
+                  domain={carrier.domain}
+                  name={carrier.name}
+                  size={96}
+                  className="h-full w-full object-contain object-center"
+                />
+              </div>
+            ))}
+            <span className="ml-1 text-[13px] text-muted">+ 3,194 more</span>
+          </div>
         </div>
       </div>
     </section>
