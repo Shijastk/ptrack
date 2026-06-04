@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { buildSitemapEntry, sitemapWithLimitGuard } from '@/lib/seo/sitemap'
 import { CARRIER_CONTENT_SLUGS } from '@/features/carriers/data/carrierContent'
 import { CARRIER_SITEMAP_BATCHES } from '@/features/carriers/data/carrierContent/sitemapReleases'
+import { CARRIER_FORMAT_SLUGS } from '@/features/tools/data/carrierFormatLookup'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
@@ -16,14 +17,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
   )
 
-  return sitemapWithLimitGuard(
-    'carriers',
-    Array.from(released).map((slug) =>
+  const entries: MetadataRoute.Sitemap = []
+
+  for (const slug of released) {
+    entries.push(
       buildSitemapEntry(`/carriers/${slug}`, {
         lastModified: now,
         changeFrequency: 'monthly',
         priority: 0.7,
       }),
-    ),
-  )
+    )
+
+    // Released carriers with a documented tracking-number format also get a
+    // /tracking-number-format page (see app/carriers/[id]/tracking-number-format).
+    if (CARRIER_FORMAT_SLUGS.has(slug)) {
+      entries.push(
+        buildSitemapEntry(`/carriers/${slug}/tracking-number-format`, {
+          lastModified: now,
+          changeFrequency: 'monthly',
+          priority: 0.6,
+        }),
+      )
+    }
+  }
+
+  return sitemapWithLimitGuard('carriers', entries)
 }
