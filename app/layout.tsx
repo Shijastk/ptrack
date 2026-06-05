@@ -57,6 +57,7 @@ export default function RootLayout({
           <main id="main" className="flex-1">
             {children}
           </main>
+          <FAQ />
           <Footer />
           <PendingImportModal />
         </QueryProvider>

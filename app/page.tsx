@@ -7,7 +7,6 @@ import { CarrierTracking } from '@/components/sections/CarrierTracking'
 import { OrderTracking } from '@/components/sections/OrderTracking'
 import { AppDownload } from '@/components/sections/AppDownload'
 import { FromBlog } from '@/components/sections/FromBlog'
-import { FAQ } from '@/components/sections/FAQ'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { buildPageMetadata } from '@/lib/seo/metadata'
 import { webPageLd } from '@/lib/seo/jsonLd'
@@ -42,7 +41,6 @@ export default function Home() {
       <OrderTracking />
       <AppDownload />
       <FromBlog />
-      <FAQ />
     </>
   )
 }
