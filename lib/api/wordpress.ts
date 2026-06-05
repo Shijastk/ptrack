@@ -118,12 +118,73 @@ export function wpPostHref(post: WpPost): string {
   try {
     const u = new URL(post.link)
     if (u.hostname === WP_HOST) {
-      return `/blogs${u.pathname}${u.search}`
+      // Drop the trailing slash so links, sitemap and the page's canonical all
+      // agree on one URL form (the site runs with skipTrailingSlashRedirect).
+      const path = u.pathname.replace(/\/+$/, '')
+      return `/blogs${path}${u.search}`
     }
   } catch {
     // fall through
   }
   return `/blogs/${post.slug}`
+}
+
+/**
+ * The catch-all route segments for a post under /blogs, derived from its
+ * WordPress permalink. With date-based permalinks this is
+ * ['2026','05','08','hello-world']; falls back to just the slug.
+ */
+export function wpPostSlugSegments(post: WpPost): string[] {
+  try {
+    const u = new URL(post.link)
+    if (u.hostname === WP_HOST) {
+      const segments = u.pathname.split('/').filter(Boolean)
+      if (segments.length > 0) return segments
+    }
+  } catch {
+    // fall through
+  }
+  return [post.slug]
+}
+
+/** Fetch a single post by its WordPress slug (the last permalink segment). */
+export async function getWpPostBySlug(
+  slug: string,
+  opts: FetchOpts = {},
+): Promise<WpPost | null> {
+  if (!slug) return null
+  const url = new URL(`${WP_API_BASE}/posts`)
+  url.searchParams.set('slug', slug)
+  url.searchParams.set('_embed', 'true')
+
+  const res = await fetch(url.toString(), {
+    headers: { Accept: 'application/json' },
+    next: {
+      revalidate: opts.revalidate ?? DEFAULT_REVALIDATE,
+      tags: opts.tags ?? ['blogs', `blogs:post:${slug}`],
+    },
+  })
+
+  if (res.status === 404 || res.status === 400) return null
+  if (!res.ok) {
+    throw new Error(
+      `WordPress post fetch failed: ${res.status} ${res.statusText}`,
+    )
+  }
+
+  const posts = (await res.json()) as WpPost[]
+  return posts[0] ?? null
+}
+
+/**
+ * Rewrite absolute blog.parceler.com *page* links inside rendered WordPress
+ * HTML to their on-site /blogs/... equivalent, so readers stay on parceler.com.
+ * Asset paths (/wp-content, /wp-includes, /wp-admin) are deliberately left
+ * pointing at the WordPress origin so images and files keep loading.
+ */
+export function rewriteWpContentLinks(html: string): string {
+  const host = WP_HOST.replace(/\./g, '\\.')
+  return html.replace(new RegExp(`https?://${host}/(?!wp-)`, 'g'), '/blogs/')
 }
 
 export function wpFeaturedImage(
