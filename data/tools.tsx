@@ -5,6 +5,7 @@ import {
   BoxIcon,
   MapPinIcon,
   CreditCardIcon,
+  ShoppingCartIcon,
 } from '@/components/ui/Icons'
 
 export type ToolCategory =
@@ -109,6 +110,24 @@ export const TOOLS: ToolDef[] = [
     ],
     category: 'converter',
     icon: <CreditCardIcon className={ICON_CLASS} strokeWidth={2} />,
+  },
+  {
+    slug: 'customs-duty-calculator',
+    name: 'Customs Duty Calculator',
+    tagline:
+      'Estimate import duty, VAT/GST and the total landed cost before you buy from abroad.',
+    description:
+      'Estimate the import duty, VAT or GST, and total landed cost of an international order by destination country and product category — so there are no surprise customs charges at delivery.',
+    keywords: [
+      'customs duty calculator',
+      'import tax calculator',
+      'import duty calculator',
+      'landed cost calculator',
+      'how much customs will i pay',
+      'vat and duty on imports',
+    ],
+    category: 'calculator',
+    icon: <ShoppingCartIcon className={ICON_CLASS} strokeWidth={2} />,
   },
 ]
 

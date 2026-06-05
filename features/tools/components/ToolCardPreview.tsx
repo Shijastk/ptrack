@@ -281,6 +281,49 @@ export function CurrencyConverterPreview() {
 }
 
 /* -------------------------------------------------------------------------- */
+/*  7 — Customs Duty Calculator                                               */
+/* -------------------------------------------------------------------------- */
+
+export function CustomsDutyPreview() {
+  return (
+    <PreviewFrame bg="bg-[#EFF6F1]">
+      <div className="w-full max-w-[240px]">
+        <div className="rounded-lg border border-border bg-white px-3 py-2.5 shadow-xs">
+          <div className="flex items-center justify-between">
+            <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-gray-500">
+              Import estimate
+            </span>
+            <span className="rounded bg-navy px-1.5 py-0.5 text-[10px] font-bold text-white">
+              UK
+            </span>
+          </div>
+
+          <div className="mt-2 space-y-1 text-[10.5px]">
+            <div className="flex items-center justify-between text-gray-500">
+              <span>Item value</span>
+              <span className="font-mono text-navy">$250.00</span>
+            </div>
+            <div className="flex items-center justify-between text-gray-500">
+              <span>Duty · 12%</span>
+              <span className="font-mono text-orange">$32.40</span>
+            </div>
+            <div className="flex items-center justify-between text-gray-500">
+              <span>VAT · 20%</span>
+              <span className="font-mono text-orange">$60.48</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-1.5 flex items-center justify-between rounded-md bg-orange px-3 py-2 text-[11px] font-bold text-white shadow-xs">
+          <span>Landed cost</span>
+          <span className="font-mono">$362.88</span>
+        </div>
+      </div>
+    </PreviewFrame>
+  )
+}
+
+/* -------------------------------------------------------------------------- */
 
 export const TOOL_PREVIEWS: Record<string, () => ReactNode> = {
   'tracking-number-format-detector': FormatDetectorPreview,
@@ -288,4 +331,5 @@ export const TOOL_PREVIEWS: Record<string, () => ReactNode> = {
   'multi-hop-route-estimator': MultiHopRoutePreview,
   'dimensional-weight-calculator': DimensionalWeightPreview,
   'shipping-currency-converter': CurrencyConverterPreview,
+  'customs-duty-calculator': CustomsDutyPreview,
 }

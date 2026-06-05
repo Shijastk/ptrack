@@ -19,6 +19,10 @@ import {
   ShippingCurrencyConverterBody,
   shippingCurrencyConverterFaq,
 } from './shippingCurrencyConverter'
+import {
+  CustomsDutyCalculatorBody,
+  customsDutyCalculatorFaq,
+} from './customsDutyCalculator'
 
 export interface ToolPageEntry {
   Body: ComponentType
@@ -45,5 +49,9 @@ export const TOOL_PAGES: Record<string, ToolPageEntry> = {
   'shipping-currency-converter': {
     Body: ShippingCurrencyConverterBody,
     faq: shippingCurrencyConverterFaq,
+  },
+  'customs-duty-calculator': {
+    Body: CustomsDutyCalculatorBody,
+    faq: customsDutyCalculatorFaq,
   },
 }
