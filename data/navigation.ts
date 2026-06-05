@@ -5,7 +5,6 @@ export const navigationLinks = [
   { href: '/features', label: 'Features' },
   { href: '/tools', label: 'Tools' },
   { href: '/carriers', label: 'Carriers' },
-  { href: '/track', label: 'Track Order' },
   {href:"/blogs" , label:"Blog"},
 
   // { href: '#order-tracking', label: 'Order Tracking' },
