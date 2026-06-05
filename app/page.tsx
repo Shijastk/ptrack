@@ -9,7 +9,7 @@ import { AppDownload } from '@/components/sections/AppDownload'
 import { FromBlog } from '@/components/sections/FromBlog'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { buildPageMetadata } from '@/lib/seo/metadata'
-import { webPageLd } from '@/lib/seo/jsonLd'
+import { softwareApplicationLd, webPageLd } from '@/lib/seo/jsonLd'
 import { SITE_DESCRIPTION, SITE_TITLE } from '@/lib/constants'
 
 export const metadata = {
@@ -32,6 +32,7 @@ export default function Home() {
           path: '/',
         })}
       />
+      <JsonLd data={softwareApplicationLd} />
       <HomeTracking />
       <FeatureShowcase />
       <Features />

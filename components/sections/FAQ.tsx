@@ -4,6 +4,8 @@ import { useState } from 'react'
 import { faqItems } from '@/data/faq'
 import { cn } from '@/lib/utils/cn'
 import { Plus } from 'lucide-react'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { faqPageLd } from '@/lib/seo/jsonLd'
 
 export const FAQ = () => {
   const [openItems, setOpenItems] = useState<string[]>([])
@@ -20,6 +22,14 @@ export const FAQ = () => {
       id="faq"
       aria-labelledby="faq-title"
     >
+      <JsonLd
+        data={faqPageLd(
+          faqItems.map((item) => ({
+            question: item.question,
+            answer: item.answer,
+          })),
+        )}
+      />
       <div className="mx-auto max-w-[820px]">
         <div className="text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">

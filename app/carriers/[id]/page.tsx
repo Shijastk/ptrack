@@ -63,6 +63,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: carrier.description
       ? `Track your ${carrier.name} parcel in real time. ${carrier.description}`
       : `Track your ${carrier.name} parcel in real time with Parceler.`,
+    // Carrier-specific long-tail terms — the exact phrasings people search for
+    // a single courier (brand + intent), generated per carrier.
+    keywords: [
+      `${carrier.name} tracking`,
+      `${carrier.name} track package`,
+      `${carrier.name} tracking number`,
+      `${carrier.name} parcel tracking`,
+      `${carrier.name} delivery status`,
+      `track ${carrier.name} order`,
+      `${carrier.name} shipment tracking`,
+    ],
     alternates: { canonical: `/carriers/${carrier.id}` },
     // Only index carriers that have reviewed, unique content — keeps thin/
     // duplicate long-tail pages out of the index until they are filled in.

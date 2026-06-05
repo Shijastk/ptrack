@@ -58,10 +58,11 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
           in One Place
         </h1>
 
-        <p className="mx-auto mt-6 max-w-[560px] text-balance text-[17px] leading-[1.55] text-muted md:text-[19px]">
-          One search box for{' '}
+        <p className="mx-auto mt-6 max-w-[600px] text-balance text-[17px] leading-[1.55] text-muted md:text-[19px]">
+          One free search box for{' '}
           <strong className="font-semibold text-navy">3,200+ carriers</strong>{' '}
-          worldwide. Live status, route, and ETA — no signup, no ads.
+          worldwide — FedEx, UPS, DHL, USPS, Amazon, AliExpress and more. Live
+          parcel status, route, and delivery ETA. No signup, no ads.
         </p>
 
         <form

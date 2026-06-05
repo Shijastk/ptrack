@@ -29,4 +29,24 @@ export const faqItems = [
     question: 'How often is tracking information updated?',
     answer: 'Tracking data is pulled directly from carrier systems in real-time whenever you refresh or check a shipment. For the iOS app, background refresh keeps your package list up-to-date automatically throughout the day.',
   },
+  {
+    id: '7',
+    question: 'What is the best app to track all my packages in one place?',
+    answer: 'Parceler is a free, all-in-one parcel tracking app that lets you follow every package from 3,200+ carriers worldwide in a single place — no need to visit each carrier\'s website. Just paste any tracking number to see real-time status, the full delivery timeline, and a unified map that stitches together carrier handoffs.',
+  },
+  {
+    id: '8',
+    question: 'Can I track packages from all carriers in one app?',
+    answer: 'Yes. Parceler is a universal, multi-carrier tracker that supports over 3,200 couriers including FedEx, UPS, DHL, USPS, Royal Mail, Aramex, India Post, Delhivery, Bluedart and DTDC. Add as many shipments as you like and watch them all from one dashboard instead of juggling separate tracking sites.',
+  },
+  {
+    id: '9',
+    question: 'Do I need an account or sign-up to track a package?',
+    answer: 'No. You can track any package on the Parceler website for free without creating an account — just enter your tracking number and pick your carrier. Signing up (or using the iOS app) is optional and only unlocks extras like saved shipments and push notifications.',
+  },
+  {
+    id: '10',
+    question: 'Can I track international orders from Amazon, AliExpress, Temu or SHEIN?',
+    answer: 'Yes. Once your order ships, the confirmation email lists a tracking number and carrier — for example AliExpress and Temu often ship via Cainiao, and Amazon via Amazon Logistics or a local courier. Paste that number into Parceler to follow the parcel across borders, through customs, and all the way to your door.',
+  },
 ]

@@ -71,4 +71,25 @@ export const orderPlatforms: OrderPlatform[] = [
     '#FF6000',
     'Track AliExpress shipments from China to your doorstep via Cainiao, 4PX, YunExpress and more. AliExpress ships to 220+ countries — Parceler makes following your international order effortless.',
   ),
+  makeRow(
+    'temu',
+    'Temu Order Tracking',
+    'temu.com',
+    '#FB7701',
+    "Track Temu orders shipped worldwide via USPS, J&T Express, Cainiao and other partners. Temu is one of the fastest-growing online marketplaces — paste your tracking number into Parceler to follow it from warehouse to door.",
+  ),
+  makeRow(
+    'shein',
+    'SHEIN Order Tracking',
+    'shein.com',
+    '#000000',
+    'Track SHEIN orders and packages in real time. SHEIN ships fashion worldwide through partners like 4PX, YunExpress and local couriers — Parceler unifies every shipment update in one clean timeline.',
+  ),
+  makeRow(
+    'walmart',
+    'Walmart Order Tracking',
+    'walmart.com',
+    '#0071CE',
+    "Track Walmart orders shipped via FedEx, UPS, USPS and Walmart's own delivery network. Get real-time status for pickup and home-delivery purchases — no sign-in required.",
+  ),
 ]

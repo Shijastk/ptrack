@@ -15,7 +15,7 @@ export const OrderTracking = () => {
           tag="Order Tracking"
           tagIcon={<ShoppingCartIcon width={14} height={14} strokeWidth="2.5" />}
           title="Track Orders from Top eCommerce Platforms"
-          subtitle='No more "Where is my order?" anxiety. Track your purchases from major online marketplaces directly through Parceler and get real-time delivery updates.'
+          subtitle='No more "Where is my order?" anxiety. Track orders from Amazon, AliExpress, Temu, SHEIN, eBay, Shopee and Flipkart — Parceler unifies every marketplace shipment into one real-time delivery timeline.'
         />
 
         <ul

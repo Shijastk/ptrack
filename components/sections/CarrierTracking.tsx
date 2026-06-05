@@ -15,7 +15,7 @@ export const CarrierTracking = () => {
           tag="Carrier Tracking"
           tagIcon={<TruckTagIcon width={14} height={14} strokeWidth="2.5" />}
           title="Track Packages from 3,200+ Carriers"
-          subtitle="Parceler supports international parcel tracking with 3,200+ global carriers covering express couriers, postal services, and regional logistics providers worldwide."
+          subtitle="Parceler supports international parcel tracking across 3,200+ global carriers — including FedEx, UPS, DHL, USPS, Royal Mail, Aramex and India Post — covering express couriers, postal services, and regional logistics providers worldwide."
         />
 
         <ul
