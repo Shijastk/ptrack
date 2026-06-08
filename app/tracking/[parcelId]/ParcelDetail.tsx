@@ -44,7 +44,6 @@ import {
   formatEventTime,
 } from '@/lib/utils/formatDate'
 import { ProgressCard } from '@/components/sections/tracking/ProgressCard'
-import { RouteMap } from '@/components/sections/tracking/RouteMap'
 import { Timeline } from '@/components/sections/tracking/Timeline'
 import { LoadingPanel, ErrorPanel } from '@/components/sections/tracking/StatePanels'
 import { SidebarCard, Detail } from '@/components/sections/tracking/SidebarCard'
@@ -390,8 +389,6 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
                 </div>
 
                 <ProgressCard status={parcel.status} />
-
-                <RouteMap parcel={parcel} />
 
                 <Timeline parcel={parcel} />
               </>
