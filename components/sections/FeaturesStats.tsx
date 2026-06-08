@@ -10,7 +10,7 @@ const featureStats = [
 export const FeaturesStats = () => {
   return (
     <section className="px-6 pb-14" aria-label="Key statistics" data-reveal="fade">
-      <div className="mx-auto flex max-w-[1160px] flex-wrap items-center justify-center gap-10 rounded-[20px] bg-white px-6 py-8">
+      <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-center gap-10 rounded-[20px] bg-white px-6 py-8">
         {featureStats.map((stat, i) => (
           <React.Fragment key={stat.label}>
             <div className="text-center">

@@ -10,7 +10,7 @@ export const OrderTracking = () => {
       aria-labelledby="order-tracking-title"
       data-reveal="up"
     >
-      <div className="mx-auto max-w-[1160px]">
+      <div className="mx-auto max-w-[1280px]">
         <SectionHeader
           tag="Order Tracking"
           tagIcon={<ShoppingCartIcon width={14} height={14} strokeWidth="2.5" />}

@@ -158,7 +158,7 @@ export default async function CarrierDetailPage({ params }: PageProps) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       )}
-      <div className="mx-auto flex max-w-[1160px] items-center gap-2 px-6 py-4 text-sm text-muted">
+      <div className="mx-auto flex max-w-[1280px] items-center gap-2 px-6 py-4 text-sm text-muted">
         <Link href="/carriers" className="text-orange hover:underline">
           Carriers
         </Link>

@@ -77,7 +77,7 @@ export default function ContactPage() {
           }}
         />
 
-        <div className="relative mx-auto grid max-w-[1080px] items-start gap-x-20 gap-y-16 lg:grid-cols-[1fr_minmax(0,460px)]">
+        <div className="relative mx-auto grid max-w-[1280px] items-start gap-x-20 gap-y-16 lg:grid-cols-[1fr_minmax(0,460px)]">
           {/* Left — intro + facts + FAQ */}
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">

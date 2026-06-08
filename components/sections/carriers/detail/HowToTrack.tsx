@@ -11,7 +11,7 @@ export function HowToTrack({
   const guide = content?.trackingGuide?.length ? content.trackingGuide : null
   return (
     <section className="border-y border-border bg-bg" data-reveal="up">
-      <div className="mx-auto max-w-[1160px] px-6 py-16">
+      <div className="mx-auto max-w-[1280px] px-6 py-16">
         <h2 className="text-2xl font-extrabold text-navy md:text-3xl">
           Two ways to track {carrier.name}
         </h2>

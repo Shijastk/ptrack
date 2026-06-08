@@ -67,7 +67,7 @@ export const CarrierTrackingGuide = () => {
       id="how-to-track"
       aria-labelledby="how-to-track-title"
     >
-      <div className="mx-auto max-w-[1160px]">
+      <div className="mx-auto max-w-[1280px]">
         <SectionHeader
           tag="Tracking Guide"
           tagIcon={<HelpCircleIcon width={14} height={14} strokeWidth="2.5" />}

@@ -8,10 +8,6 @@ import {
   transitTimeEstimatorFaq,
 } from './transitTimeEstimator'
 import {
-  MultiHopRouteEstimatorBody,
-  multiHopRouteEstimatorFaq,
-} from './multiHopRouteEstimator'
-import {
   DimensionalWeightCalculatorBody,
   dimensionalWeightCalculatorFaq,
 } from './dimensionalWeightCalculator'
@@ -23,6 +19,11 @@ import {
   CustomsDutyCalculatorBody,
   customsDutyCalculatorFaq,
 } from './customsDutyCalculator'
+import { HsCodeLookupBody, hsCodeLookupFaq } from './hsCodeLookup'
+import {
+  ShippingCostEstimatorBody,
+  shippingCostEstimatorFaq,
+} from './shippingCostEstimator'
 
 export interface ToolPageEntry {
   Body: ComponentType
@@ -38,10 +39,6 @@ export const TOOL_PAGES: Record<string, ToolPageEntry> = {
     Body: TransitTimeEstimatorBody,
     faq: transitTimeEstimatorFaq,
   },
-  'multi-hop-route-estimator': {
-    Body: MultiHopRouteEstimatorBody,
-    faq: multiHopRouteEstimatorFaq,
-  },
   'dimensional-weight-calculator': {
     Body: DimensionalWeightCalculatorBody,
     faq: dimensionalWeightCalculatorFaq,
@@ -53,5 +50,13 @@ export const TOOL_PAGES: Record<string, ToolPageEntry> = {
   'customs-duty-calculator': {
     Body: CustomsDutyCalculatorBody,
     faq: customsDutyCalculatorFaq,
+  },
+  'hs-code-lookup': {
+    Body: HsCodeLookupBody,
+    faq: hsCodeLookupFaq,
+  },
+  'shipping-cost-estimator': {
+    Body: ShippingCostEstimatorBody,
+    faq: shippingCostEstimatorFaq,
   },
 }

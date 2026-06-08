@@ -37,7 +37,7 @@ export const AppDownload = () => {
         }}
       />
 
-      <div className="relative mx-auto grid max-w-[1100px] items-center gap-12 md:grid-cols-[1.15fr_1fr]">
+      <div className="relative mx-auto grid max-w-[1280px] items-center gap-12 md:grid-cols-[1.15fr_1fr]">
         <div data-reveal="left">
           <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-white/60">
             iOS · v2.4

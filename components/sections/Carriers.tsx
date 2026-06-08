@@ -25,7 +25,7 @@ export const Carriers = () => {
       id="carriers"
       data-reveal="fade"
     >
-      <div className="mx-auto max-w-[1160px]">
+      <div className="mx-auto max-w-[1280px]">
         <div className="mb-7 px-6 text-center">
           <span className="text-[12px] uppercase tracking-[0.16em] text-muted">
             Trusted across{' '}

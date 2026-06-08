@@ -89,7 +89,7 @@ export function CarriersDirectory({
         ref={gridRef}
         className="min-h-[300px] bg-bg px-6 pb-12 pt-10 max-[600px]:px-4 max-[600px]:pb-10 max-[600px]:pt-7"
       >
-        <div className="mx-auto max-w-[1160px]">
+        <div className="mx-auto max-w-[1280px]">
           <div className="grid grid-cols-1 gap-1 sm:grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
             {paged.length === 0 ? (
               <DirectoryEmptyState onClear={clearAll} />

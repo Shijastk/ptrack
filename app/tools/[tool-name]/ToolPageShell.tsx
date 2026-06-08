@@ -6,6 +6,7 @@ import { Container } from '@/components/ui/Container'
 import { PageHero } from '@/components/ui/PageHero'
 import { ChevronRightIcon } from '@/components/ui/Icons'
 import { ToolWidget } from './ToolWidgets'
+import { TOOL_WIDGET_SLUGS } from './toolWidgetSlugs'
 
 interface ToolPageShellProps {
   tool: ToolDef
@@ -17,7 +18,7 @@ export function ToolPageShell({ tool, Body }: ToolPageShellProps) {
     <main>
       <nav
         aria-label="Breadcrumb"
-        className="mx-auto flex max-w-[1100px] items-center gap-2 px-6 py-4 text-sm text-muted"
+        className="mx-auto flex max-w-[1280px] items-center gap-2 px-6 py-4 text-sm text-muted"
       >
         <Link href="/tools" className="text-orange hover:underline">
           Tools
@@ -34,11 +35,13 @@ export function ToolPageShell({ tool, Body }: ToolPageShellProps) {
         className="pb-10 pt-12"
       />
 
-      <Container size="lg" className="pb-8">
-        <Card variant="default" padding="lg" className="shadow-sm">
-          <ToolWidget slug={tool.slug} />
-        </Card>
-      </Container>
+      {TOOL_WIDGET_SLUGS.has(tool.slug) && (
+        <Container size="lg" className="pb-8">
+          <Card variant="default" padding="lg" className="shadow-sm">
+            <ToolWidget slug={tool.slug} />
+          </Card>
+        </Container>
+      )}
 
       {Body && <Body />}
     </main>

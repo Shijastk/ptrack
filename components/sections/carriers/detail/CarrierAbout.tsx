@@ -21,7 +21,7 @@ export function CarrierAbout({
   const trackingFormatNote = facts?.trackingFormatNote
 
   return (
-    <section className="mx-auto max-w-[1160px] px-6 py-16" data-reveal="left">
+    <section className="mx-auto max-w-[1280px] px-6 py-16" data-reveal="left">
       <div className="grid gap-10 md:grid-cols-[1fr_280px]">
         <div>
           <h2 className="text-2xl font-extrabold text-navy md:text-3xl">

@@ -12,7 +12,7 @@ export function CarrierServices({
   if (!services?.length) return null
 
   return (
-    <section className="mx-auto max-w-[1160px] px-6 py-16" data-reveal="up">
+    <section className="mx-auto max-w-[1280px] px-6 py-16" data-reveal="up">
       <h2 className="text-2xl font-extrabold text-navy md:text-3xl">
         {carrier.name} services
       </h2>

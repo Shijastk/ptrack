@@ -5,9 +5,14 @@ import { Button } from '@/components/ui/Button'
 import { CheckIcon } from '@/components/ui/Icons'
 import { cn } from '@/lib/utils/cn'
 
-export const CONTACT_EMAIL = 'hello@curiousobjects.dev'
+// FormSend.co form backend, used in anonymous-by-email mode: a POST to
+// handleSubmission with an `_email` field routes the submission to that inbox
+// (and the FormSend dashboard). The first submission creates the inbox.
+const FORMSEND_ENDPOINT = 'https://formsend.co/functions/handleSubmission'
+export const CONTACT_EMAIL = 'analytics@curiousobjects.dev'
 
 type Variant = 'light' | 'dark'
+type Status = 'idle' | 'submitting' | 'success' | 'error'
 
 const isValidEmail = (value: string) =>
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
@@ -27,10 +32,13 @@ export const ContactForm = ({
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [message, setMessage] = useState('')
+  // Honeypot: real users never see or fill this; bots that do get filtered.
+  const [company, setCompany] = useState('')
   const [error, setError] = useState<string | null>(null)
-  const [sent, setSent] = useState(false)
+  const [status, setStatus] = useState<Status>('idle')
 
   const dark = variant === 'dark'
+  const submitting = status === 'submitting'
 
   const inputClass = cn(
     'w-full rounded-[10px] border-[1.5px] px-3.5 py-2.5 text-sm outline-none transition-all duration-150',
@@ -40,8 +48,9 @@ export const ContactForm = ({
       : 'border-border bg-white text-navy placeholder:text-muted',
   )
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (submitting) return
 
     if (!name.trim() || !email.trim() || !message.trim()) {
       setError('Please fill in your name, email, and message.')
@@ -52,15 +61,36 @@ export const ContactForm = ({
       return
     }
     setError(null)
+    setStatus('submitting')
 
-    const subject = `Contact from ${name.trim()}`
-    const body = `${message.trim()}\n\n— ${name.trim()} (${email.trim()})`
-    const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`
+    try {
+      const data = new FormData()
+      data.append('name', name.trim())
+      data.append('email', email.trim())
+      data.append('message', message.trim())
+      data.append('_email', CONTACT_EMAIL)
+      data.append('_subject', `Parceler contact from ${name.trim()}`)
+      data.append('_honeypot', company)
 
-    window.location.href = mailto
-    setSent(true)
+      const res = await fetch(FORMSEND_ENDPOINT, {
+        method: 'POST',
+        body: data,
+        headers: { Accept: 'application/json' },
+      })
+
+      if (!res.ok) throw new Error(`Request failed (${res.status})`)
+
+      setStatus('success')
+      setName('')
+      setEmail('')
+      setMessage('')
+      setCompany('')
+    } catch {
+      setStatus('error')
+      setError(
+        'Something went wrong sending your message. Please try again or email us directly.',
+      )
+    }
   }
 
   return (
@@ -76,7 +106,7 @@ export const ContactForm = ({
         </h4>
       )}
 
-      {sent ? (
+      {status === 'success' ? (
         <div
           className={cn(
             'flex items-start gap-2.5 rounded-[10px] border-[1.5px] p-3.5 text-sm',
@@ -89,8 +119,8 @@ export const ContactForm = ({
             <CheckIcon width={11} height={11} strokeWidth="3" />
           </span>
           <p className="leading-[1.6]">
-            Thanks! Your email app should have opened with your message ready to
-            send. If it didn&apos;t, just try again and we&apos;ll get your note.
+            Thanks! Your message is on its way and we&apos;ll get back to you at
+            the email you provided.
           </p>
         </div>
       ) : (
@@ -106,6 +136,7 @@ export const ContactForm = ({
               onChange={(e) => setName(e.target.value)}
               placeholder={dark ? 'Your name' : 'Jane Doe'}
               aria-label="Your name"
+              autoComplete="name"
               className={inputClass}
             />
           </Field>
@@ -116,6 +147,7 @@ export const ContactForm = ({
               onChange={(e) => setEmail(e.target.value)}
               placeholder={dark ? 'Your email' : 'jane@example.com'}
               aria-label="Your email"
+              autoComplete="email"
               className={inputClass}
             />
           </Field>
@@ -130,6 +162,18 @@ export const ContactForm = ({
             />
           </Field>
 
+          {/* Honeypot — hidden from real users, a trap for bots. */}
+          <input
+            type="text"
+            name="_honeypot"
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            className="hidden"
+          />
+
           {error && (
             <p className="text-xs font-medium text-orange" role="alert">
               {error}
@@ -139,9 +183,10 @@ export const ContactForm = ({
           <Button
             type="submit"
             size={dark ? 'sm' : 'lg'}
+            loading={submitting}
             className={cn('w-full', dark ? 'mt-0.5' : 'mt-1')}
           >
-            Send message
+            {submitting ? 'Sending…' : 'Send message'}
           </Button>
         </form>
       )}

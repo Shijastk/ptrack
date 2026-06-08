@@ -15,7 +15,7 @@ interface BlogsGridProps {
 
 export const BlogsGrid = ({ blogs, pagination }: BlogsGridProps) => {
   return (
-    <section className="mx-auto w-full max-w-[1160px] px-6 pb-20 pt-12">
+    <section className="mx-auto w-full max-w-[1280px] px-6 pb-20 pt-12">
       {blogs.length === 0 ? (
         <p className="rounded-xl border border-border bg-bg px-6 py-12 text-center text-sm text-muted">
           No posts yet — check back soon.

@@ -7,6 +7,8 @@ import {
 import type { CarrierContent } from '@/features/carriers/data/carrierContent'
 import { getCategoryProfile } from '@/features/carriers/utils/carrierTheme'
 import { GlobeIcon, LinkIcon, MapPinIcon } from '@/components/ui/Icons'
+import { HERO_H1_CLASS } from '@/lib/ui/headings'
+import { cn } from '@/lib/utils/cn'
 
 export function CarrierHero({
   carrier,
@@ -24,7 +26,7 @@ export function CarrierHero({
   return (
     <>
       <section className="border-y border-border bg-bg py-16">
-        <div className="mx-auto flex max-w-[1160px] flex-col items-center justify-center gap-5 px-6 text-center md:flex-row md:text-left">
+        <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-center gap-5 px-6 text-center md:flex-row md:text-left">
           {carrier.logoUrl ? (
             <div
               className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-2 ring-2"
@@ -55,7 +57,7 @@ export function CarrierHero({
             >
               {profile.eyebrow}
             </div>
-            <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl md:text-5xl">
+            <h1 className={cn('mt-2', HERO_H1_CLASS)}>
               {carrier.name} Tracking
             </h1>
           </div>

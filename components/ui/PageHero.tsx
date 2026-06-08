@@ -1,5 +1,6 @@
 import { ReactNode } from 'react'
 import { cn } from '@/lib/utils/cn'
+import { HERO_H1_CLASS } from '@/lib/ui/headings'
 
 interface PageHeroProps {
   tag: ReactNode
@@ -56,7 +57,8 @@ export const PageHero = ({
 
       <h1
         className={cn(
-          'mx-auto mb-5 max-w-[720px] !text-4xl lg:!text-5xl !font-extrabold leading-[1.1] tracking-[-1.5px] text-navy text-balance',
+          'mx-auto mb-5 max-w-[720px]',
+          HERO_H1_CLASS,
           titleClassName,
         )}
       >

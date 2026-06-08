@@ -26,7 +26,7 @@ function ComparisonCell({ value, accent = false }: { value: string; accent?: boo
 
 export function ComparisonTable({ carrier }: { carrier: DirectoryCarrier }) {
   return (
-    <section className="mx-auto max-w-[1160px] px-6 py-20" data-reveal="right">
+    <section className="mx-auto max-w-[1280px] px-6 py-20" data-reveal="right">
       <div className="grid gap-10 md:grid-cols-[1fr_1.4fr] md:items-start">
         <div className="md:sticky md:top-24">
           <div className="text-xs font-bold uppercase tracking-wider text-orange">

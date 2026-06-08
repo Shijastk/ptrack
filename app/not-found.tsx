@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
+import { HERO_H1_CLASS } from '@/lib/ui/headings'
+import { cn } from '@/lib/utils/cn'
 
 // Root not-found UI. Rendered inside the root layout (Navbar + Footer) and
 // returned for any unmatched URL as well as explicit notFound() calls. Next
@@ -21,7 +23,7 @@ export default function NotFound() {
           404
         </p>
 
-        <h1 className="mx-auto mt-2 max-w-[480px] text-3xl font-extrabold leading-[1.1] tracking-[-1px] text-navy text-balance sm:text-4xl">
+        <h1 className={cn('mx-auto mt-2 max-w-[480px]', HERO_H1_CLASS)}>
           This page took a wrong turn
         </h1>
 

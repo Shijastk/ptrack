@@ -8,7 +8,7 @@ export const HowItWorks = () => {
       id="how-it-works"
       aria-labelledby="how-title"
     >
-      <div className="mx-auto max-w-[1100px]">
+      <div className="mx-auto max-w-[1280px]">
         <div className="mx-auto max-w-[760px] text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-bg px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
             How it works

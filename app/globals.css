@@ -278,3 +278,90 @@
 .blog-content > :first-child {
   margin-top: 0;
 }
+
+/* ========== LEGAL PAGES (Privacy / Terms) ========== */
+.legal-prose {
+  color: var(--color-slate);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.legal-prose > :first-child {
+  margin-top: 0;
+}
+.legal-prose p {
+  margin-top: 1.15rem;
+}
+.legal-prose strong {
+  color: var(--color-navy);
+  font-weight: 600;
+}
+.legal-prose a {
+  color: var(--color-orange);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-prose a:hover {
+  color: var(--color-orange-dark);
+}
+.legal-prose ul {
+  margin-top: 1rem;
+  padding-left: 1.35rem;
+  list-style: disc;
+}
+.legal-prose li {
+  margin-top: 0.6rem;
+  padding-left: 0.35rem;
+}
+.legal-prose li::marker {
+  color: var(--color-muted);
+}
+
+/* Ribbon "tab" section heading (17TRACK-style chamfered badge) */
+.legal-prose h2 {
+  display: inline-block;
+  margin-top: 2.75rem;
+  margin-bottom: 1.1rem;
+  padding: 0.5rem 1.6rem 0.5rem 1.1rem;
+  background: var(--color-gray-200);
+  color: var(--color-navy);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  clip-path: polygon(
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%,
+    0 12px
+  );
+}
+
+/* Inline highlight */
+.legal-prose mark {
+  background: var(--color-orange-light);
+  color: var(--color-navy);
+  padding: 0.05em 0.3em;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Highlighted callout box */
+.legal-callout {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid color-mix(in srgb, var(--color-orange) 28%, transparent);
+  border-radius: var(--radius-lg);
+  background: var(--color-orange-light);
+}
+.legal-callout p {
+  margin-top: 0;
+}
+.legal-callout svg {
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  color: var(--color-orange);
+}

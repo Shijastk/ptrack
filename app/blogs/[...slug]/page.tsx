@@ -18,6 +18,8 @@ import {
 } from '@/lib/api/wordpress'
 import { absoluteUrl, buildPageMetadata } from '@/lib/seo/metadata'
 import { breadcrumbLd } from '@/lib/seo/jsonLd'
+import { HERO_H1_CLASS } from '@/lib/ui/headings'
+import { cn } from '@/lib/utils/cn'
 
 // WordPress uses date-based permalinks (/2026/05/08/hello-world), so the on-site
 // path is multi-segment. The last segment is the unique slug we query the WP API
@@ -149,7 +151,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               {decodeWpEntities(category.name)}
             </span>
           )}
-          <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">
+          <h1 className={cn('mt-3', HERO_H1_CLASS)}>
             {title}
           </h1>
           <div className="mt-4 flex flex-wrap items-center gap-3 text-sm text-muted">

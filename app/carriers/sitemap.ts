@@ -1,12 +1,13 @@
 import type { MetadataRoute } from 'next'
 import { buildSitemapEntry, sitemapWithLimitGuard } from '@/lib/seo/sitemap'
 import { CARRIER_CONTENT_SLUGS } from '@/features/carriers/data/carrierContent'
-import { CARRIER_SITEMAP_BATCHES } from '@/features/carriers/data/carrierContent/sitemapReleases'
+import {
+  CARRIER_SITEMAP_BATCHES,
+  carrierReleaseDate,
+} from '@/features/carriers/data/carrierContent/sitemapReleases'
 import { CARRIER_FORMAT_SLUGS } from '@/features/tools/data/carrierFormatLookup'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
-
   // Carriers are drip-fed into the sitemap in batches (see sitemapReleases.ts)
   // so search engines aren't hit with all the URLs at once. We still guard
   // against listing a carrier that has no reviewed, indexable content, and
@@ -20,9 +21,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = []
 
   for (const slug of released) {
+    // Real per-carrier release date, not `new Date()` — Google only honours
+    // <lastmod> when it's verifiably accurate, and discounts it (or the whole
+    // signal) when it's auto-bumped on every build.
+    const lastModified = carrierReleaseDate(slug)
+
     entries.push(
       buildSitemapEntry(`/carriers/${slug}`, {
-        lastModified: now,
+        lastModified,
         changeFrequency: 'monthly',
         priority: 0.7,
       }),
@@ -33,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (CARRIER_FORMAT_SLUGS.has(slug)) {
       entries.push(
         buildSitemapEntry(`/carriers/${slug}/tracking-number-format`, {
-          lastModified: now,
+          lastModified,
           changeFrequency: 'monthly',
           priority: 0.6,
         }),

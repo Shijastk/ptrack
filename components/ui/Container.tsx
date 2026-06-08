@@ -20,7 +20,7 @@ export const Container = ({
         'mx-auto w-full px-6',
         size === 'sm' && 'max-w-[640px]',
         size === 'md' && 'max-w-[740px]',
-        size === 'lg' && 'max-w-[1100px]',
+        size === 'lg' && 'max-w-[1280px]',
         size === 'xl' && 'max-w-[1280px]',
         className
       )}

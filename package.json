@@ -10,7 +10,8 @@
     "build:carrier-formats": "node scripts/build-carrier-formats.mjs",
     "build:carrier-lookup": "node scripts/build-carrier-lookup.mjs",
     "build:countries": "node scripts/build-countries.mjs",
-    "build:data": "npm run build:countries && npm run build:carrier-formats && npm run build:carrier-lookup"
+    "build:data": "npm run build:countries && npm run build:carrier-formats && npm run build:carrier-lookup",
+    "seo:indexnow": "node scripts/ping-indexnow.mjs"
   },
   "dependencies": {
     "@marsidev/react-turnstile": "^1.5.2",

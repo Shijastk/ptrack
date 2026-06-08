@@ -63,7 +63,7 @@ export const Navbar = () => {
       >
         <div
           className={cn(
-            'mx-auto flex h-16 max-w-[1160px] items-center justify-between gap-6 px-6 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] max-[600px]:px-4',
+            'mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-6 px-6 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] max-[600px]:px-4',
             isScrolled &&
               'rounded-[8px] bg-white/92 px-4 shadow-[0_8px_24px_rgba(15,23,42,0.08)] backdrop-blur-[12px] max-[600px]:px-3',
           )}

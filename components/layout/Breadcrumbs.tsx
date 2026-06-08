@@ -15,7 +15,7 @@ export const Breadcrumbs = ({ items, className }: BreadcrumbsProps) => {
     <nav
       aria-label="Breadcrumb"
       className={cn(
-        'mx-auto w-full max-w-[1160px] px-6 pt-6 text-sm text-muted',
+        'mx-auto w-full max-w-[1280px] px-6 pt-6 text-sm text-muted',
         className,
       )}
     >

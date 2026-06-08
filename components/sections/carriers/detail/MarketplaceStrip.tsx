@@ -4,7 +4,7 @@ import { BrandLogo } from '@/components/ui/BrandLogo'
 export function MarketplaceStrip() {
   return (
     <section className="border-y border-border bg-bg py-10" data-reveal="fade">
-      <div className="mx-auto flex max-w-[1160px] flex-col items-center gap-6 px-6 sm:flex-row sm:justify-center sm:gap-x-10">
+      <div className="mx-auto flex max-w-[1280px] flex-col items-center gap-6 px-6 sm:flex-row sm:justify-center sm:gap-x-10">
         <span className="shrink-0 text-sm font-semibold text-slate">
           Trusted on orders from
         </span>

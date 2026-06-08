@@ -18,7 +18,7 @@ export function RelatedCarriers({
 
   return (
     <section className="border-t border-border bg-bg py-16" data-reveal="up">
-      <div className="mx-auto max-w-[1160px] px-6">
+      <div className="mx-auto max-w-[1280px] px-6">
         <div className="flex items-end justify-between gap-6">
           <h2 className="text-2xl font-extrabold text-navy">
             Other {CATEGORY_LABELS[carrier.category].toLowerCase()} carriers

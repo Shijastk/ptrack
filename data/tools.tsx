@@ -3,9 +3,10 @@ import {
   SearchIcon,
   GlobeIcon,
   BoxIcon,
-  MapPinIcon,
   CreditCardIcon,
   ShoppingCartIcon,
+  GridIcon,
+  TruckIcon,
 } from '@/components/ui/Icons'
 
 export type ToolCategory =
@@ -67,21 +68,6 @@ export const TOOLS: ToolDef[] = [
     icon: <GlobeIcon className={ICON_CLASS} strokeWidth={2} />,
   },
   {
-    slug: 'multi-hop-route-estimator',
-    name: 'Multi-Hop Route Estimator',
-    tagline: 'Plan a parcel route through multiple stops and see the total transit time.',
-    description:
-      'Add as many stops as you like — origin, hubs, destination — and get the total distance and estimated transit time for the full multi-leg route.',
-    keywords: [
-      'multi-hop shipping',
-      'shipment route planner',
-      'parcel route calculator',
-      'multi-leg transit time',
-    ],
-    category: 'estimator',
-    icon: <MapPinIcon className={ICON_CLASS} strokeWidth={2} />,
-  },
-  {
     slug: 'dimensional-weight-calculator',
     name: 'Dimensional Weight Calculator',
     tagline: 'Find the billable weight UPS, FedEx, USPS or DHL will charge you.',
@@ -128,6 +114,44 @@ export const TOOLS: ToolDef[] = [
     ],
     category: 'calculator',
     icon: <ShoppingCartIcon className={ICON_CLASS} strokeWidth={2} />,
+  },
+  {
+    slug: 'hs-code-lookup',
+    name: 'HS Code Lookup',
+    tagline:
+      'Find the international tariff (HS) code for any product before you ship or import.',
+    description:
+      'Search the harmonized tariff (HS) code for common products — apparel, electronics, footwear, food and more. The 6-digit codes are valid worldwide and let you estimate import duty accurately.',
+    keywords: [
+      'hs code lookup',
+      'hs code finder',
+      'harmonized system code',
+      'tariff code lookup',
+      'hts code',
+      'commodity code',
+      'hs code for clothing',
+      'what is my hs code',
+    ],
+    category: 'lookup',
+    icon: <GridIcon className={ICON_CLASS} strokeWidth={2} />,
+  },
+  {
+    slug: 'shipping-cost-estimator',
+    name: 'Shipping Cost Estimator',
+    tagline:
+      'Estimate what it costs to send a parcel between two countries by weight and speed.',
+    description:
+      'Get a quick shipping-cost estimate between any two countries based on parcel weight, distance and service level — economy, standard or express — to budget a shipment before you buy a label.',
+    keywords: [
+      'shipping calculator',
+      'shipping cost calculator',
+      'how much to ship a package',
+      'international shipping cost',
+      'parcel shipping estimate',
+      'estimate shipping price',
+    ],
+    category: 'estimator',
+    icon: <TruckIcon className={ICON_CLASS} strokeWidth={2} />,
   },
 ]
 

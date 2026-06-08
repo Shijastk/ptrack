@@ -117,7 +117,7 @@ export const TrackingsList = () => {
     <div className="bg-bg text-navy">
 
 
-      <div className="mx-auto max-w-[1200px] px-6 pb-16 pt-8">
+      <div className="mx-auto max-w-[1280px] px-6 pb-16 pt-8">
         <header className="mb-6 flex flex-col gap-5 sm:mb-8 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <span className="mb-2 inline-flex items-center gap-2 rounded-full bg-orange-light px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-orange">

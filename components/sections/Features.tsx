@@ -54,7 +54,7 @@ export const Features = () => {
     //   id="features"
     //   aria-labelledby="features-title"
     // >
-    //   <div className="mx-auto max-w-[1100px]">
+    //   <div className="mx-auto max-w-[1280px]">
     //     <div className="mx-auto max-w-[680px] text-center">
     //       <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-white/60">
     //         What you get

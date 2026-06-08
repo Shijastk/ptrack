@@ -394,7 +394,7 @@ export const FeatureShowcase = () => {
       aria-labelledby="showcase-title"
       className="relative bg-bg px-6 py-24"
     >
-      <div className="mx-auto max-w-[1180px]">
+      <div className="mx-auto max-w-[1280px]">
         <div className="mx-auto max-w-[720px] text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">
             <Sparkles className="h-3 w-3 text-orange" />

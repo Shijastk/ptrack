@@ -112,7 +112,7 @@ export default async function TransitRoutePage({ params }: PageProps) {
 
       <nav
         aria-label="Breadcrumb"
-        className="mx-auto flex max-w-[1100px] flex-wrap items-center gap-2 px-6 py-4 text-sm text-muted"
+        className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-2 px-6 py-4 text-sm text-muted"
       >
         <Link href="/tools" className="text-orange hover:underline">
           Tools

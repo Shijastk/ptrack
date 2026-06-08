@@ -126,61 +126,6 @@ export function TransitEstimatorPreview() {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  4 — Multi-Hop Route Estimator                                             */
-/* -------------------------------------------------------------------------- */
-
-export function MultiHopRoutePreview() {
-  const stops = [
-    { code: 'US', x: 18 },
-    { code: 'DE', x: 95 },
-    { code: 'IN', x: 175 },
-    { code: 'SG', x: 240 },
-  ]
-  return (
-    <PreviewFrame bg="bg-[#F5F0FA]">
-      <div className="w-full max-w-[260px]">
-        <svg viewBox="0 0 260 80" className="h-auto w-full" aria-hidden>
-          <path
-            d="M 18 50 Q 56 18 95 50 Q 135 82 175 50 Q 207 22 240 50"
-            fill="none"
-            stroke="#A855F7"
-            strokeWidth="1.5"
-            strokeDasharray="3 4"
-          />
-          {stops.map((s, i) => (
-            <g key={s.code}>
-              <circle
-                cx={s.x}
-                cy={50}
-                r={7}
-                fill={i === stops.length - 1 ? '#F97316' : '#1A1F36'}
-              />
-              <circle cx={s.x} cy={50} r={12} fill="none" stroke="#1A1F36" strokeOpacity="0.15" />
-              <text
-                x={s.x}
-                y={73}
-                textAnchor="middle"
-                fontSize="9"
-                fontWeight="700"
-                fill="#1A1F36"
-              >
-                {s.code}
-              </text>
-            </g>
-          ))}
-        </svg>
-
-        <div className="mt-1 flex items-center justify-between gap-2 rounded-md border border-border bg-white px-2.5 py-1.5 text-[10px] font-semibold shadow-xs">
-          <span className="text-gray-500">3 legs</span>
-          <span className="text-navy">~15,200 km</span>
-          <span className="text-orange">9–14 d</span>
-        </div>
-      </div>
-    </PreviewFrame>
-  )
-}
-
-/* -------------------------------------------------------------------------- */
 /*  5 — Dimensional Weight Calculator                                         */
 /* -------------------------------------------------------------------------- */
 
@@ -324,12 +269,90 @@ export function CustomsDutyPreview() {
 }
 
 /* -------------------------------------------------------------------------- */
+/*  8 — HS Code Lookup                                                         */
+/* -------------------------------------------------------------------------- */
+
+export function HsCodeLookupPreview() {
+  const rows = [
+    { product: 'Sneakers', code: '6404.11' },
+    { product: 'Smartphone', code: '8517.13' },
+    { product: 'Coffee', code: '0901.21' },
+  ]
+  return (
+    <PreviewFrame bg="bg-[#F0F4FF]">
+      <div className="w-full max-w-[250px] space-y-1.5">
+        <div className="flex items-center gap-2 rounded-md border border-border bg-white px-3 py-2 shadow-xs">
+          <span className="text-[12px] text-gray-400">⌕</span>
+          <span className="text-[12px] font-medium text-navy">sneakers</span>
+        </div>
+        {rows.map((r) => (
+          <div
+            key={r.code}
+            className="flex items-center gap-2.5 rounded-md border border-border bg-white px-2.5 py-1.5 shadow-xs"
+          >
+            <span className="rounded bg-navy px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+              {r.code}
+            </span>
+            <span className="text-[11px] font-medium text-slate">{r.product}</span>
+          </div>
+        ))}
+      </div>
+    </PreviewFrame>
+  )
+}
+
+/* -------------------------------------------------------------------------- */
+/*  9 — Shipping Cost Estimator                                                */
+/* -------------------------------------------------------------------------- */
+
+export function ShippingCostPreview() {
+  return (
+    <PreviewFrame bg="bg-[#EAF6F0]">
+      <div className="w-full max-w-[250px]">
+        <div className="flex items-center justify-between rounded-md border border-border bg-white px-3 py-2 text-[11px] font-semibold shadow-xs">
+          <span className="text-navy">US</span>
+          <span className="text-orange">✈</span>
+          <span className="text-navy">GB</span>
+          <span className="text-gray-400">·</span>
+          <span className="text-gray-500">2 kg</span>
+        </div>
+
+        <div className="mt-2 rounded-lg border border-orange/30 bg-orange-light px-3 py-3 text-center shadow-xs">
+          <div className="text-[9px] font-semibold uppercase tracking-[0.1em] text-orange">
+            Estimated cost
+          </div>
+          <div className="mt-0.5 text-[18px] font-extrabold text-navy">
+            $34 – $50
+          </div>
+        </div>
+
+        <div className="mt-2 flex items-center justify-center gap-1.5">
+          {['Economy', 'Standard', 'Express'].map((s, i) => (
+            <span
+              key={s}
+              className={`rounded-full px-2 py-0.5 text-[9px] font-semibold ${
+                i === 1
+                  ? 'bg-navy text-white'
+                  : 'bg-white text-gray-500 ring-1 ring-border'
+              }`}
+            >
+              {s}
+            </span>
+          ))}
+        </div>
+      </div>
+    </PreviewFrame>
+  )
+}
+
+/* -------------------------------------------------------------------------- */
 
 export const TOOL_PREVIEWS: Record<string, () => ReactNode> = {
   'tracking-number-format-detector': FormatDetectorPreview,
   'transit-time-estimator': TransitEstimatorPreview,
-  'multi-hop-route-estimator': MultiHopRoutePreview,
   'dimensional-weight-calculator': DimensionalWeightPreview,
   'shipping-currency-converter': CurrencyConverterPreview,
   'customs-duty-calculator': CustomsDutyPreview,
+  'hs-code-lookup': HsCodeLookupPreview,
+  'shipping-cost-estimator': ShippingCostPreview,
 }

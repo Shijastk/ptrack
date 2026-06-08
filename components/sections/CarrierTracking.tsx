@@ -10,7 +10,7 @@ export const CarrierTracking = () => {
       aria-labelledby="carrier-tracking-title"
       data-reveal="up"
     >
-      <div className="mx-auto max-w-[1160px]">
+      <div className="mx-auto max-w-[1280px]">
         <SectionHeader
           tag="Carrier Tracking"
           tagIcon={<TruckTagIcon width={14} height={14} strokeWidth="2.5" />}

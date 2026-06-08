@@ -17,7 +17,7 @@ export function CategoryHighlight({
   const { highlight } = getCategoryProfile(carrier.category)
 
   return (
-    <section className="mx-auto max-w-[1160px] px-6 py-16" data-reveal="up">
+    <section className="mx-auto max-w-[1280px] px-6 py-16" data-reveal="up">
       <div className="overflow-hidden rounded-3xl border border-border bg-white">
         <div className="px-7 py-9 md:px-10 md:py-10">
           <div

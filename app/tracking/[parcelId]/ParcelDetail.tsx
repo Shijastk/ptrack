@@ -210,7 +210,7 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
         role="navigation"
         aria-label="Tracking navigation"
       >
-        <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-4 px-6 max-[600px]:px-4">
+        <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-4 px-6 max-[600px]:px-4">
           <Logo />
 
           <div
@@ -285,7 +285,7 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
         className="border-b border-border bg-white px-6 py-3"
         aria-label="Breadcrumb"
       >
-        <div className="mx-auto flex max-w-[1200px] items-center gap-2 text-[13px] text-muted">
+        <div className="mx-auto flex max-w-[1280px] items-center gap-2 text-[13px] text-muted">
           <Link href="/" className="no-underline hover:text-orange">
             Home
           </Link>
@@ -312,7 +312,7 @@ export const ParcelDetail = ({ parcelId, shareUrl }: ParcelDetailProps) => {
           />
         </div>
       ) : (
-        <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-start gap-7 px-6 pb-10 pt-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:pb-16">
+        <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-start gap-7 px-6 pb-10 pt-8 lg:grid-cols-[minmax(0,1fr)_360px] lg:pb-16">
           <section className="min-w-0" aria-label="Tracking timeline">
             {isLoading && <LoadingPanel />}
 

@@ -6,6 +6,8 @@ import { Button } from '@/components/ui/Button'
 import { SearchIcon, LightningIcon } from '@/components/ui/Icons'
 import { BrandLogo } from '@/components/ui/BrandLogo'
 import { detectCarriersFromTracking } from '@/features/carriers/utils/detectCarriers'
+import { HERO_H1_CLASS } from '@/lib/ui/headings'
+import { cn } from '@/lib/utils/cn'
 
 interface HeroProps {
   onTrackClick: (trackingNumber: string) => void
@@ -52,7 +54,7 @@ export const Hero = ({ onTrackClick }: HeroProps) => {
       />
 
       <div className="relative mx-auto max-w-[820px]">
-        <h1 className="mx-auto max-w-[760px] text-balance text-[44px] font-extrabold leading-[1] tracking-[-0.035em] text-navy md:text-[76px]">
+        <h1 className={cn('mx-auto max-w-[760px]', HERO_H1_CLASS)}>
           Track All Your Parcels
           <br />
           in One Place

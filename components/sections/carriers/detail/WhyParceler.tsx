@@ -5,7 +5,7 @@ import { CheckIcon } from '@/components/ui/Icons'
 export function WhyParceler({ carrier }: { carrier: DirectoryCarrier }) {
   return (
     <section className="border-t border-border bg-bg py-16" data-reveal="zoom">
-      <div className="mx-auto max-w-[1160px] px-6">
+      <div className="mx-auto max-w-[1280px] px-6">
         <div className="text-xs font-bold uppercase tracking-wider text-orange">
           Why Parceler
         </div>

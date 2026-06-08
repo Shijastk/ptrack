@@ -1,12 +1,6 @@
 import Link from 'next/link'
-import {
-  CheckCircleIcon,
-  InfoIcon,
-  LightningIcon,
-  StarIcon,
-} from '@/components/ui/Icons'
-import { PageHero } from '@/components/ui/PageHero'
-import { LegalToc, type TocItem } from '@/components/legal/LegalToc'
+import { InfoIcon } from '@/components/ui/Icons'
+import { LegalShell } from '@/components/legal/LegalShell'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { buildPageMetadata } from '@/lib/seo/metadata'
 import { webPageLd } from '@/lib/seo/jsonLd'
@@ -22,203 +16,7 @@ export const metadata = buildPageMetadata({
 
 const LAST_UPDATED = 'May 13, 2026'
 
-const sections: (TocItem & { content: React.ReactNode })[] = [
-  {
-    id: 'introduction',
-    label: 'Introduction',
-    content: (
-      <p>
-        Parceler (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) provides a
-        parcel tracking service that lets you monitor shipments from 3,200+
-        carriers worldwide. This Privacy Policy explains what information we
-        collect, how we use it, and the choices you have when you use our
-        website and iOS application.
-      </p>
-    ),
-  },
-  {
-    id: 'information-we-collect',
-    label: 'Information We Collect',
-    content: (
-      <>
-        <p>
-          We only collect the information needed to provide tracking and
-          improve the service:
-        </p>
-        <ul className="mt-4 space-y-3">
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              <strong className="text-navy">Tracking data</strong> — the
-              tracking numbers and carrier names you enter to look up
-              shipments.
-            </span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              <strong className="text-navy">Device information</strong> —
-              anonymous identifiers, app version, operating system, and crash
-              reports used to keep the app stable.
-            </span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              <strong className="text-navy">Usage analytics</strong> —
-              aggregated information about which features are used most often,
-              with no personal identifiers attached.
-            </span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              <strong className="text-navy">Optional account details</strong>{' '}
-              — if you choose to save shipments to an account, the email
-              address you provide.
-            </span>
-          </li>
-        </ul>
-      </>
-    ),
-  },
-  {
-    id: 'how-we-use-information',
-    label: 'How We Use Your Information',
-    content: (
-      <>
-        <p>We use the data we collect to:</p>
-        <ul className="mt-4 space-y-3">
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>Fetch live status updates from carrier networks.</span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>Send you delivery notifications you have opted in to.</span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              Diagnose problems and improve the reliability of the app.
-            </span>
-          </li>
-          <li className="flex gap-3">
-            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange" />
-            <span>
-              Communicate important service updates such as outages or policy
-              changes.
-            </span>
-          </li>
-        </ul>
-        <p className="mt-6 flex items-start gap-3 border-l-2 border-orange pl-4 text-slate">
-          <InfoIcon className="mt-0.5 h-5 w-5 shrink-0 text-orange" />
-          <span>
-            <strong className="text-navy">We do not sell</strong> your personal
-            information to third parties, and we never use your tracking
-            history for advertising.
-          </span>
-        </p>
-      </>
-    ),
-  },
-  {
-    id: 'sharing-with-carriers',
-    label: 'Sharing With Carriers',
-    content: (
-      <p>
-        When you request tracking updates, we send the tracking number you
-        entered to the relevant carrier so it can return the latest status.
-        Carriers handle that information under their own privacy practices. We
-        share the minimum data needed to complete the lookup.
-      </p>
-    ),
-  },
-  {
-    id: 'data-retention',
-    label: 'Data Retention',
-    content: (
-      <p>
-        Quick lookups are kept only for as long as needed to return a result.
-        Tracking numbers saved to an account remain available until you remove
-        them or delete your account. Anonymous analytics may be retained in
-        aggregate form for service improvement.
-      </p>
-    ),
-  },
-  {
-    id: 'security',
-    label: 'Security',
-    content: (
-      <p>
-        We use industry-standard encryption in transit and at rest, follow the
-        principle of least privilege for internal access, and review our
-        security practices regularly. No system is perfectly secure, but we
-        work continuously to protect your data.
-      </p>
-    ),
-  },
-  {
-    id: 'your-rights',
-    label: 'Your Rights',
-    content: (
-      <p>
-        Depending on where you live, you may have the right to access, correct,
-        export, or delete the personal information we hold about you. You can
-        exercise these rights by contacting us at the address below. We will
-        respond within the timeframe required by applicable law.
-      </p>
-    ),
-  },
-  {
-    id: 'children',
-    label: 'Children',
-    content: (
-      <p>
-        Parceler is not directed to children under 13, and we do not knowingly
-        collect information from them. If you believe a child has provided us
-        with personal information, please contact us and we will delete it.
-      </p>
-    ),
-  },
-  {
-    id: 'changes',
-    label: 'Changes to This Policy',
-    content: (
-      <p>
-        We may update this Privacy Policy from time to time. When we make
-        material changes we will update the &quot;Last updated&quot; date and,
-        where appropriate, notify you in the app or by email.
-      </p>
-    ),
-  },
-  // {
-  //   id: 'contact',
-  //   label: 'Contact Us',
-  //   content: (
-  //     <p>
-  //       Questions about this policy or your data? Reach our team at{' '}
-  //       <a
-  //         href="mailto:support@parcelerapp.com"
-  //         className="font-semibold text-orange hover:underline"
-  //       >
-  //         support@parcelerapp.com
-  //       </a>
-  //       .
-  //     </p>
-  //   ),
-  // },
-]
-
-const promises = [
-  { icon: CheckCircleIcon, label: 'We never sell your data' },
-  { icon: LightningIcon, label: 'Encrypted in transit and at rest' },
-  { icon: StarIcon, label: 'You can access, export, or delete anytime' },
-]
-
 export default function PrivacyPolicyPage() {
-  const tocItems: TocItem[] = sections.map(({ id, label }) => ({ id, label }))
-
   return (
     <>
       <JsonLd
@@ -228,73 +26,311 @@ export default function PrivacyPolicyPage() {
           path: '/privacy-policy',
         })}
       />
-      <PageHero
-        ariaLabel="Privacy Policy"
-        tag="Your Privacy Matters"
-        tagIcon={<StarIcon className="h-3.5 w-3.5" aria-hidden="true" />}
-        title="Privacy"
-        titleAccent="Policy"
-        description="We respect your privacy and are committed to protecting the data you share with us while tracking your parcels."
-      >
-        <div className="mt-8 inline-flex items-center gap-2 text-xs font-medium text-muted">
-          <span className="h-1.5 w-1.5 rounded-full bg-green" />
-          Last updated <span className="text-navy">{LAST_UPDATED}</span>
-        </div>
+      <LegalShell title="Privacy Policy" lastUpdated={LAST_UPDATED}>
+        <p>
+            Parceler (hereinafter called &quot;Parceler&quot;, &quot;we&quot;,
+            &quot;our&quot;, or &quot;us&quot;) provides a parcel tracking service
+            that lets you monitor shipments from more than{' '}
+            <strong>3,200 carriers</strong> worldwide. We built Parceler on the
+            belief that keeping track of a package should be simple, and that your
+            privacy should never be the price of that simplicity. This Privacy
+            Policy explains, in plain language, what information we collect when
+            you use our website and iOS application, why we collect it, who we
+            share it with, and the choices you have along the way. By using the
+            Licensed Software, you agree to the collection and use of information
+            in accordance with this policy.
+          </p>
 
-        <ul className="mx-auto mt-8 flex max-w-[760px] flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-slate">
-          {promises.map(({ icon: Icon, label }) => (
-            <li key={label} className="inline-flex items-center gap-2">
-              <Icon className="h-4 w-4 text-orange" aria-hidden="true" />
-              {label}
+          <h2>Information We Collect</h2>
+          <p>
+            We try to collect as little as possible, and only what we genuinely
+            need to return a tracking result and keep the service running well.
+            The categories of information we collect are:
+          </p>
+          <ul>
+            <li>
+              <strong>Tracking data</strong> &mdash; the tracking numbers and
+              carrier names you enter to look up shipments, along with the status
+              history returned by carriers.
             </li>
-          ))}
-        </ul>
-      </PageHero>
+            <li>
+              <strong>Device information</strong> &mdash; anonymous identifiers,
+              app version, device model, operating system, and crash reports used
+              to keep the app stable across the many phones and browsers our users
+              rely on.
+            </li>
+            <li>
+              <strong>Usage analytics</strong> &mdash; aggregated information
+              about which features are used most often, with no personal
+              identifiers attached.
+            </li>
+            <li>
+              <strong>Optional account details</strong> &mdash; if you choose to
+              save shipments to an account, the email address you provide and the
+              shipments you save.
+            </li>
+          </ul>
 
-      <section className="px-6 pb-24 pt-16">
-        <div className="mx-auto grid max-w-[1100px] gap-x-16 gap-y-12 lg:grid-cols-[220px_minmax(0,1fr)]">
-          <aside className="hidden lg:block">
-            <div className="sticky top-24">
-              <LegalToc items={tocItems} />
-            </div>
-          </aside>
+          <h2>How We Collect Information</h2>
+          <p>Information reaches us in three ways:</p>
+          <ul>
+            <li>
+              <strong>Directly from you</strong> &mdash; when you type a tracking
+              number, create an account, or send us a message through our contact
+              form.
+            </li>
+            <li>
+              <strong>Automatically</strong> &mdash; through cookies, software
+              development kits, and similar technologies that record how the
+              website and app are being used.
+            </li>
+            <li>
+              <strong>From third parties</strong> &mdash; specifically the
+              carriers and logistics partners that send shipment status back to us
+              in response to the tracking numbers you ask about.
+            </li>
+          </ul>
 
-          <main className="min-w-0 max-w-[720px]">
-            <div className="text-[15px] leading-[1.8] text-slate">
-              {sections.map((section, index) => (
-                <section
-                  key={section.id}
-                  id={section.id}
-                  className="scroll-mt-24 border-t border-border first:border-t-0 first:pt-0 pt-10 pb-2"
-                >
-                  <div className="mb-5 flex items-baseline gap-3">
-                    <span className="text-xs font-semibold tabular-nums text-orange">
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                    <h2 className="text-2xl font-bold tracking-tight text-navy">
-                      {section.label}
-                    </h2>
-                  </div>
-                  <div className="text-[15px] leading-[1.8] text-slate">
-                    {section.content}
-                  </div>
-                </section>
-              ))}
-            </div>
-
-            <p className="mt-16 border-t border-border pt-8 text-center text-xs text-muted">
-              See also our{' '}
-              <Link
-                href="/terms-of-service"
-                className="font-semibold text-navy hover:text-orange"
-              >
-                Terms of Service
-              </Link>
-              .
+          <h2>How We Use Your Information</h2>
+          <p>The data we collect goes toward a short list of purposes:</p>
+          <ul>
+            <li>Fetch live status updates from carrier networks.</li>
+            <li>Send you the delivery notifications you have opted in to.</li>
+            <li>Diagnose problems and improve the reliability of the app.</li>
+            <li>
+              Communicate important service updates such as outages or changes to
+              this policy.
+            </li>
+          </ul>
+          <div className="legal-callout">
+            <InfoIcon className="h-5 w-5" aria-hidden="true" />
+            <p>
+              <strong>We do not sell</strong> your personal information to third
+              parties, and we never use your tracking history for advertising.
+              Your packages are your business, not a product we trade.
             </p>
-          </main>
-        </div>
-      </section>
+          </div>
+
+          <h2>Legal Bases for Processing</h2>
+          <p>
+            If you are in a region that requires us to name a legal basis for
+            handling your information &mdash; such as the European Economic Area
+            or the United Kingdom &mdash; we rely on one or more of the following,
+            depending on the situation:
+          </p>
+          <ul>
+            <li>
+              <strong>Performance of a contract</strong> &mdash; to return the
+              tracking results you ask for and to provide the account features you
+              sign up for.
+            </li>
+            <li>
+              <strong>Legitimate interests</strong> &mdash; to keep the Service
+              secure, diagnose problems, and understand in aggregate how Parceler
+              is used, where those interests are not overridden by your rights.
+            </li>
+            <li>
+              <strong>Consent</strong> &mdash; for optional things like delivery
+              notifications and certain cookies, which you are free to withdraw at
+              any time.
+            </li>
+            <li>
+              <strong>Legal obligation</strong> &mdash; where the law requires us
+              to retain or disclose certain information.
+            </li>
+          </ul>
+
+          <h2>Cookies and Tracking Technologies</h2>
+          <p>
+            Like most websites and apps, we use cookies and similar technologies
+            to keep you signed in, remember your preferences, measure performance,
+            and understand how the service is used. You can control or disable
+            cookies through your browser settings, though you may find that some
+            features no longer behave as intended without them. What we do{' '}
+            <mark>not</mark> do is use your tracking history to build advertising
+            profiles, and we do not allow third-party ad networks to follow you
+            across other websites by way of our service.
+          </p>
+
+          <p>The cookies and similar technologies we use fall into a few groups:</p>
+          <ul>
+            <li>
+              <strong>Strictly necessary</strong> &mdash; required for the site to
+              function, such as remembering your session and keeping it secure.
+              These cannot be switched off through our interface.
+            </li>
+            <li>
+              <strong>Preference</strong> &mdash; remember choices you make, like
+              your language or the carriers you look up most often.
+            </li>
+            <li>
+              <strong>Analytics</strong> &mdash; help us count visits and see which
+              features are used, always in aggregate, so we can improve the
+              Service.
+            </li>
+          </ul>
+
+          <h2>Analytics and Service Providers</h2>
+          <p>
+            We rely on a small number of trusted providers to host our
+            infrastructure, deliver notifications, and measure performance. These
+            partners process information <strong>only on our behalf</strong>, under
+            contracts that limit what they may do with it, and they are not
+            permitted to use your data for their own purposes. We do not run
+            third-party advertising networks on Parceler, and we do not let
+            advertisers track you across other sites through our service.
+          </p>
+
+          <h2>Push Notifications and Communications</h2>
+          <p>
+            If you opt in, we send push notifications and emails about the
+            shipments you are tracking &mdash; delivery updates, exceptions, and
+            the occasional important notice about the Service. You can turn these
+            off at any time from your device settings or by using the unsubscribe
+            link in any email. We will still send the rare message we are legally
+            required to send, such as a material change to this policy.
+          </p>
+
+          <h2>Sharing and Disclosure</h2>
+          <p>
+            We share information only in a few limited situations, and never for
+            money:
+          </p>
+          <ul>
+            <li>
+              <strong>Carriers</strong> &mdash; when you request tracking updates,
+              we pass the tracking number you entered to the relevant carrier so
+              it can return the latest status. From that point the carrier handles
+              the information under its own privacy practices.
+            </li>
+            <li>
+              <strong>Service providers</strong> &mdash; the vendors that host our
+              infrastructure, deliver notifications, or help us analyze usage, each
+              bound by confidentiality obligations.
+            </li>
+            <li>
+              <strong>Legal reasons</strong> &mdash; when required by law,
+              regulation, or legal process, or where doing so is necessary to
+              protect the rights, safety, and property of our users or of Parceler.
+            </li>
+            <li>
+              <strong>Business transfers</strong> &mdash; in connection with a
+              merger, acquisition, or sale of assets, with notice to you as
+              required by law.
+            </li>
+          </ul>
+
+          <h2>Third-Party Services and Links</h2>
+          <p>
+            Parceler depends on third-party carriers, and our pages may link out
+            to external websites or services that we do not control. This Privacy
+            Policy does not extend to those third parties, so we encourage you to
+            read the privacy practices of any carrier or website you interact with
+            through Parceler.
+          </p>
+
+          <h2>International Data Transfers</h2>
+          <p>
+            We operate globally, which means the information we collect may be
+            processed and stored in countries other than your own, where the rules
+            around data protection can differ from those at home. Wherever your
+            data happens to be processed, we apply appropriate safeguards designed
+            to protect it consistently with this policy and with applicable law.
+          </p>
+
+          <h2>Data Retention</h2>
+          <p>
+            Quick lookups are kept only for as long as it takes to return a
+            result. Tracking numbers you save to an account stay available until
+            you remove them or delete the account itself. Anonymous analytics may
+            live on a while longer in aggregate form so we can study trends over
+            time, but we <strong>delete or anonymize</strong> personal information
+            once it is no longer needed for the purposes described here.
+          </p>
+
+          <h2>Security</h2>
+          <p>
+            We protect your data with industry-standard encryption both in transit
+            and at rest, we follow the principle of least privilege so that
+            internal access is limited to those who need it, and we review our
+            security practices on a regular basis. No system is ever perfectly
+            secure, and we will not pretend otherwise, but we work continuously to
+            keep the gap between &quot;very secure&quot; and &quot;perfect&quot; as
+            small as we can.
+          </p>
+
+          <h2>Your Rights and Choices</h2>
+          <p>
+            Depending on where you live, you may have the right to access,
+            correct, export, restrict, or delete the personal information we hold
+            about you, and to object to certain kinds of processing. Where we rely
+            on your consent to use your data, you are free to withdraw it at any
+            time. You can exercise any of these rights by getting in touch with us;
+            we will respond within the timeframe the law requires, and we will
+            never treat you differently for having asked.
+          </p>
+
+          <h2>Your Rights in the European Economic Area and the UK</h2>
+          <p>
+            If you are located in the EEA, the UK, or another region with similar
+            laws, you have the right to access the personal data we hold about you,
+            to have it corrected or erased, to restrict or object to how we process
+            it, and to receive a copy in a portable format. Where we process your
+            data on the basis of consent, you may withdraw that consent at any
+            time. You also have the right to lodge a complaint with your local data
+            protection authority, though we hope you will give us the chance to put
+            things right first.
+          </p>
+
+          <h2>Your Rights in California</h2>
+          <p>
+            If you are a California resident, the CCPA and CPRA give you the right
+            to know what personal information we collect and how we use it, to
+            request access to or deletion of that information, and to correct
+            inaccuracies. You also have the right not to be discriminated against
+            for exercising these rights. Because we{' '}
+            <strong>do not sell or share</strong> personal information as those
+            terms are defined under California law, there is no &quot;Do Not
+            Sell&quot; action for you to take &mdash; but you are welcome to contact
+            us with any request all the same.
+          </p>
+
+          <h2>Do Not Track</h2>
+          <p>
+            Some browsers offer a &quot;Do Not Track&quot; signal. Because there is
+            still no agreed industry standard for how to interpret it, Parceler
+            does not currently respond to these signals differently. We do, however,
+            limit tracking to what the service genuinely needs, regardless of the
+            signal your browser sends.
+          </p>
+
+          <h2>Children&rsquo;s Privacy</h2>
+          <p>
+            Parceler is not directed to children under 13, and we do not knowingly
+            collect information from them. If you believe a child has provided us
+            with personal information, please contact us and we will delete it
+            promptly.
+          </p>
+
+          <h2>Changes to This Policy</h2>
+          <p>
+            We may revise this Privacy Policy from time to time as our service
+            evolves. When we make material changes we will update the &quot;Last
+            updated&quot; date at the top and, where it is appropriate, let you
+            know in the app or by email. Continuing to use Parceler after an update
+            means you accept the revised policy.
+          </p>
+
+          <h2>Contact Us</h2>
+          <p>
+            If you have questions about this policy or about the data we hold,
+            reach our team through our{' '}
+            <Link href="/contact">contact page</Link> and we will be glad to help.
+            You can also read the{' '}
+            <Link href="/terms-of-service">Terms of Service</Link> that govern your
+            use of Parceler.
+          </p>
+      </LegalShell>
     </>
   )
 }

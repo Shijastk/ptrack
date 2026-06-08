@@ -14,7 +14,7 @@ export const FeatureRows = () => {
             aria-labelledby={`${row.id}-title`}
             data-reveal={reversed ? 'right' : 'left'}
           >
-            <div className="mx-auto grid max-w-[1160px] grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-16">
+            <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-16">
               <div className={cn('w-full', reversed && 'lg:order-2')}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img

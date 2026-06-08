@@ -44,7 +44,7 @@ export const FromBlog = () => {
       className="bg-bg px-6 py-24"
       aria-labelledby="from-blog-title"
     >
-      <div className="mx-auto max-w-[1100px]">
+      <div className="mx-auto max-w-[1280px]">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-[560px]">
             <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-muted">

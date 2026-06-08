@@ -133,7 +133,7 @@ The market splits into two camps. Parceler is in the **consumer SEO** camp (free
 3. **Embeddable tracking widget** — drives backlinks + B2B leads.
 4. **Barcode / QR / shipping-label generator.**
 5. **Address validator.**
-6. Promote existing tools harder (format detector, transit, dim-weight, currency, multi-hop) with dedicated landing pages.
+6. Promote existing tools harder (format detector, transit, dim-weight, customs duty) with dedicated landing pages.
 
 ### C) Content / guides
 1. **Tracking-state FAQ** — "what does in transit / customs clearance / exception mean."

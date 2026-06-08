@@ -9,7 +9,7 @@ export const Footer = () => {
       className="bg-navy px-6 pb-8 pt-16 text-[#94A3B8] max-[600px]:px-4"
       role="contentinfo"
     >
-      <div className="mx-auto max-w-[1160px]">
+      <div className="mx-auto max-w-[1280px]">
         <div className="mb-12 grid grid-cols-[1.6fr_1fr_1fr_1fr_1.4fr] gap-10 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1">
           <div>
             <Logo white />
