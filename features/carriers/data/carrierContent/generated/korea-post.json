@@ -1,0 +1,87 @@
+{
+  "slug": "korea-post",
+  "intro": "Korea Post (우정사업본부) is South Korea's national postal operator, and if you've ordered K-beauty, fashion, or electronics from a Korean seller, there's a good chance your package left the country in its hands. Whether you're tracking a domestic 등기 (registered) letter inside Korea or an EMS parcel headed overseas, this page helps you follow it. Drop a Korea Post number into Parceler and we'll pull the latest scan for you.",
+  "aboutLong": "Korea Post is the postal arm of South Korea's Ministry of Science and ICT, operating through thousands of post offices nationwide. Beyond letters and parcels, it's unusually diverse for a postal service — it also runs postal banking and insurance operations, which is why a Korean post office handles far more than mail. For international shoppers, the most familiar face of Korea Post is EMS (Express Mail Service), its premium cross-border product that links South Korea to most of the world.\n\nA typical export parcel is collected and processed at a regional mail center, cleared through outbound customs (often via the Incheon International Post Office), then flown to the destination country where the local postal operator — USPS, Royal Mail, Japan Post, and so on — takes over for final delivery. That handoff is exactly why a tracking number can look \"stuck\" for a few days: it's mid-air or sitting in a customs queue between two postal systems. Parceler stitches both sides of that journey together so you don't have to check two websites.",
+  "services": [
+    {
+      "name": "EMS (Express Mail Service)",
+      "blurb": "Korea Post's fastest international option, with priority handling and end-to-end tracking to most countries — the service most overseas buyers see on their parcels."
+    },
+    {
+      "name": "International Parcel & K-Packet",
+      "blurb": "More economical cross-border shipping for small ecommerce items, including the trackable K-Packet format favored by Korean online sellers."
+    },
+    {
+      "name": "Registered Mail (등기)",
+      "blurb": "Domestic letters and documents sent with a signature on delivery and full tracking inside South Korea."
+    },
+    {
+      "name": "Domestic Parcel (택배)",
+      "blurb": "Standard ground parcel delivery within Korea, typically arriving in one to two days between major cities."
+    },
+    {
+      "name": "International Express Documents",
+      "blurb": "Time-sensitive paperwork and small documents sent abroad under EMS with expedited customs handling."
+    }
+  ],
+  "facts": {
+    "hq": "Sejong, South Korea",
+    "shippingTypes": [
+      "EMS international express",
+      "International parcel / K-Packet",
+      "Domestic parcel (택배)",
+      "Registered mail (등기)"
+    ],
+    "trackingFormatNote": "International EMS and registered items use the standard UPU 13-character format: two letters, nine digits, then a 2-letter country code ending in KR (e.g. EE123456789KR). EMS often begins with EE, K-Packet items with EH or similar prefixes. Domestic parcels use a longer all-numeric number."
+  },
+  "trackingGuide": [
+    "Find your tracking number — for international items it's a 13-character code ending in KR (like EE123456789KR), usually in your seller's shipping confirmation.",
+    "Go to the Korea Post website at epost.go.kr (there's an English option in the top menu if the page loads in Korean).",
+    "Open the parcel tracking / 'Track & Trace' box on the homepage and choose domestic or international (EMS) depending on your item.",
+    "Enter your number exactly as shown, with no spaces, and submit to see the latest scans and location.",
+    "If the item has left Korea, also check tracking on the destination country's postal site — or just paste the number into Parceler to see both legs in one timeline."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Korea Post tracking number look like?",
+      "a": "International items use the global 13-character format: two letters, nine digits, and a country code ending in KR — for example EE123456789KR. EMS shipments commonly start with EE. Domestic-only parcels within Korea use a longer string of digits instead."
+    },
+    {
+      "q": "How long does Korea Post EMS take to deliver internationally?",
+      "a": "EMS to nearby Asian countries often arrives in about 2–4 business days, while destinations in North America and Europe typically take roughly 4–7 business days once the parcel clears customs. Customs holds, peak shopping seasons, and remote delivery areas can add several days."
+    },
+    {
+      "q": "My Korea Post tracking hasn't updated in days — is my parcel lost?",
+      "a": "Usually no. The most common silent gap is when a parcel has left Korea but the destination postal carrier hasn't scanned it yet, or it's sitting in customs. International handoffs routinely go 3–5 days without a scan. If there's no movement after about two weeks, contact the seller or Korea Post to open an inquiry."
+    },
+    {
+      "q": "Why is my package stuck in customs?",
+      "a": "Outbound items pass through Korean customs (often the Incheon International Post Office) and then through the destination country's customs, which is where most delays happen. Inbound duties, taxes, or paperwork checks can pause a parcel until they're resolved — the receiving country's customs, not Korea Post, controls that step."
+    },
+    {
+      "q": "Can I track a Korea Post parcel after it leaves South Korea?",
+      "a": "Yes. The same 13-character EMS number is recognized by the destination postal operator (such as USPS, Royal Mail, or Canada Post), so you can track it on their site once it arrives. Parceler links both legs automatically so you don't have to switch between websites."
+    },
+    {
+      "q": "What does 'Dispatch from outward office of exchange' mean?",
+      "a": "It means your parcel has cleared Korea's outbound processing and is on its way to the destination country — essentially, it has left South Korea. The next meaningful scan usually appears when it reaches the receiving country's import facility."
+    },
+    {
+      "q": "Where can I track a Korea Post shipment?",
+      "a": "You can track directly on Korea Post's official site, epost.go.kr, using its parcel/EMS tracking box. If your number ends in KR and crosses borders, Parceler is often easier because it follows the package through both the Korean and the destination carrier in a single view."
+    },
+    {
+      "q": "How do I contact Korea Post about a missing or delayed parcel?",
+      "a": "Korea Post's customer service can be reached by phone within Korea (the 1588-1300 line) and through inquiry forms on epost.go.kr. For overseas orders, it's often faster to ask the seller to file the inquiry, since the sender is the one who can claim an EMS parcel."
+    },
+    {
+      "q": "What's the difference between EMS and K-Packet from Korea Post?",
+      "a": "EMS is the premium express service with the fastest transit and full tracking, while K-Packet is a cheaper option for lightweight ecommerce parcels that's slower but still trackable. Korean online sellers often choose K-Packet to keep shipping costs down on small items."
+    },
+    {
+      "q": "Is Korea Post tracking available in English?",
+      "a": "Yes. The epost.go.kr website offers an English interface, and EMS tracking results are shown in English. If your search lands on a Korean page, look for the language option in the top navigation."
+    }
+  ],
+  "reviewed": true
+}

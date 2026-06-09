@@ -1,0 +1,88 @@
+{
+  "slug": "ecom-express",
+  "intro": "If you've ever ordered from an Indian online store and watched the package work its way through Tier-2 and Tier-3 towns, there's a good chance Ecom Express handled the last mile. Built specifically for the demands of Indian e-commerce, it's the name you'll often see on shipments from marketplaces and D2C brands rather than personal letters or international freight. Paste your AWB number below and Parceler will pull the latest scan, so you don't have to hunt for the right tracking page.",
+  "aboutLong": "Ecom Express is an Indian third-party logistics company founded in 2012 and headquartered in Gurugram, Haryana. It was created from the ground up to serve the country's e-commerce boom, rather than being a repurposed traditional courier, and its reach is one of its biggest selling points: it delivers deep into smaller cities, towns and rural pin codes that many other carriers historically skipped. Its customers are overwhelmingly online sellers, marketplaces and direct-to-consumer brands, which is why most people encounter Ecom Express as the carrier behind a shopping order rather than something they book themselves.\n\nA typical Ecom Express parcel starts at a seller's warehouse or a fulfillment center, gets picked up and routed through the company's hub-and-spoke network of processing centers, then moves to a local delivery station near the recipient before a field executive completes the final hop. Cash-on-delivery and reverse pickups (returns) are a core part of how it operates, reflecting Indian shopping habits. Each shipment is identified by an AWB (Air Way Bill) number assigned at booking, which is what you use to follow its journey.",
+  "services": [
+    {
+      "name": "E-commerce delivery (forward)",
+      "blurb": "The core of the business: getting marketplace and D2C orders from seller warehouses to buyers' doorsteps across India."
+    },
+    {
+      "name": "Reverse logistics & returns",
+      "blurb": "Picking up items customers want to send back and routing them to the seller, a heavily used service given India's return rates."
+    },
+    {
+      "name": "Cash on delivery (COD)",
+      "blurb": "Collecting payment at the doorstep and remitting it to sellers, which remains a major payment method for Indian online shoppers."
+    },
+    {
+      "name": "Deep-reach / rural distribution",
+      "blurb": "Coverage extending into Tier-2, Tier-3 towns and remote pin codes where many carriers don't deliver."
+    },
+    {
+      "name": "Fulfillment & warehousing",
+      "blurb": "Storage, inventory and order-processing services for sellers who want Ecom Express to manage stock close to demand."
+    }
+  ],
+  "facts": {
+    "founded": "2012",
+    "hq": "Gurugram, Haryana, India",
+    "shippingTypes": [
+      "E-commerce delivery",
+      "Returns / reverse pickup",
+      "Cash on delivery",
+      "Fulfillment / warehousing"
+    ],
+    "trackingFormatNote": "Shipments are tracked by an AWB (Air Way Bill) number assigned at booking, commonly a numeric string of around 10-14 digits. Sellers may also reference an order ID, but the AWB is what the tracking system needs."
+  },
+  "trackingGuide": [
+    "Find your AWB (Air Way Bill) number — it's in the shipping confirmation email or SMS from the seller, or on the order page of the store you bought from.",
+    "Go to the Ecom Express website at ecomexpress.in and open the Track Shipment box on the homepage.",
+    "Enter your AWB number into the tracking field (you can usually check more than one at a time by separating numbers with commas).",
+    "Submit to see the latest scan, current status and the location your parcel last moved through.",
+    "If you'd rather not switch between carriers, paste the same AWB number into Parceler to follow it alongside your other shipments in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Ecom Express tracking (AWB) number look like?",
+      "a": "It's the Air Way Bill number assigned when your order is booked, usually a numeric string in the range of roughly 10 to 14 digits. You'll find it in the seller's dispatch email or SMS, or on the order details page of the store. The seller's own order ID is different from the AWB, so make sure you're entering the AWB when tracking."
+    },
+    {
+      "q": "Where do I get my AWB number if the seller didn't send one?",
+      "a": "Check your order/shipping confirmation email and any SMS or WhatsApp updates first. If it's still missing, log into your account on the store where you ordered and open the order details — the courier and AWB are usually listed there once the item ships. The marketplace's customer support can also retrieve it for you."
+    },
+    {
+      "q": "My Ecom Express tracking isn't updating — what's going on?",
+      "a": "Scans update when a parcel physically moves through a hub or delivery station, so gaps of a day or two are normal, especially between long-haul legs or for deliveries into smaller towns. Newly booked shipments can also take time to show their first scan. If there's no movement for several days, contact the seller (who is Ecom Express's actual client) or Ecom Express support with your AWB."
+    },
+    {
+      "q": "How long does Ecom Express take to deliver?",
+      "a": "There's no single number — it depends on the distance and the destination pin code. Deliveries within the same metro can land in a couple of days, while shipments to Tier-2/Tier-3 towns or remote pin codes typically take longer. The seller's checkout estimate plus your live tracking scans are the best guide for your specific order."
+    },
+    {
+      "q": "What does 'out for delivery' mean on Ecom Express?",
+      "a": "It means your parcel has reached the local delivery station and a field executive is carrying it on their route that day. For COD orders, keep the cash or payment ready. If you miss the attempt, Ecom Express generally retries on following days before the shipment is held or returned to origin."
+    },
+    {
+      "q": "Does Ecom Express handle international or customs shipments?",
+      "a": "Ecom Express is built around domestic Indian e-commerce, so it is not an international courier in the way DHL or FedEx are, and you won't typically deal with customs through it. If your order came from overseas, an international carrier usually handles the cross-border and customs leg and may hand it to a domestic partner for final delivery — check who actually issued your tracking number."
+    },
+    {
+      "q": "What is reverse pickup and how do I track a return?",
+      "a": "Reverse pickup is when Ecom Express collects an item you're returning and sends it back to the seller. The return gets its own AWB number, separate from your original delivery — use that one to track the pickup and its progress back to the warehouse."
+    },
+    {
+      "q": "How do I contact Ecom Express about a problem?",
+      "a": "Ecom Express has a customer support section on ecomexpress.in with contact options and a complaint/query form, and you can reach out with your AWB number ready. Because sellers are the direct customers, raising the issue with the store you bought from often resolves things faster, since they can escalate on your behalf."
+    },
+    {
+      "q": "Can I track multiple Ecom Express parcels at once?",
+      "a": "Yes — the track box on ecomexpress.in lets you enter several AWB numbers together, usually separated by commas. If you're juggling orders from different carriers, Parceler lets you watch all of them, including Ecom Express, from a single dashboard."
+    },
+    {
+      "q": "Why was my Ecom Express parcel returned to origin (RTO)?",
+      "a": "RTO usually happens after failed delivery attempts, a refused or unreachable recipient, an incorrect or incomplete address, or unpaid COD. If you see an RTO status and still want the item, contact the seller quickly — they may be able to re-ship or arrange redelivery before it completes its journey back."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "lasership",
+  "intro": "If a package showed up at your door from an online order and the tracking said \"LaserShip,\" you ran into one of the largest last-mile delivery networks on the U.S. East Coast. LaserShip specializes in the final leg of the journey — picking up bulk e-commerce shipments from retailers and getting them to your doorstep fast, often with same-day or next-day speed. Now operating under the OnTrac brand after a 2021 merger, it still handles a huge share of online purchases east of the Mississippi. Track any LaserShip number here on Parceler in one place.",
+  "aboutLong": "LaserShip started in 1986 as a same-day courier and grew into a regional last-mile carrier focused on the eastern United States. Rather than running a coast-to-coast network like the national giants, it built dense delivery coverage across the Eastern Seaboard, the Mid-Atlantic, the Southeast, and the Midwest — the kind of regional density that lets retailers offer one- and two-day delivery without paying national parcel rates. In 2021 LaserShip merged with West Coast carrier OnTrac, and the combined company has since unified its operations under the OnTrac name, giving it near-nationwide reach.\n\nYou almost never choose LaserShip yourself. Instead, a retailer hands off your order to LaserShip for the \"last mile\": the package travels through a regional sortation facility, gets loaded onto a local delivery van, and arrives at your address — frequently the same evening or the next day. Because it's a delivery-focused carrier, most people only see the LaserShip name when their order confirmation or tracking page hands them a LaserShip number, which is exactly where Parceler helps by letting you follow it alongside your other shipments.",
+  "services": [
+    {
+      "name": "Last-Mile E-Commerce Delivery",
+      "blurb": "LaserShip's core business: taking bulk shipments from online retailers and delivering individual orders to residential doorsteps across the eastern U.S."
+    },
+    {
+      "name": "Next-Day & 2-Day Delivery",
+      "blurb": "Its regional density lets partner retailers promise fast one- and two-day delivery windows without national-carrier pricing."
+    },
+    {
+      "name": "Same-Day Delivery",
+      "blurb": "A nod to its courier roots, LaserShip offers same-day service in select metro markets for time-sensitive retail and B2B shipments."
+    },
+    {
+      "name": "Returns Logistics",
+      "blurb": "LaserShip handles reverse logistics for retailers, picking up and routing customer returns back through its network."
+    }
+  ],
+  "facts": {
+    "founded": "1986",
+    "hq": "Vienna, Virginia, United States",
+    "countriesServed": "1",
+    "shippingTypes": [
+      "Last-mile e-commerce delivery",
+      "Next-day & 2-day delivery",
+      "Same-day delivery",
+      "Returns"
+    ],
+    "trackingFormatNote": "LaserShip tracking numbers usually begin with the letters \"LX\" or \"LE\" followed by a string of digits (commonly 9-11 characters total), though formats vary by retailer. Since the OnTrac merger you may also see OnTrac-style numeric tracking IDs.",
+    "supportHours": "Customer support is generally available during U.S. business hours on weekdays; LaserShip directs most package questions through its website rather than a public call center."
+  },
+  "trackingGuide": [
+    "Find your LaserShip tracking number in your order or shipping confirmation email — it often starts with \"LX\" or \"LE\" followed by digits.",
+    "Go to lasership.com (which now routes to the OnTrac tracking experience) and locate the \"Track\" box near the top of the page.",
+    "Paste your tracking number into the box and submit to pull up the latest scan and status.",
+    "Review the timeline for status events like \"In Transit,\" \"Out for Delivery,\" or \"Delivered.\"",
+    "For one view across all your couriers, enter the same LaserShip number on Parceler and follow it next to your other shipments."
+  ],
+  "faqs": [
+    {
+      "q": "Why is my package being delivered by LaserShip when I never chose them?",
+      "a": "LaserShip is a last-mile carrier that retailers hand your order off to for the final leg of delivery. You don't pick LaserShip — the store does, usually to offer fast regional one- or two-day shipping in the eastern U.S. Your retailer's tracking will point you to a LaserShip number."
+    },
+    {
+      "q": "What does a LaserShip tracking number look like?",
+      "a": "They commonly start with \"LX\" or \"LE\" followed by a run of digits, typically 9-11 characters in all. Since LaserShip merged with OnTrac, you may also encounter OnTrac-style numeric IDs, and the exact format can vary depending on the retailer that created the label."
+    },
+    {
+      "q": "How long does LaserShip take to deliver?",
+      "a": "Most LaserShip deliveries land within one to three days of shipping, and in its dense East Coast markets next-day or even same-day delivery is common. The actual window depends on the service level your retailer selected and how far you are from the nearest LaserShip facility."
+    },
+    {
+      "q": "My LaserShip tracking isn't updating — what should I do?",
+      "a": "Scans can pause for a day or two while a package sits at a sortation hub or moves between facilities, which is normal. If there's no movement for several days or the date has slipped well past the estimate, contact the retailer you ordered from first — as the carrier's customer, they can open an investigation with LaserShip on your behalf."
+    },
+    {
+      "q": "Does LaserShip handle international or customs shipments?",
+      "a": "No. LaserShip is a U.S. domestic last-mile carrier and does not clear customs or deliver internationally. If your order is coming from overseas, an international carrier handles the customs and import legs, then often hands the package to LaserShip only for the final domestic delivery."
+    },
+    {
+      "q": "Is LaserShip the same as OnTrac now?",
+      "a": "Effectively, yes. LaserShip merged with OnTrac in 2021, and the combined company has been operating under the OnTrac brand. You may still see the LaserShip name on older labels and retailer tracking pages, but the network behind it is now OnTrac."
+    },
+    {
+      "q": "What does \"Out for Delivery\" mean on LaserShip tracking?",
+      "a": "It means your package has been loaded onto a local delivery van and should arrive that same day, often by the evening. LaserShip delivers later into the day than some carriers, so don't worry if it hasn't shown up by mid-afternoon."
+    },
+    {
+      "q": "How do I contact LaserShip about a missing or late package?",
+      "a": "LaserShip routes most package inquiries through its website rather than a public phone line. For a specific order, the fastest path is usually to contact the retailer you bought from, since they hold the carrier account and can escalate directly. You can keep an eye on the latest scans here on Parceler in the meantime."
+    },
+    {
+      "q": "Can I track a LaserShip package on Parceler?",
+      "a": "Yes. Enter your LaserShip tracking number on Parceler and we'll pull the latest status, so you can follow it alongside packages from other carriers without bouncing between separate tracking sites."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "pos-malaysia",
+  "intro": "Pos Malaysia is the country's national postal operator, and odds are if you've bought something from a local Shopee or Lazada seller, it arrived via Pos Laju or registered mail. It's the carrier that reaches every poskod from KL to rural Sabah. Drop your consignment number below and Parceler pulls the latest Pos Malaysia scan without you hunting through their tracking page.",
+  "aboutLong": "Pos Malaysia traces its roots back to the postal service of the British colonial era and has operated as the country's designated universal postal provider for well over a century, with its modern corporate form (Pos Malaysia Berhad) listed on Bursa Malaysia. From its national hub network anchored around Kuala Lumpur and the major Pos Malaysia processing centres, it runs the widest last-mile footprint in the country — thousands of post offices, Pos Laju outlets, and pos-mini agents — making it the default delivery arm for a huge share of domestic e-commerce.\n\nA typical Pos Malaysia parcel is collected or dropped at a counter, sorted at a regional Mel & Bungkusan or Pos Laju hub, then handed to a local postman or courier rider for the final leg to your address or the nearest pickup point. Inbound international items are routed through Malaysia's gateway facility, cleared by Customs, and then injected into the same domestic network — which is why the last few scans on an overseas parcel will read like a normal Pos Laju delivery.",
+  "services": [
+    {
+      "name": "Pos Laju (now branded under Pos Malaysia courier)",
+      "blurb": "The flagship next-day-ish domestic courier service most Malaysians know by name, used for the bulk of online-shopping parcels with door delivery and outlet pickup."
+    },
+    {
+      "name": "Registered Mail (Pos Daftar)",
+      "blurb": "Trackable mail for documents and small items where you want a signature and a record, popular for official letters and low-value goods."
+    },
+    {
+      "name": "International Parcel & EMS",
+      "blurb": "Outbound shipping worldwide via standard air/surface parcels and the faster EMS service, plus handling of inbound foreign mail through Malaysia's customs gateway."
+    },
+    {
+      "name": "PosLaju eCommerce & business solutions",
+      "blurb": "Bulk pickup, fulfilment and integration aimed at marketplace sellers and SMEs shipping in volume."
+    },
+    {
+      "name": "Standard Mail & Bungkusan",
+      "blurb": "Everyday letter post and economy parcel post for non-urgent items across Peninsular and East Malaysia."
+    }
+  ],
+  "facts": {
+    "hq": "Kuala Lumpur, Malaysia",
+    "shippingTypes": [
+      "Domestic courier (Pos Laju)",
+      "Registered mail",
+      "International parcel / EMS",
+      "Standard mail & parcel post",
+      "eCommerce fulfilment"
+    ],
+    "trackingFormatNote": "Pos Malaysia tracking/consignment numbers usually follow the 13-character UPU format: two letters, nine digits, then two letters ending in 'MY' (e.g. ER123456789MY). EMS items often start with E, registered items with R; domestic Pos Laju parcels may also carry a longer numeric reference."
+  },
+  "trackingGuide": [
+    "Find your 13-character tracking number — it's on the Pos Malaysia receipt, the parcel label, or the shipping confirmation from the seller (often ending in 'MY').",
+    "Go to pos.com.my and look for the 'Track & Trace' box on the homepage, or open the dedicated tracking page from the top menu.",
+    "Type or paste the consignment number into the track box; you can usually enter several numbers separated by commas to check multiple parcels at once.",
+    "Submit and read the scan history — each line shows the date, location and status as the item moves through Pos Malaysia's sorting and delivery network.",
+    "Skip the back-and-forth: paste the same number into Parceler and we'll keep the Pos Malaysia status updated alongside any other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Pos Malaysia tracking number look like?",
+      "a": "Most are 13 characters in the international UPU format: two letters, nine digits, and two ending letters — almost always 'MY' since they originate in Malaysia, e.g. ER123456789MY. EMS/express items tend to start with E and registered mail with R. Some domestic Pos Laju parcels instead use a longer all-numeric reference printed on the label."
+    },
+    {
+      "q": "How long does Pos Malaysia delivery take?",
+      "a": "Within Peninsular Malaysia, Pos Laju courier items commonly arrive in 1-3 working days, while delivery to and within East Malaysia (Sabah/Sarawak) and rural areas can take a few days longer. Standard mail and economy parcel post are slower, and these are estimates rather than guarantees — peak seasons and remote poskods add time."
+    },
+    {
+      "q": "My Pos Malaysia tracking is not updating — what's wrong?",
+      "a": "Long gaps usually mean the parcel is sitting between scans (in transit, in a sorting hub, or awaiting customs clearance) rather than lost. Brand-new numbers can take 24-48 hours to appear in the system after the seller ships. If there's been no movement for several days beyond the expected window, contact Pos Malaysia with your consignment number. Parceler keeps polling for new scans so you don't have to refresh the site yourself."
+    },
+    {
+      "q": "How do I track an international parcel coming through Pos Malaysia?",
+      "a": "Inbound items are handed to Pos Malaysia after arriving in the country and clearing Customs, so the early scans may show the origin carrier and the later ones show Pos Malaysia's gateway, customs, and domestic delivery steps. Use the same MY tracking number on pos.com.my — and if the parcel started overseas, Parceler can stitch the origin carrier and the Pos Malaysia leg into one timeline."
+    },
+    {
+      "q": "Why is my parcel stuck in customs with Pos Malaysia?",
+      "a": "Inbound international goods may be held for duty/SST assessment or inspection by Malaysian Customs. If tax is due, you'll typically be notified to pay before release, and the parcel only moves again once cleared. This is a customs step, not a Pos Malaysia delay, though Pos Malaysia handles the handover and final delivery."
+    },
+    {
+      "q": "What does 'item attempted delivery' or 'undelivered' mean on Pos Malaysia tracking?",
+      "a": "It means the postman or rider tried to deliver but couldn't — no one to receive it, address issue, or a redirect to the nearest Pos Malaysia outlet/Pos Laju centre for pickup. Check the scan for an outlet name, and bring your ID and tracking number to collect, or arrange redelivery."
+    },
+    {
+      "q": "Can I track multiple Pos Malaysia parcels at once?",
+      "a": "Yes — the Track & Trace box on pos.com.my accepts several consignment numbers separated by commas. If you're juggling parcels from different carriers as well, Parceler lets you watch them all on one dashboard instead of logging each number into separate sites."
+    },
+    {
+      "q": "How do I contact Pos Malaysia about a delayed or lost parcel?",
+      "a": "Pos Malaysia has a customer care line and online enquiry/complaint forms on pos.com.my, and you can also raise issues at a physical post office or Pos Laju outlet. Always have your 13-character tracking number ready — it's the fastest way for them to locate the item's scan history."
+    },
+    {
+      "q": "Is Pos Laju the same as Pos Malaysia?",
+      "a": "Pos Laju is the well-known express courier brand operated by Pos Malaysia, so when a seller says your order ships 'by Pos Laju', it's moving through Pos Malaysia's network. The company has been consolidating its courier services under the Pos Malaysia name, but the Pos Laju brand is still widely used by shoppers and sellers."
+    },
+    {
+      "q": "My tracking number won't work on the Pos Malaysia site — what should I do?",
+      "a": "Double-check for typos and confirm it really is a Pos Malaysia number (it usually ends in MY). Freshly created labels may not be scanned into the system for a day or two. If it still fails after that, ask the seller to confirm the shipment was actually lodged — and you can paste it into Parceler, which will detect the carrier and start tracking once the first scan lands."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "deutsche-post",
+  "intro": "Deutsche Post is Germany's national postal service and the letter-and-parcel arm of the wider Deutsche Post DHL Group. If you've bought something from a German seller, signed up for a German magazine, or received a small packet from across the EU, there's a good chance it travelled the last leg through Deutsche Post's Briefzentren and your local Zusteller. Track it here on Parceler without bouncing between the German-language Sendungsverfolgung and DHL's portal.",
+  "aboutLong": "Deutsche Post traces its roots back to the German imperial postal system and today operates as the mail division of Deutsche Post DHL Group, headquartered in Bonn. It is the dominant letter carrier in Germany, handling tens of millions of letters every working day, and it also moves smaller parcels and \"Warenpost\" goods consignments — the lightweight, trackable shipments that online sellers lean on. For anything heavier or express, the group routes shipments through its sister brand DHL, which is why Deutsche Post and DHL tracking numbers and portals so often overlap.\n\nA typical Deutsche Post item is collected at a Filiale, Packstation, or post box, sorted at one of the regional Briefzentren or Paketzentren, and then handed to a local delivery worker who walks or drives the route to your door or mailbox. Cross-border mail enters or leaves through international exchange offices (the IPS/UPU network), which is where customs clearance happens for non-EU parcels. Because the handoff between Deutsche Post and DHL — and between national posts abroad — can change which system \"owns\" the tracking, recipients often see scans stop in one tool and resume in another. Parceler stitches those scans back into one timeline.",
+  "services": [
+    {
+      "name": "Brief (Letter mail)",
+      "blurb": "Standard and Kompakt/Maxibrief letter delivery across Germany, the backbone of Deutsche Post's daily operation."
+    },
+    {
+      "name": "Warenpost & Warenpost International",
+      "blurb": "Trackable goods-in-an-envelope shipments aimed at online sellers sending small, light items domestically and abroad."
+    },
+    {
+      "name": "Päckchen & small parcels",
+      "blurb": "Lightweight parcel options for everyday shipping, often handed off to the DHL network for delivery."
+    },
+    {
+      "name": "International mail & packets",
+      "blurb": "Cross-border letters and small packets routed through international exchange offices, with customs clearance for non-EU destinations."
+    },
+    {
+      "name": "Einschreiben (Registered mail)",
+      "blurb": "Signature-confirmed and tracked letter service for documents and important correspondence."
+    },
+    {
+      "name": "Nachforschungsauftrag (Investigation service)",
+      "blurb": "A formal trace request you can file when a tracked item is lost, delayed, or shows no recent scans."
+    }
+  ],
+  "facts": {
+    "hq": "Bonn, Germany",
+    "shippingTypes": [
+      "Letter mail",
+      "Registered mail (Einschreiben)",
+      "Warenpost",
+      "Small parcels / Päckchen",
+      "International packets"
+    ],
+    "trackingFormatNote": "Numbers vary by product. International items often use the UPU S10 format — two letters, nine digits, and a two-letter country code ending in DE (e.g. RR123456789DE), where the first letter R usually signals registered mail. Domestic parcels handed to DHL typically use a longer numeric code (often 12-20 digits)."
+  },
+  "trackingGuide": [
+    "Find your tracking/Sendungsnummer on the shipping confirmation, receipt, or label — it may begin with two letters and end in DE for international items.",
+    "Go to deutschepost.de and open the Sendungsverfolgung (shipment tracking) box, or use the DHL tracking page if your item is a parcel handed to DHL.",
+    "Enter the number exactly, with no spaces, and submit to pull up the latest scans and status.",
+    "Read the timeline from bottom (accepted) to top (delivered); German statuses like 'Zugestellt' mean delivered and 'In Zustellung' means out for delivery.",
+    "If scans stall or jump between Deutsche Post and DHL, paste the same number into Parceler to see the full journey in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Deutsche Post tracking number look like?",
+      "a": "It depends on the product. International registered and trackable items usually follow the UPU S10 format: two letters, nine digits, then a two-letter country code, ending in DE for German origin — for example RR123456789DE. Small domestic parcels that move into the DHL network often carry a longer all-numeric code of roughly 12 to 20 digits instead."
+    },
+    {
+      "q": "Why is my Deutsche Post tracking not updating?",
+      "a": "Plain letter mail and basic Päckchen aren't scanned at every step, so long gaps are normal — especially while an item is in transit between Briefzentren or sitting in a customs queue. If a fully trackable item shows no movement for several days, it may still be progressing; check again after the next business day, and consider filing a Nachforschungsauftrag if it stays silent past the expected delivery window."
+    },
+    {
+      "q": "How long does Deutsche Post delivery take?",
+      "a": "Domestic standard letters and Warenpost in Germany typically arrive within one to a few business days. International times vary widely by destination and customs — within the EU it's often a handful of days, while non-EU shipments can take one to several weeks once clearance is factored in. Sundays and German public holidays don't count as delivery days."
+    },
+    {
+      "q": "What's the difference between Deutsche Post and DHL tracking?",
+      "a": "They belong to the same company (Deutsche Post DHL Group), and parcels frequently start with Deutsche Post and finish with DHL. That's why a single number sometimes shows results on one portal but not the other. Parceler reads both networks, so you can follow the whole route with one lookup instead of guessing which site to use."
+    },
+    {
+      "q": "My Deutsche Post parcel is stuck in customs — what should I do?",
+      "a": "For shipments entering Germany from outside the EU, the item waits at an international exchange office for customs clearance, and you may be asked to pay import VAT or duties, or to provide documents, before it's released. Watch your tracking for a customs status or a notification card, respond promptly to any request, and expect a few extra days while clearance completes."
+    },
+    {
+      "q": "What does 'Zugestellt' or 'In Zustellung' mean on my tracking?",
+      "a": "Deutsche Post statuses are usually in German: 'Zugestellt' means the item was delivered, 'In Zustellung' means it's out for delivery today, and 'Die Sendung wurde im Zielland bearbeitet' means it's been processed in the destination country. If you'd rather not translate, Parceler presents the status in plain English."
+    },
+    {
+      "q": "Can I track a Deutsche Post letter or only parcels?",
+      "a": "Only trackable products carry a usable number — registered mail (Einschreiben), Warenpost, and parcels. Ordinary stamped letters have no tracking. If your item came with a number on the receipt or shipping email, it can be followed; if there's no number, it's likely standard letter mail."
+    },
+    {
+      "q": "How do I contact Deutsche Post about a missing item?",
+      "a": "Start by filing a Nachforschungsauftrag (investigation request) for a trackable shipment through Deutsche Post's customer service, and keep your tracking number and proof of postage handy. For deliveries that switched to DHL, you may need to contact DHL's customer service instead, since they handled the final leg."
+    },
+    {
+      "q": "Why did my tracking number stop showing scans after leaving Germany?",
+      "a": "Once an international item leaves Germany, the destination country's postal service takes over, and its scans may not feed back cleanly into Deutsche Post's portal. This is one of the most common reasons tracking goes quiet. Entering the number in Parceler can surface scans from the receiving carrier that the German site doesn't display."
+    },
+    {
+      "q": "Do I need the country code at the end of my tracking number?",
+      "a": "Yes — for international items in the S10 format, the trailing DE (or the destination's code) is part of the number, so include all the letters and digits exactly as printed, without spaces. Leaving off the country code or adding spaces is a frequent reason a lookup returns no results."
+    }
+  ],
+  "reviewed": true
+}

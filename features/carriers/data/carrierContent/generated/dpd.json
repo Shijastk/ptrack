@@ -1,0 +1,93 @@
+{
+  "slug": "dpd",
+  "intro": "DPD is one of Europe's biggest parcel networks, and if you've ordered from a German, French, or UK online shop, there's a good chance your package travelled on a DPD van at some point. The carrier is best known for its road-based depot-to-depot network across the continent and the famous one-hour \"Predict\" delivery window it sends to recipients. Drop your DPD parcel number into Parceler and we'll pull the latest scan for you, no matter which DPD country site it originated on.",
+  "aboutLong": "DPD started in 1976 in Aschaffenburg, Germany, when 18 regional freight forwarders pooled their networks into a shared parcel service (\"Deutscher Paketdienst\"). In 2001 it was acquired by France's Geopost, the parcel arm of La Poste, and today it operates as one brand across roughly two dozen European countries. That cooperative, road-network heritage is still visible in how DPD works: parcels move between regional depots by truck rather than relying on air hubs, which makes it especially strong for next-day and two-day delivery within Europe.\n\nFor most shoppers, a DPD parcel flows like this: the retailer hands it to a local DPD depot, it's sorted and trucked toward the destination country and region, then a final depot loads it onto a delivery round. DPD's \"Predict\" service is the part recipients notice most, sending an email or SMS with a one-hour delivery window and the option to reroute the parcel to a neighbour, a Pickup parcelshop, or another day before the driver arrives.",
+  "services": [
+    {
+      "name": "DPD Classic (road parcel)",
+      "blurb": "DPD's core service, moving standard parcels by road between European depots with reliable next-day or two-day delivery in many countries."
+    },
+    {
+      "name": "DPD Predict",
+      "blurb": "The recipient-facing feature that sends a one-hour delivery window plus live options to reschedule, reroute to a neighbour, or redirect to a Pickup point."
+    },
+    {
+      "name": "DPD International / Classic Europe",
+      "blurb": "Cross-border parcel delivery throughout the Geopost network, with customs handling for shipments leaving or entering the EU."
+    },
+    {
+      "name": "DPD Pickup parcelshops & lockers",
+      "blurb": "A network of local shops and automated lockers where parcels can be sent, collected, or returned when home delivery doesn't suit."
+    },
+    {
+      "name": "DPD Express / time-definite air",
+      "blurb": "Faster premium options for urgent or longer-distance shipments where standard road transit isn't quick enough."
+    },
+    {
+      "name": "DPD Returns",
+      "blurb": "Prepaid and in-store return options that let shoppers send goods back to retailers via a parcelshop or a scheduled collection."
+    }
+  ],
+  "facts": {
+    "founded": "1976",
+    "hq": "Aschaffenburg, Germany",
+    "shippingTypes": [
+      "Road parcel (DPD Classic)",
+      "International / cross-border",
+      "Express",
+      "Pickup parcelshop & locker",
+      "Returns"
+    ],
+    "trackingFormatNote": "DPD parcel numbers are most commonly 14 digits (numeric), though the exact format varies by country — DPD UK, for example, often uses a 14-character alphanumeric reference. You'll find it on the retailer's dispatch email or the DPD Predict notification."
+  },
+  "trackingGuide": [
+    "Find your DPD parcel number on the retailer's shipping confirmation email or in the DPD Predict SMS/email you received.",
+    "Go to dpd.com (or your local DPD country site, e.g. dpd.co.uk or dpd.de) and open the parcel tracking / 'Track' box on the homepage.",
+    "Paste the parcel number into the tracking field and submit to see the latest scans and the current status.",
+    "If DPD Predict is active, use the on-screen options to view your one-hour window or reschedule and reroute the delivery.",
+    "Prefer one place for every order? Enter the same DPD number into Parceler to track it alongside parcels from other carriers."
+  ],
+  "faqs": [
+    {
+      "q": "What does a DPD tracking number look like?",
+      "a": "It's usually a 14-digit numeric code, but the format depends on the DPD country handling your parcel — DPD UK often uses a 14-character alphanumeric reference instead. Look for it on the retailer's dispatch email or your DPD Predict notification."
+    },
+    {
+      "q": "My DPD tracking isn't updating — what's wrong?",
+      "a": "Scans can stall for a day or two while a parcel sits between depots, clears customs, or waits for the next delivery round, and over weekends or holidays gaps are normal. If there's been no movement for several days, the retailer (as the sender) is usually the fastest contact since they hold the DPD account for that shipment."
+    },
+    {
+      "q": "What is DPD Predict?",
+      "a": "Predict is DPD's notification service: once your parcel is out for delivery you get an email or SMS with a one-hour delivery window, and you can reschedule it, send it to a neighbour, or redirect it to a Pickup parcelshop before the driver arrives."
+    },
+    {
+      "q": "How long does DPD delivery take?",
+      "a": "For domestic road parcels within a single country, DPD is typically next-day or two-day. Cross-border deliveries inside Europe usually take a few business days depending on the route, and anything passing through customs can take longer."
+    },
+    {
+      "q": "Does DPD handle customs for international parcels?",
+      "a": "Yes — for shipments crossing into or out of the EU, DPD processes customs clearance, and tracking may show a 'customs' or 'held' status while duties and VAT are assessed. You may be contacted to pay charges before final delivery."
+    },
+    {
+      "q": "What does 'parcel at depot' or 'in transit' mean on DPD tracking?",
+      "a": "'At depot' means your parcel has been scanned into a DPD sorting facility and is waiting to be routed onward, while 'in transit' means it's moving between depots. Neither is a problem — it's normal movement through the network before the final delivery scan."
+    },
+    {
+      "q": "Can I change my DPD delivery or collect from a Pickup point?",
+      "a": "Often yes. If DPD Predict is active for your parcel you can reschedule the date, leave it with a neighbour, or divert it to a DPD Pickup parcelshop or locker straight from the tracking page or notification."
+    },
+    {
+      "q": "How do I contact DPD about a missing or late parcel?",
+      "a": "Each DPD country has its own customer service and chatbot on its local site (such as dpd.co.uk or dpd.de). Because the sender holds the DPD contract, contacting the retailer you bought from is frequently the quickest route to a resolution or claim."
+    },
+    {
+      "q": "Can I track a DPD parcel without an account?",
+      "a": "Yes — DPD's public tracking only needs the parcel number, no login required. You can also paste that number into Parceler to follow it alongside shipments from other carriers in one place."
+    },
+    {
+      "q": "Why did my DPD parcel go to a Pickup shop instead of my door?",
+      "a": "If a driver can't deliver — no one home, no safe place, or you chose to redirect it — DPD commonly drops the parcel at a nearby Pickup parcelshop. Your tracking and Predict message will name the location and how long it's held before being returned to the sender."
+    }
+  ],
+  "reviewed": true
+}

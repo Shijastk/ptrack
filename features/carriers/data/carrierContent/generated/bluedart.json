@@ -1,0 +1,92 @@
+{
+  "slug": "bluedart",
+  "intro": "Blue Dart is India's most established express courier, the name you'll see on everything from a phone delivered by an online marketplace to time-critical business documents flown overnight between metros. Thanks to its in-house Boeing freighter fleet and deep domestic reach, a Blue Dart parcel often moves by air even on regular intra-India routes. If you have a Blue Dart waybill number and just want a clean, current status, Parceler pulls it in alongside any other carriers on your order.",
+  "aboutLong": "Blue Dart Express has been moving shipments across India since 1983 and is the country's premier express and integrated air logistics company. What sets it apart from most domestic couriers is Blue Dart Aviation: it operates its own dedicated freighter aircraft out of Chennai, flying overnight between major Indian cities, so even ground-feel domestic deliveries frequently ride on a Blue Dart plane. Since the early 2000s it has been part of the DHL Group, which is why your international DHL Express parcels into India are often handed off to Blue Dart for the final domestic leg.\n\nFor most people, a Blue Dart parcel starts as an e-commerce order or a business consignment, gets a waybill number, and then flows through a regional hub, an overnight air or surface line-haul, and a local delivery branch before it reaches your door. Because it serves thousands of pin codes across India and connects to DHL's global network abroad, the same tracking number can represent a same-city document or a package that originated overseas. Parceler is handy here because it keeps that single waybill visible without you needing to remember which website to check.",
+  "services": [
+    {
+      "name": "Domestic Priority (Express)",
+      "blurb": "Blue Dart's flagship time-definite air and surface express service for parcels and documents across India's pin codes."
+    },
+    {
+      "name": "Dart Apex / Time-definite delivery",
+      "blurb": "Guaranteed next-business-day or scheduled delivery options for shipments that genuinely have to arrive by a set time."
+    },
+    {
+      "name": "International (DHL-linked)",
+      "blurb": "Cross-border shipments handled through the DHL Express network, with Blue Dart managing pickup and last-mile inside India."
+    },
+    {
+      "name": "E-commerce & fulfilment",
+      "blurb": "Bulk pickup, COD collection, and returns handling for online sellers, which is how most shoppers receive a Blue Dart package."
+    },
+    {
+      "name": "Smart Box & temperature-sensitive logistics",
+      "blurb": "Specialised handling including temperature-controlled and pharma-grade shipments for healthcare and high-value goods."
+    }
+  ],
+  "facts": {
+    "founded": "1983",
+    "hq": "Mumbai, India",
+    "shippingTypes": [
+      "Domestic express (air)",
+      "Domestic surface",
+      "Time-definite / next-day",
+      "International via DHL",
+      "E-commerce & COD",
+      "Temperature-controlled / pharma"
+    ],
+    "trackingFormatNote": "A Blue Dart waybill number is usually an 11-digit number (sometimes shown with a space or as a reference on your shipping label). International shipments routed through DHL may instead carry a 10-digit DHL Express number.",
+    "supportHours": "Customer service is generally available during Indian business hours (IST), Monday to Saturday."
+  },
+  "trackingGuide": [
+    "Find your 11-digit Blue Dart waybill number on the shipping label, your seller's dispatch email, or the order page of the store you bought from.",
+    "Go to bluedart.com and use the Track Your Shipment box on the homepage (or open the Track menu).",
+    "Choose to track by Waybill / Reference number, paste your number in, and submit.",
+    "Read the scan history: it shows the origin and destination branches, line-haul movements, and the latest 'out for delivery' or 'delivered' status with timestamps.",
+    "For an international parcel that started abroad, also try the number on DHL Express tracking, since the early scans may sit there before Blue Dart picks it up in India.",
+    "Or drop the same number into Parceler to see Blue Dart's status without choosing the right site yourself, and to keep it next to other carriers on the same order."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Blue Dart tracking number look like?",
+      "a": "It's typically an 11-digit waybill number printed on the shipping label and included in your dispatch email. If your parcel came from overseas through DHL Express, you may instead have a 10-digit DHL number that later links to Blue Dart for the India leg."
+    },
+    {
+      "q": "How long does Blue Dart take to deliver within India?",
+      "a": "Metro-to-metro Domestic Priority shipments often arrive next business day because Blue Dart flies its own aircraft overnight. Deliveries to smaller towns or remote pin codes by surface can take two to four working days. Time-definite services like Dart Apex commit to a guaranteed delivery window."
+    },
+    {
+      "q": "My Blue Dart tracking hasn't updated in a day or two. Should I worry?",
+      "a": "Short gaps are normal during line-haul transit, over weekends, or while a shipment clears a hub, since scans only happen at branch handoffs. If there's no movement for several days, or it's stuck at one branch well past the expected date, contact Blue Dart with your waybill number to investigate."
+    },
+    {
+      "q": "What does 'Shipment in transit' or 'Out for delivery' mean on Blue Dart?",
+      "a": "'In transit' means your parcel is moving between hubs or on a line-haul leg and hasn't reached the destination branch yet. 'Out for delivery' means it's loaded on a delivery vehicle and should arrive that same working day; if you miss it, Blue Dart usually reattempts on the next working day."
+    },
+    {
+      "q": "Is Blue Dart the same as DHL?",
+      "a": "Blue Dart is part of the DHL Group but operates as India's own express carrier with its own fleet and network. International DHL Express shipments into India are frequently handled by Blue Dart for domestic pickup and delivery, which is why a parcel can show up under both names."
+    },
+    {
+      "q": "How do I handle customs on an international Blue Dart shipment?",
+      "a": "For parcels arriving from abroad, customs clearance happens at the gateway city before the domestic leg. You may be contacted for KYC documents (like an ID or IEC for businesses) and asked to pay duties before release. The tracking will usually show a customs-related status while this is in progress."
+    },
+    {
+      "q": "Does Blue Dart deliver on Sundays and holidays?",
+      "a": "Regular Blue Dart deliveries run Monday to Saturday and pause on Sundays and public holidays, so a parcel showing 'out for delivery' late on a Saturday may complete on the next working day. Some premium or e-commerce arrangements can include Sunday or holiday delivery in select areas."
+    },
+    {
+      "q": "Can I track a Blue Dart parcel without the official site?",
+      "a": "Yes. Enter your Blue Dart waybill number into Parceler and it fetches the latest status for you, which is convenient when an order ships partly via Blue Dart and partly via another carrier and you'd rather see everything in one place."
+    },
+    {
+      "q": "How do I contact Blue Dart about a delayed or missing parcel?",
+      "a": "Use the contact and customer service options on bluedart.com, or reach the branch handling your shipment, and have your 11-digit waybill number ready. For e-commerce orders, the seller can also raise a query on your behalf since they hold the shipping account."
+    },
+    {
+      "q": "What's the difference between Blue Dart's air and surface services?",
+      "a": "Air (Domestic Priority) uses Blue Dart's freighter network for the fastest, often next-day delivery between major cities, while surface express moves by road at a lower cost with slightly longer transit times. The service chosen by the sender determines which one your parcel uses."
+    }
+  ],
+  "reviewed": true
+}

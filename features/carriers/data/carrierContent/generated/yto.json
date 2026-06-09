@@ -1,0 +1,90 @@
+{
+  "slug": "yto",
+  "intro": "YTO Express is one of China's \"Tongda\" couriers — the high-volume delivery companies that move the bulk of Taobao, Tmall, and AliExpress orders. If a package from a Chinese online store landed on your doorstep, there's a good chance YTO carried at least the China leg of the journey. Drop your tracking number below to follow it from the origin sorting center all the way to the final handoff.",
+  "aboutLong": "Founded in 2000 in Shanghai, YTO Express (圆通速递) grew up alongside China's online shopping boom and became one of the country's largest express delivery networks. It's part of the loose \"Tongda\" group of private couriers tied closely to the Alibaba marketplace ecosystem, and Alibaba's logistics arm Cainiao holds a stake in the company. YTO handles billions of parcels a year across a dense web of sorting hubs, regional depots, and franchised last-mile branches blanketing nearly every Chinese province.\n\nMost parcels you'll see on YTO start life inside a Chinese e-commerce warehouse, get collected and consolidated at a regional sorting center, then move by line-haul truck or domestic air to a hub near the destination. For domestic orders, a local branch courier delivers to the door or a pickup point. For cross-border orders, YTO (and its international arm YTO Global / YTO International) hands the parcel to air freight and a partner carrier or postal service in the destination country, which is why tracking often goes quiet during the customs and handover stretch.",
+  "services": [
+    {
+      "name": "Domestic express delivery",
+      "blurb": "YTO's core business — fast door-to-door parcel delivery across mainland China, feeding the huge volume of Taobao, Tmall, and Pinduoduo orders."
+    },
+    {
+      "name": "E-commerce fulfillment",
+      "blurb": "Pickup, sorting, and last-mile delivery built around Chinese online marketplaces, often integrated directly with seller and Cainiao logistics systems."
+    },
+    {
+      "name": "Cross-border / international shipping",
+      "blurb": "Through YTO Global and its international operations, parcels are flown out of China and handed to partner carriers or postal services abroad for AliExpress and direct-from-China orders."
+    },
+    {
+      "name": "Cold chain and specialized logistics",
+      "blurb": "Temperature-controlled and value-added freight services for goods that need more than standard parcel handling."
+    },
+    {
+      "name": "Air cargo and freight",
+      "blurb": "YTO operates dedicated air freight capacity to speed line-haul movement of high-volume and time-sensitive shipments."
+    }
+  ],
+  "facts": {
+    "founded": "2000",
+    "hq": "Shanghai, China",
+    "shippingTypes": [
+      "Domestic express",
+      "E-commerce parcels",
+      "Cross-border / international",
+      "Air freight",
+      "Cold chain"
+    ],
+    "trackingFormatNote": "YTO domestic numbers are typically all-digit and around 13–15 digits long (often starting with prefixes like YT). Cross-border shipments may instead surface under a different carrier's or postal tracking number once the parcel leaves China, and AliExpress orders sometimes show a separate Cainiao or destination-country code."
+  },
+  "trackingGuide": [
+    "Find your YTO tracking number — it's on your order confirmation, the shipping notification from the seller, or the parcel label (it may begin with 'YT' followed by digits).",
+    "Open YTO's official website at yto.net.cn (there's also an English-facing portal at yto.net.cn/en for international users).",
+    "Locate the order/tracking search box on the homepage and paste your number in — avoid extra spaces.",
+    "Submit to see the scan history: pickup, sorting-center arrivals and departures, line-haul, and the final out-for-delivery and delivered scans.",
+    "If your parcel is a cross-border order and YTO scans stop after it leaves China, paste the same number into Parceler to follow the handoff carrier in the destination country in one place.",
+    "Re-check after a few hours rather than constantly refreshing — sorting and line-haul scans update in batches, not in real time."
+  ],
+  "faqs": [
+    {
+      "q": "What does a YTO Express tracking number look like?",
+      "a": "Domestic YTO numbers are usually all-digit and roughly 13–15 characters, frequently carrying a 'YT' prefix. For cross-border orders the number you were given may switch to a partner carrier's or postal code once the parcel clears China, so don't be surprised if the format you started with isn't the one that delivers it."
+    },
+    {
+      "q": "How long does YTO Express delivery take?",
+      "a": "Within mainland China, YTO typically delivers in about 1–4 days depending on the distance between sorting hubs. International shipments are far more variable — anywhere from about one to four weeks — because they depend on air freight scheduling, customs clearance, and the destination-country partner that finishes the delivery."
+    },
+    {
+      "q": "Why is my YTO Express tracking not updating?",
+      "a": "The most common reasons are batch scanning (hubs log parcels in bursts, not continuously), a parcel sitting in line-haul transit between distant cities, or — for international orders — the package having left China and moved onto a different carrier that no longer reports under the YTO number. If it's been stuck several days with no movement, check whether a partner or postal tracking number applies, or contact the seller."
+    },
+    {
+      "q": "My YTO parcel is shipping internationally — how do I follow it through customs?",
+      "a": "Once a cross-border YTO parcel leaves China it's flown to the destination country and handed to a local carrier or post office, and the YTO scans often go silent during that gap. Customs clearance itself rarely produces detailed scans. Parceler is useful here because it stitches the China-side YTO history together with the destination carrier's events under one search."
+    },
+    {
+      "q": "What does 'arrived at sorting center' or a similar status mean on YTO?",
+      "a": "It means your parcel reached one of YTO's regional sorting hubs and is being processed for the next leg — either onward line-haul to another hub or transfer to a local delivery branch. It's a normal in-transit milestone, not a problem, even if the parcel sits there briefly."
+    },
+    {
+      "q": "Does YTO Express deliver outside China?",
+      "a": "YTO's strength is domestic Chinese delivery, but through YTO Global / YTO International it also handles cross-border e-commerce, flying parcels out of China and partnering with carriers or postal services abroad to complete delivery. So your order may travel on YTO inside China and finish on a different carrier's truck near you."
+    },
+    {
+      "q": "How do I contact YTO Express about a delayed package?",
+      "a": "YTO operates a customer hotline in China (95554) and offers support through its official site yto.net.cn and app; for franchised last-mile branches, the delivering branch's local number is often the fastest route. If you bought through an online marketplace, opening a query with the seller or the platform is usually the most effective first step for international orders."
+    },
+    {
+      "q": "Is YTO Express connected to Alibaba or AliExpress?",
+      "a": "Yes — YTO is one of the couriers in the Alibaba-aligned logistics ecosystem, and Alibaba's Cainiao network holds a stake in the company. That's why so many Taobao, Tmall, and AliExpress orders move on YTO during their China leg."
+    },
+    {
+      "q": "Can I track a YTO Express package without the official Chinese site?",
+      "a": "You can. If the yto.net.cn portal is hard to navigate or your parcel has changed hands to another carrier, paste your number into Parceler — it auto-detects YTO, pulls the available scan history, and continues following the shipment if it moves onto a partner or postal carrier."
+    },
+    {
+      "q": "My YTO tracking shows 'delivered' but I don't have the parcel — what now?",
+      "a": "Check any nearby pickup point, locker, or building reception first, since YTO last-mile branches sometimes leave parcels there. If it's genuinely missing, contact the local delivering branch or the YTO hotline with your tracking number, and for marketplace orders raise it with the seller so they can open a trace from their side."
+    }
+  ],
+  "reviewed": true
+}

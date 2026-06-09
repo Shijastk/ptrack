@@ -1,0 +1,90 @@
+{
+  "slug": "aramex",
+  "intro": "Aramex is the Middle East's homegrown logistics giant, and if you've ordered something from a Gulf retailer or shipped across the region, there's a good chance it moved on an Aramex truck or plane. Drop your Aramex tracking number below and Parceler pulls the latest scan, so you don't have to hop between portals to see where your parcel sits.",
+  "aboutLong": "Founded in Amman, Jordan in 1982 and now headquartered in Dubai, Aramex grew from a courier startup into one of the largest logistics and transportation companies based in the Middle East and North Africa. It was the first Arab-based company to list on the NASDAQ, and today it runs an express, freight, and eCommerce network spanning the Gulf, the wider Middle East, Africa, South Asia, and beyond, often acting as the regional last-mile partner for global carriers and online stores.\n\nIn practice, an Aramex parcel usually originates from a retailer's warehouse or an Aramex Shop & Ship address, moves through a regional sorting hub (Dubai is a major one), clears customs if it's crossing borders, and is then handed to a local Aramex courier for delivery. Because Aramex handles a lot of cash-on-delivery and eCommerce volume in markets where street addressing can be informal, drivers often call or message recipients to confirm the drop-off — so keeping your phone reachable genuinely speeds things up.",
+  "services": [
+    {
+      "name": "Express Courier",
+      "blurb": "Time-sensitive document and parcel delivery across the Middle East and internationally, Aramex's original and core business."
+    },
+    {
+      "name": "International Shipping & Shop & Ship",
+      "blurb": "Cross-border delivery plus Aramex's popular Shop & Ship service, which gives you US, UK, and other overseas addresses to forward online purchases home."
+    },
+    {
+      "name": "eCommerce & Last-Mile Delivery",
+      "blurb": "Fulfillment and final-mile delivery for online retailers, including cash-on-delivery handling that's common across Gulf and African markets."
+    },
+    {
+      "name": "Freight Forwarding",
+      "blurb": "Air, sea, and land freight for heavier or bulk shipments that don't fit the express courier model."
+    },
+    {
+      "name": "Domestic Distribution",
+      "blurb": "In-country pickup and delivery within markets where Aramex operates its own ground fleet."
+    }
+  ],
+  "facts": {
+    "founded": "1982",
+    "hq": "Dubai, United Arab Emirates",
+    "shippingTypes": [
+      "Express courier",
+      "International / cross-border",
+      "eCommerce last-mile",
+      "Freight forwarding",
+      "Shop & Ship forwarding"
+    ],
+    "trackingFormatNote": "Aramex tracking numbers are typically all-numeric and around 10 to 12 digits long. Shop & Ship and partner shipments may also surface a separate reference, so use the number printed on your Aramex label or sent in your shipment notification."
+  },
+  "trackingGuide": [
+    "Find your Aramex tracking number — it's on your shipping confirmation email, SMS, or the printed Aramex label (usually a 10-12 digit number).",
+    "Go to aramex.com and locate the 'Track' box on the homepage (or open the Track Shipments page).",
+    "Enter your tracking number — you can paste multiple numbers separated by commas to track several shipments at once.",
+    "Press Track to see the latest status, scan history, and estimated delivery details.",
+    "If a courier has attempted delivery, follow any prompt to reschedule or update your address, since Aramex often coordinates the final drop-off by phone.",
+    "Prefer one place for everything? Paste the same number into Parceler to follow your Aramex parcel alongside shipments from other carriers."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Aramex tracking number look like?",
+      "a": "It's usually an all-numeric code, commonly 10 to 12 digits. You'll find it on your Aramex label, in the shipping confirmation, or in the SMS the sender provided. If you used Shop & Ship, there may be an additional internal reference, but the main shipment number is what you enter to track."
+    },
+    {
+      "q": "How long does Aramex delivery take?",
+      "a": "Domestic express within a single country is often 1-3 business days, while international shipments typically take 3-7 business days depending on distance and customs. Cross-border parcels into markets with heavier customs checks can run longer, so treat any estimate as a guide rather than a guarantee."
+    },
+    {
+      "q": "My Aramex tracking isn't updating — what should I do?",
+      "a": "Scans can pause for a day or two while a parcel sits in a sorting hub, waits in a customs queue, or moves between an Aramex partner and Aramex's own network. If it's been stuck for more than 2-3 business days with no movement, contact Aramex with your tracking number. Parceler will also refresh the status automatically so you don't have to keep re-checking the site."
+    },
+    {
+      "q": "Why is my Aramex parcel held in customs?",
+      "a": "International shipments must clear customs in the destination country, and Aramex sometimes needs you to provide ID, pay duties or VAT, or confirm the contents before release. Watch for an SMS or email requesting documents or payment — responding quickly is usually what gets a customs-held parcel moving again."
+    },
+    {
+      "q": "Will the Aramex courier call me before delivery?",
+      "a": "Often, yes. In many Gulf and African markets Aramex drivers contact recipients to confirm location or arrange a convenient time, partly because addressing can be informal and partly to handle cash-on-delivery. Keep the phone number on your shipment reachable to avoid a failed attempt."
+    },
+    {
+      "q": "What does 'Shipment on hold' or a similar Aramex status mean?",
+      "a": "A hold usually means something is blocking delivery — a customs requirement, an unpaid duty, an incomplete address, or a missed delivery attempt. The status detail or an accompanying message will normally say which; resolving that item (paying, confirming address, rescheduling) clears the hold."
+    },
+    {
+      "q": "What is Aramex Shop & Ship?",
+      "a": "Shop & Ship gives you personal mailbox addresses in countries like the US and UK so you can buy from stores that don't ship to your region, then have Aramex forward the items to you. Each forwarded shipment gets its own Aramex tracking number once it's processed."
+    },
+    {
+      "q": "How do I contact Aramex about a delivery problem?",
+      "a": "Use the contact and customer-service options on aramex.com for your specific country, since support is handled regionally and hours vary by market. Have your tracking number ready — it's the fastest way for an agent to locate your shipment and tell you what's holding it up."
+    },
+    {
+      "q": "Can I track an Aramex parcel without going to aramex.com?",
+      "a": "Yes. Paste your Aramex tracking number into Parceler and we'll pull the same scan history and status into one view, which is handy when you're also waiting on parcels from other carriers and don't want to juggle multiple tracking pages."
+    },
+    {
+      "q": "Can I track multiple Aramex shipments at once?",
+      "a": "On aramex.com you can enter several tracking numbers separated by commas. Parceler lets you keep all your active shipments — Aramex and others — together so you can glance at everything in progress without re-entering numbers."
+    }
+  ],
+  "reviewed": true
+}

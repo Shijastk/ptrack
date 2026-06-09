@@ -1,0 +1,84 @@
+{
+  "slug": "poste-italiane",
+  "intro": "Poste Italiane is Italy's national postal operator, and odds are if something you ordered is coming from an Italian seller or being delivered to an address in Italy, it passes through their network at some point. Whether it's a registered letter (raccomandata), a Poste Delivery parcel, or an international package handed off from another postal service, you'll usually have a tracking code to follow. Drop that code into Parceler and we'll pull the status without you having to hunt across poste.it or guess which courier actually has your box.",
+  "aboutLong": "Poste Italiane traces its roots back to the unification of Italy in the 1860s and today is far more than a letter carrier. It's one of the country's largest companies, running thousands of post offices across the peninsula and islands, alongside banking (BancoPosta), insurance, and mobile services. For parcels, its logistics arm handles everything from small registered mail to e-commerce shipments under the Poste Delivery and SDA brands (SDA being its express courier subsidiary), making it the default last-mile carrier for a huge share of domestic Italian online orders.\n\nWhen a parcel moves through Poste Italiane, it's typically scanned at a sorting hub (Centro di Smistamento), routed toward the destination province, and then handed to a local postal carrier or delivered via SDA for express items. International packages often arrive into Italy through Poste Italiane after being passed from the origin country's postal service, clearing Italian customs before entering domestic delivery. Recipients can have items delivered to their door, redirected to a post office, or sent to a Punto Poste pickup point such as a locker or partner shop.",
+  "services": [
+    {
+      "name": "Poste Delivery (domestic parcels)",
+      "blurb": "The standard and express parcel options for sending packages within Italy, with delivery windows that vary by service tier and destination."
+    },
+    {
+      "name": "SDA express courier",
+      "blurb": "Poste Italiane's express courier subsidiary handling faster, time-sensitive deliveries and a large portion of e-commerce shipments."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Outbound and inbound cross-border parcels and mail, exchanged with foreign postal operators and processed through Italian customs on arrival."
+    },
+    {
+      "name": "Registered mail (Raccomandata)",
+      "blurb": "Tracked registered letters and documents that require proof of sending and delivery, widely used for official and legal correspondence in Italy."
+    },
+    {
+      "name": "Punto Poste pickup network",
+      "blurb": "Lockers and partner-shop collection points where recipients can pick up parcels instead of waiting at home for a courier."
+    }
+  ],
+  "facts": {
+    "hq": "Rome, Italy",
+    "shippingTypes": [
+      "Domestic parcels",
+      "Express (SDA)",
+      "International",
+      "Registered mail",
+      "Locker/pickup-point delivery"
+    ],
+    "trackingFormatNote": "Poste Italiane tracking codes for international items often follow the UPU 13-character format (two letters, nine digits, then a two-letter country code like 'IT', e.g. RR123456789IT). Domestic Poste Delivery and SDA shipments commonly use longer all-numeric codes."
+  },
+  "trackingGuide": [
+    "Find your tracking number on your shipping receipt, order confirmation email, or the sender's dispatch notification.",
+    "Go to poste.it and locate the 'Cerca spedizioni' / tracking search box on the homepage (the site is mainly in Italian; your browser can translate it).",
+    "Type or paste the tracking code into the box and submit to see the latest scan and status history.",
+    "If the parcel was shipped via SDA express, you can also check sda.it, since SDA handles many Poste Italiane express deliveries.",
+    "To skip the language barrier and avoid figuring out which sub-carrier has your box, paste the same code into Parceler and we'll fetch the status for you."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Poste Italiane tracking number look like?",
+      "a": "International items usually use the 13-character UPU format: two letters, nine digits, and a two-letter country suffix (often 'IT' for Italy), such as RR123456789IT. Domestic Poste Delivery and SDA parcels tend to use longer all-numeric codes instead, so the exact format depends on the service you're using."
+    },
+    {
+      "q": "Why is my Poste Italiane tracking not updating?",
+      "a": "Gaps are most common while a parcel is in transit between sorting hubs or sitting in customs, where it can go days without a new scan. International items can also be quiet during the handoff between the origin postal service and Poste Italiane. If nothing changes for more than a week after the last scan, it's worth contacting the sender or Poste Italiane support."
+    },
+    {
+      "q": "How long does Poste Italiane delivery take?",
+      "a": "Domestic standard parcels typically arrive within a few business days, while SDA express options are faster. International delivery times vary widely depending on the origin country and customs processing, so a package coming from outside the EU can take noticeably longer than one moving within Italy."
+    },
+    {
+      "q": "My international package is stuck in customs in Italy. What happens next?",
+      "a": "Items arriving from outside the EU clear Italian customs before entering domestic delivery, and you may be asked to pay VAT or duties before it's released. Customs holds can add several days; once cleared, the parcel re-enters the Poste Italiane network and tracking resumes with domestic scans."
+    },
+    {
+      "q": "What does 'In lavorazione' or 'In giacenza' mean on my tracking?",
+      "a": "Poste Italiane statuses are usually in Italian: 'In lavorazione' means the item is being processed at a sorting center, while 'In giacenza' means it's being held (often at a post office) awaiting collection or a delivery retry. 'Consegnato' means delivered. Parceler shows the status so you can read it without translating the whole page."
+    },
+    {
+      "q": "Can I track an SDA package on the Poste Italiane site?",
+      "a": "Often yes, since SDA is Poste Italiane's express subsidiary, but some express shipments show fuller detail on sda.it. If you're not sure which one has your parcel, entering the code into Parceler routes it to the right tracker automatically."
+    },
+    {
+      "q": "What if I miss the delivery?",
+      "a": "If no one is home, the carrier typically leaves a notice and the parcel may be held at a local post office (in giacenza) or redirected to a Punto Poste pickup point or locker. You usually have a limited window to collect it before it's returned to sender, so check the tracking promptly for the pickup location."
+    },
+    {
+      "q": "How do I contact Poste Italiane about a delayed or lost parcel?",
+      "a": "You can reach Poste Italiane through the customer service section on poste.it, the Poste Italiane app, or in person at a post office; for express items, SDA has its own support channels. Have your tracking number and shipping receipt ready, since they'll ask for them."
+    },
+    {
+      "q": "Can I track a Poste Italiane parcel coming from another country?",
+      "a": "Yes. Many cross-border parcels start with the origin country's postal service and are handed to Poste Italiane once they reach Italy. The tracking code from the sender usually keeps working across both systems, and Parceler stitches the journey together so you see the full path in one place."
+    }
+  ],
+  "reviewed": true
+}

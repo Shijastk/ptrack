@@ -1,0 +1,88 @@
+{
+  "slug": "singpost",
+  "intro": "SingPost is Singapore's designated public postal operator, and most people run into it one of two ways: a letter or local parcel landing in their HDB letterbox, or an overseas online order that gets handed off to SingPost for the final leg into Singapore. If you've got a tracking number from a Singapore seller or a marketplace shipping into the island, this is where it usually lives. Paste it below and Parceler will pull the latest scan without making you guess which SingPost portal to use.",
+  "aboutLong": "Singapore Post (SingPost) traces its roots back to the colonial-era postal service and today operates as the country's national mail carrier, running the familiar red post boxes, neighbourhood post offices, and the SAM self-service kiosks dotted across the island. Beyond traditional mail, it has rebuilt itself around eCommerce logistics, handling a large share of the cross-border parcels that flow into Singapore from China, the US, the UK and the wider region, often as the local delivery partner once a shipment clears Changi.\n\nA typical SingPost journey for an international order looks like this: the parcel arrives in Singapore, goes through customs clearance and import assessment, gets sorted at SingPost's distribution centre, and is then either delivered to your address by a postman or POPStation/locker, or held for collection at a post office. Domestic items move faster, usually scanned at acceptance, sorted, then sent out for delivery. Because so many merchants only give you the SingPost article number, Parceler is handy for watching that whole chain in one place.",
+  "services": [
+    {
+      "name": "Domestic mail and SmartPac",
+      "blurb": "Everyday letters and small trackable parcels delivered within Singapore, with SmartPac offering a flat-rate prepaid packaging option that includes tracking."
+    },
+    {
+      "name": "Registered Mail",
+      "blurb": "Adds tracking and a signature on delivery for letters and documents sent within Singapore or overseas, useful for anything you can't afford to lose."
+    },
+    {
+      "name": "International parcel and Speedpost",
+      "blurb": "Outbound shipping from Singapore to the rest of the world, with Speedpost handling the faster courier-style express and economy options."
+    },
+    {
+      "name": "eCommerce and cross-border delivery",
+      "blurb": "Acts as the last-mile partner for marketplaces and overseas sellers, bringing imported online orders through customs and to your door."
+    },
+    {
+      "name": "Self-collection lockers and POPStation",
+      "blurb": "Lets you pick up parcels on your own schedule from automated lockers and post offices instead of waiting at home."
+    }
+  ],
+  "facts": {
+    "hq": "Singapore",
+    "countriesServed": "Worldwide via the international postal network",
+    "shippingTypes": [
+      "Domestic mail",
+      "Registered Mail",
+      "SmartPac",
+      "International parcels",
+      "Speedpost express",
+      "eCommerce last-mile"
+    ],
+    "trackingFormatNote": "International items usually follow the UPU S10 standard: two letters, nine digits, then two country-code letters ending in SG (for example RR123456789SG). Domestic and SmartPac items often use other prefixes and numeric formats.",
+    "supportHours": "SingPost customer service is generally available during Singapore business hours on weekdays, with reduced or no service on Sundays and public holidays."
+  },
+  "trackingGuide": [
+    "Find your tracking or article number on the seller's confirmation, the shipping label, or your SmartPac/Registered Mail receipt.",
+    "Go to singpost.com and look for the track-and-trace box on the homepage (or open the 'Track' section).",
+    "Enter the article number exactly, keeping the letter prefix and the SG suffix if it has one; you can usually check several numbers at once by separating them.",
+    "Read the scan history from bottom to top to see acceptance, sorting, customs clearance, out-for-delivery and delivered events.",
+    "If it's an imported parcel stuck at customs, check whether SingPost is waiting on duties or paperwork before it can be released.",
+    "Or skip the portal and paste the same number into Parceler, which follows SingPost shipments alongside overseas carriers in one timeline."
+  ],
+  "faqs": [
+    {
+      "q": "What does a SingPost tracking number look like?",
+      "a": "International items normally use the UPU format of two letters, nine digits and a two-letter country code, ending in SG for Singapore, such as RR123456789SG. Domestic services like SmartPac and parcels use different prefixes and number lengths, so the format you see depends on the service used."
+    },
+    {
+      "q": "Why is my SingPost tracking not updating?",
+      "a": "Gaps are most common while a parcel is in transit between countries or sitting in customs, since no new scan happens until it reaches the next checkpoint. Imported items can also stall pending duty payment. If there's been no movement for several days after it should have arrived in Singapore, contact SingPost with your article number."
+    },
+    {
+      "q": "How long does SingPost delivery take?",
+      "a": "Domestic deliveries within Singapore are usually quick, often the next working day or two for trackable parcels. International items vary widely depending on origin and service, from a few days with Speedpost express to a couple of weeks or more for economy and standard cross-border mail, plus any customs time."
+    },
+    {
+      "q": "My overseas order says it's with SingPost — what does that mean?",
+      "a": "It means your parcel has arrived in or near Singapore and SingPost has taken over the final delivery leg from the foreign carrier. From here it goes through local sorting and customs before being delivered or made available for collection."
+    },
+    {
+      "q": "Will I have to pay customs or GST on my SingPost parcel?",
+      "a": "Imported goods may attract GST and, depending on value and category, duties, which SingPost or the authorities will assess on arrival. If charges apply, the parcel can be held until you pay, so watch the tracking for a customs or payment-required status."
+    },
+    {
+      "q": "What happens if I miss the delivery?",
+      "a": "SingPost typically leaves a notification card and either reattempts delivery or redirects the item to a nearby post office or locker for self-collection. The tracking status will tell you where to pick it up and by when."
+    },
+    {
+      "q": "Can I track Registered Mail and SmartPac the same way?",
+      "a": "Yes. Both come with an article number printed on your receipt or label, and you can enter it in the SingPost track box or in Parceler to see the same scan history, including the delivery signature for Registered Mail."
+    },
+    {
+      "q": "How do I contact SingPost about a problem?",
+      "a": "SingPost offers customer support through its website contact channels, hotline and post office counters during Singapore business hours. Have your article number ready, as it's the first thing they'll ask for when investigating a delayed or missing item."
+    },
+    {
+      "q": "Why does Parceler show my SingPost parcel differently from the seller's page?",
+      "a": "The seller often only displays the foreign carrier's view, while Parceler stitches together the handoff so you see both the origin carrier and SingPost's local scans in one timeline. That's especially useful for cross-border orders where the article number changes hands."
+    }
+  ],
+  "reviewed": true
+}

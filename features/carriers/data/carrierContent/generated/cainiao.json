@@ -1,0 +1,93 @@
+{
+  "slug": "cainiao",
+  "intro": "Cainiao is Alibaba's logistics arm, and if you've ever bought something cheap on AliExpress, Taobao, or Tmall, there's a good chance your package moved through its network. Rather than running its own fleet end to end, Cainiao stitches together warehouses, sorting hubs, and local couriers to get goods from Chinese sellers to doorsteps around the world. That's why a \"Cainiao\" tracking number often hands your parcel off to a different last-mile carrier once it reaches your country.",
+  "aboutLong": "Cainiao Network (菜鸟) was founded in 2013 as a joint venture led by Alibaba Group to build the logistics backbone behind China's massive e-commerce platforms. Instead of becoming a traditional courier, it started as a data and coordination platform — connecting independent delivery companies, warehouses, and customs brokers into one system. Over the years it grew into a full cross-border operation, running smart warehouses, overseas sorting centers, and dedicated air and sea freight lanes, and it's become especially known for its \"Cainiao Standard\" and economy lines that keep AliExpress shipping affordable.\n\nFor a typical shopper, a Cainiao parcel begins at a seller's warehouse in China, gets consolidated at a regional sorting hub, and then travels by air or sea to a destination-country gateway. There it clears customs and is usually handed to a local postal service or last-mile partner (for example a national post or a regional courier) for final delivery. Because of that handoff, scans can look quiet for stretches while the package is in transit or customs, and the final leg may show up under a partner's tracking instead of Cainiao's.",
+  "services": [
+    {
+      "name": "Cross-border e-commerce delivery",
+      "blurb": "Cainiao's core business — moving parcels from AliExpress, Taobao, and Tmall sellers in China to buyers in over 200 countries and regions."
+    },
+    {
+      "name": "Cainiao Standard & economy lines",
+      "blurb": "Tiered shipping options (such as Standard and Super Economy) that balance speed against cost for low-value e-commerce orders."
+    },
+    {
+      "name": "Smart warehousing & fulfillment",
+      "blurb": "Overseas and domestic fulfillment centers that store seller inventory closer to buyers to shorten delivery times."
+    },
+    {
+      "name": "Air & sea freight consolidation",
+      "blurb": "Dedicated cargo lanes and chartered capacity that consolidate large volumes of small parcels for cross-border movement."
+    },
+    {
+      "name": "Last-mile coordination & pickup points",
+      "blurb": "Hands parcels to local couriers and operates Cainiao pickup stations and lockers (Cainiao Post) in many markets."
+    },
+    {
+      "name": "Customs clearance support",
+      "blurb": "Pre-clearance and brokerage handling built into the network to move international parcels through destination customs."
+    }
+  ],
+  "facts": {
+    "founded": "2013",
+    "hq": "Hangzhou, China",
+    "shippingTypes": [
+      "Cross-border e-commerce parcels",
+      "Economy international shipping",
+      "Air & sea freight",
+      "Warehousing & fulfillment",
+      "Last-mile via local partners"
+    ],
+    "trackingFormatNote": "Cainiao tracking numbers vary by line and partner. AliExpress Standard Shipping numbers often look like LP followed by digits (e.g. LP00xxxxxxxxxxx), while UPU-style international numbers follow the two-letters + nine-digits + CN format (e.g. RB123456789CN). The exact format depends on the shipping service and the destination-country carrier."
+  },
+  "trackingGuide": [
+    "Find your tracking number in your AliExpress, Taobao, or Tmall order details, or in the shipment confirmation email from the seller.",
+    "Go to the Cainiao Global tracking site (global.cainiao.com) or cainiao.com and locate the tracking search box.",
+    "Paste your tracking number into the box and submit to pull up the latest scan history.",
+    "Review the timeline — look for milestones like departure from China, arrival at the destination country, customs clearance, and handoff to the local carrier.",
+    "If the final leg has been passed to a local post or courier, note the partner name shown and check that carrier's site for door-level updates — or track everything in one place on Parceler."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Cainiao tracking number look like?",
+      "a": "It depends on the shipping line. AliExpress Standard Shipping numbers frequently start with LP and a long string of digits, while postal-style international numbers use the two-letters, nine-digits, then CN format (like RB123456789CN). Some economy lines use other prefixes entirely, since Cainiao works with many partner carriers."
+    },
+    {
+      "q": "Why isn't my Cainiao tracking updating?",
+      "a": "Long gaps are common with Cainiao, especially on economy lines. A package can sit in transit on a slow air or sea route, wait in a sorting hub, or be held in customs for days without a new scan. Updates often resume once it reaches the destination country and is handed to a local carrier. If it's been stuck for several weeks past the estimate, contact the seller through your order page."
+    },
+    {
+      "q": "How long does Cainiao delivery take?",
+      "a": "There's a wide range. Cainiao Standard typically lands in roughly 1–3 weeks for many countries, while Super Economy or sea-based lines can take 4–8 weeks or more. Speed depends on the chosen line, the destination, customs, and the local last-mile carrier."
+    },
+    {
+      "q": "Why does my parcel switch to another carrier near the end?",
+      "a": "That's by design. Cainiao handles the cross-border journey, then usually hands the package to a local postal service or courier for final delivery. Once that happens, the freshest door-level updates appear under the partner's tracking — which is why a unified tracker like Parceler is handy for following the whole trip in one view."
+    },
+    {
+      "q": "My Cainiao package is stuck in customs — what should I do?",
+      "a": "Customs holds are normal for international parcels and usually clear on their own within a few days to a couple of weeks. If your country charges import duties or VAT, you may get a notice to pay before release. If it's held unusually long, reach out to the seller, since they're the shipper of record."
+    },
+    {
+      "q": "What does 'Shipment departed from sorting center' or similar status mean?",
+      "a": "These milestones track your parcel's path: leaving a sorting center in China means it's headed to an export gateway; 'arrived at destination country' means it has cleared the international leg; and 'handed over to carrier for delivery' means a local courier now has it for the final mile."
+    },
+    {
+      "q": "Can I track a Cainiao parcel without the AliExpress app?",
+      "a": "Yes. Enter the tracking number directly on Cainiao's global tracking site (global.cainiao.com), or paste it into Parceler to see the full history without needing to log into your store account."
+    },
+    {
+      "q": "How do I contact Cainiao about a problem?",
+      "a": "For e-commerce orders, the fastest route is the seller or the platform's customer service (AliExpress, Taobao, Tmall), because they manage the order and can open a logistics inquiry. Cainiao also offers support through its global tracking site and app, but the seller is usually your first point of contact for missing or delayed parcels."
+    },
+    {
+      "q": "Is Cainiao the same as AliExpress shipping?",
+      "a": "They're closely tied but not identical. AliExpress is the marketplace; Cainiao is the logistics network Alibaba uses to ship many of those orders. When you pick 'AliExpress Standard Shipping' or a similar option at checkout, Cainiao is typically the one moving your parcel."
+    },
+    {
+      "q": "Why do I have two different tracking numbers for one order?",
+      "a": "This happens when Cainiao hands your parcel to a local carrier that issues its own tracking ID, or when an order ships in multiple parcels. Following both can be confusing, which is why Parceler lets you keep all the numbers for an order together in one place."
+    }
+  ],
+  "reviewed": true
+}

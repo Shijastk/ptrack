@@ -1,0 +1,90 @@
+{
+  "slug": "correios",
+  "intro": "Correios is Brazil's national postal service, and for most people it's simply how packages move across a continent-sized country, whether that's a domestic order from a São Paulo seller or a parcel arriving from China. If you bought something on Mercado Livre, Shopee, or AliExpress and it's heading to a Brazilian address, there's a very good chance Correios is handling the last leg. Drop your tracking code below and Parceler pulls the latest movement without you needing to hunt through the official site.",
+  "aboutLong": "Empresa Brasileira de Correios e Telégrafos (ECT), known to everyone as Correios, is the state-owned postal operator of Brazil, headquartered in Brasília. It runs one of the largest delivery networks in Latin America, reaching essentially every municipality in the country through thousands of agencies and distribution centers, and it's the carrier that the Brazilian postal system uses to exchange international mail with the rest of the world.\n\nA typical parcel enters the Correios network at a processing unit (CTE/CTCI), moves between regional treatment centers, and then goes out for delivery from a local distribution unit. For international items, the package clears the postal import channel and, depending on value, may be held for customs assessment and the ICMS/import tax before it's released. Recipients usually see that whole journey as a string of status updates — \"objeto postado\", \"em trânsito\", \"fiscalização aduaneira\", and finally \"objeto entregue\".",
+  "services": [
+    {
+      "name": "SEDEX (Express)",
+      "blurb": "Correios' flagship express service for fast domestic delivery, with variants like SEDEX 10 and SEDEX Hoje for same-day or next-morning windows in eligible cities."
+    },
+    {
+      "name": "PAC (Economy Ground)",
+      "blurb": "The economical ground option most online shoppers see — slower than SEDEX but the default for affordable domestic eCommerce shipping."
+    },
+    {
+      "name": "International / Cross-border",
+      "blurb": "Handles inbound and outbound international mail and parcels, including the high volume of small packets arriving from Asian marketplaces."
+    },
+    {
+      "name": "Registered Mail (Carta Registrada)",
+      "blurb": "Trackable letter and document service used for contracts, official correspondence, and anything needing proof of delivery."
+    },
+    {
+      "name": "Logística Reversa (Reverse Logistics)",
+      "blurb": "Prepaid return service that lets eCommerce customers send items back to a merchant through any Correios agency."
+    }
+  ],
+  "facts": {
+    "hq": "Brasília, Brazil",
+    "founded": "1969",
+    "shippingTypes": [
+      "Express (SEDEX)",
+      "Ground/Economy (PAC)",
+      "International parcels",
+      "Registered mail",
+      "Reverse logistics"
+    ],
+    "trackingFormatNote": "Correios codes typically follow the 13-character UPU format: two letters for the service, nine digits, then 'BR' for Brazil (e.g. AA123456789BR). Domestic objects may use other 13-character prefixes such as 'OD' or 'PO'.",
+    "supportHours": "Customer support (Central de Atendimento) is generally available business hours on weekdays; agency hours vary by location."
+  },
+  "trackingGuide": [
+    "Find your 13-character tracking code — it's in your order confirmation, shipping email, or the seller's marketplace account (it usually ends in 'BR').",
+    "Go to the official site at correios.com.br and look for the 'Rastreamento' (tracking) box on the homepage.",
+    "Type or paste the code into the tracking field and submit to see the full movement history.",
+    "Read the status list from bottom to top: 'objeto postado' means it shipped, 'em trânsito' means in transit, and 'objeto entregue' means delivered.",
+    "For a single view of Correios alongside any other carriers in your order, paste the same code into Parceler instead of checking each site separately."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Correios tracking number look like?",
+      "a": "Most look like AA123456789BR — two letters identifying the service, nine digits, and 'BR' for Brazil, for 13 characters total. International items inbound to Brazil often keep the origin country's format until they enter the Brazilian network."
+    },
+    {
+      "q": "Why is my Correios tracking not updating?",
+      "a": "Gaps are common during long-haul transit, customs holds, or weekends, and international items sometimes go quiet while crossing between postal systems. If nothing changes for a week or more on a domestic item, it's worth contacting Correios; for cross-border parcels, a multi-day pause around the 'fiscalização aduaneira' stage is normal."
+    },
+    {
+      "q": "What does 'Fiscalização aduaneira / Aguardando pagamento' mean?",
+      "a": "It means your international parcel is in customs review. Brazil applies import tax (and ICMS) to many incoming items, and you may need to pay the assessed amount before Correios releases and delivers it — usually through the Minha Importação / Correios payment channel."
+    },
+    {
+      "q": "How long does Correios delivery take?",
+      "a": "It varies by service and distance. SEDEX is the fast option (often 1–3 business days between major cities), while PAC economy can take a week or more across regions. International parcels depend heavily on origin and customs, sometimes ranging from a couple of weeks to over a month."
+    },
+    {
+      "q": "What does 'objeto entregue' mean?",
+      "a": "It's the final status meaning the item was delivered. If you see it but didn't receive anything, check with household members or neighbors, then contact Correios with your code, since delivery is logged at that point."
+    },
+    {
+      "q": "Can I track a Correios international package from another country?",
+      "a": "Yes. Once an item enters Brazil it shows up under its Correios code, and you can follow earlier legs through the origin postal operator. Parceler is handy here because it stitches the foreign and Brazilian tracking events together under one code."
+    },
+    {
+      "q": "What's the difference between SEDEX and PAC?",
+      "a": "SEDEX is the premium express service built for speed and priority handling, while PAC is the cheaper ground service with longer delivery times. Sellers usually let you choose between them at checkout based on cost versus speed."
+    },
+    {
+      "q": "How do I contact Correios about a problem?",
+      "a": "You can reach the Central de Atendimento Correios by phone or through the contact and complaint (reclamação) forms on correios.com.br, and any agency can help with in-person questions. Have your 13-character code ready to speed things up."
+    },
+    {
+      "q": "Why was I charged a fee on my imported parcel?",
+      "a": "Brazil charges import tax and state ICMS on many goods entering through the postal system. Correios collects this on behalf of the authorities, and the parcel stays in the customs/awaiting-payment stage until you settle it."
+    },
+    {
+      "q": "Can I see Correios tracking without using the official site?",
+      "a": "Yes — paste your Correios code into Parceler and it fetches the latest status for you, which is especially useful when an order ships partly through another carrier before Correios completes the final delivery."
+    }
+  ],
+  "reviewed": true
+}

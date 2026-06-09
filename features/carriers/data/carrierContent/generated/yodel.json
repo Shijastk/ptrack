@@ -1,0 +1,90 @@
+{
+  "slug": "yodel",
+  "intro": "If you've ordered from a UK online retailer, there's a good chance a Yodel courier will be the one knocking at your door. Yodel is one of Britain's largest independent parcel carriers, built around home-delivery for online shoppers rather than business mail. Whether your tracking says \"Out for delivery\", \"At your local depot\" or it's gone quiet for a day, this page explains what Yodel's updates mean and how to follow your parcel from sortation centre to doorstep.",
+  "aboutLong": "Yodel is a UK-based parcel delivery company that handles hundreds of millions of items a year, almost all of it B2C home delivery for online retailers and marketplaces. It was formed in 2010 when the Home Delivery Network acquired the UK domestic parcel businesses of DHL (the former Business Express and Domestic networks), and it grew out of decades of catalogue and mail-order fulfilment heritage. That background is why you so often see Yodel attached to fashion, homeware and high-street e-commerce orders rather than documents or corporate freight.\n\nA typical Yodel parcel moves from the retailer into one of Yodel's national sortation hubs, then out to a regional service centre (depot) closer to you, and finally onto a local delivery route. The last leg is often handled by self-employed delivery drivers and, in some areas, by neighbourhood collection agents, which is why a parcel can sometimes be left with a neighbour or a local store. Each handover is what generates the scan events you see when you track, so the status updates roughly trace that hub-to-depot-to-doorstep journey.",
+  "services": [
+    {
+      "name": "Standard home delivery",
+      "blurb": "Yodel's core service: B2C parcel delivery to UK homes for online orders, usually within a couple of working days of dispatch."
+    },
+    {
+      "name": "Xpect next-day delivery",
+      "blurb": "A faster, time-sensitive option retailers can choose for next working day delivery on eligible orders."
+    },
+    {
+      "name": "Collection points / store drop-off",
+      "blurb": "Parcels can be sent to or returned via local collection agents and partner stores when home delivery isn't convenient."
+    },
+    {
+      "name": "Returns",
+      "blurb": "Yodel handles e-commerce returns on behalf of retailers, typically via prepaid labels and local drop-off points."
+    },
+    {
+      "name": "International delivery",
+      "blurb": "Yodel sends parcels abroad through partner networks, handing items to overseas carriers for the final delivery leg."
+    }
+  ],
+  "facts": {
+    "founded": "2010",
+    "hq": "Liverpool, United Kingdom",
+    "countriesServed": "United Kingdom (domestic) with international delivery via partners",
+    "shippingTypes": [
+      "Home delivery",
+      "Next-day (Xpect)",
+      "Returns",
+      "Collection points",
+      "International"
+    ],
+    "trackingFormatNote": "Yodel tracking numbers are typically a long numeric string (often around 14-16 digits), sometimes shown with a JD/JJD prefix on parcels routed via partner labels. Retailers may also give you an order reference rather than the raw Yodel number, so check the dispatch email if your code won't track."
+  },
+  "trackingGuide": [
+    "Find your Yodel tracking number in the retailer's dispatch or shipping confirmation email, or in the order details on the store where you bought the item.",
+    "Go to yodel.co.uk and use the 'Track your parcel' box on the homepage.",
+    "Enter your Yodel tracking number (and your postcode if prompted) and submit to see the latest scan events.",
+    "Check the status timeline for the most recent depot, 'out for delivery' or delivery confirmation update.",
+    "If you have several parcels from different shops, paste the same tracking number into Parceler to follow Yodel alongside your other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "Where do I find my Yodel tracking number?",
+      "a": "It usually comes from the retailer, not from Yodel directly. Check the order confirmation or 'your item has been dispatched' email from the shop. Some retailers only show you their own order reference, in which case you may need to enter that on the store's site to reveal the Yodel number, or contact the seller."
+    },
+    {
+      "q": "What does Yodel's tracking number look like?",
+      "a": "It's normally a long numeric string, commonly in the region of 14 to 16 digits. On parcels routed through partner networks you may see a code beginning with letters such as JD or JJD. If your number won't track, double-check you're using the carrier number and not the retailer's order reference."
+    },
+    {
+      "q": "How long does Yodel delivery take?",
+      "a": "Standard Yodel home delivery is typically a couple of working days from dispatch, while the Xpect service aims for next working day on eligible orders. The exact window depends on what the retailer paid for, so the dispatch email's estimated delivery date is your best guide."
+    },
+    {
+      "q": "Why is my Yodel tracking not updating?",
+      "a": "Gaps are common between major scans, for example after a parcel leaves a national hub and before it's processed at your local depot. Tracking can sit unchanged for a day or so over weekends and busy periods. If there's been no movement for several days, contact Yodel or the retailer, as the parcel may be delayed or held at a depot."
+    },
+    {
+      "q": "What does 'Out for delivery' mean on Yodel?",
+      "a": "It means your parcel has reached your local depot, been loaded onto a driver's round and is expected that day. Yodel often offers a delivery time window and updates on the day, but exact timing depends on the driver's route, so it can arrive at any point during their shift."
+    },
+    {
+      "q": "My Yodel parcel says delivered but I don't have it. What now?",
+      "a": "Check around your property, with neighbours, and any safe place such as a porch or bin store, since drivers may leave parcels there or with a nearby address. Look at the delivery details for a photo or 'left with' note, then raise it with Yodel and the retailer if it still can't be found."
+    },
+    {
+      "q": "Does Yodel deliver internationally and handle customs?",
+      "a": "Yodel focuses on UK domestic home delivery but does send parcels abroad through partner carriers, who handle the final delivery and any customs clearance in the destination country. For inbound international items, customs duties and the last-mile carrier are usually outside Yodel's network, so tracking may switch to another carrier."
+    },
+    {
+      "q": "How do I contact Yodel about a problem?",
+      "a": "Yodel's main support channels are on yodel.co.uk, including online help, a virtual assistant and contact options tied to your tracking number. For missing or damaged goods it's often fastest to contact both Yodel and the retailer you ordered from, since the retailer is responsible for the contract of sale."
+    },
+    {
+      "q": "Can I change my Yodel delivery or leave instructions?",
+      "a": "On many parcels Yodel lets you manage the delivery once it's in their system, such as choosing a safe place, leaving it with a neighbour, or selecting a different day, via the tracking page or their app. The options available depend on the parcel and how far along it is in the network."
+    },
+    {
+      "q": "Can I track Yodel and my other parcels in one place?",
+      "a": "Yes. Yodel's own site is the source for live scans, but if you're juggling orders from several shops, Parceler lets you enter your Yodel number alongside other carriers and see every shipment on a single timeline, so you don't have to bounce between different tracking pages."
+    }
+  ],
+  "reviewed": true
+}

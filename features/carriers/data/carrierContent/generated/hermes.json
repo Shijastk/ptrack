@@ -1,0 +1,92 @@
+{
+  "slug": "hermes",
+  "intro": "If you've ordered something from a UK online shop lately, there's a good chance Evri is the one dropping it on your doorstep. Formerly known as Hermes UK, Evri is one of Britain's biggest parcel networks, built around home delivery for retailers and individual senders alike. Whether your tracking link came from a marketplace seller or a courier (\"Your Evri parcel is on its way\"), you can follow every scan here on Parceler without bouncing between different sites.",
+  "aboutLong": "Evri is a UK-focused parcel delivery company that handled hundreds of millions of parcels a year for retailers, marketplaces, and individual senders. It was known for years as Hermes UK before rebranding to Evri in 2022, and many shoppers still recognise the old Hermes name on their tracking and labels. The business grew up around eCommerce returns and home delivery, and it leans heavily on a network of self-employed local couriers plus thousands of ParcelShops and lockers hosted in convenience stores, newsagents, and supermarkets across the country.\n\nA typical Evri parcel is collected from a retailer or dropped at a ParcelShop, sorted through one of the company's regional hubs and depots, and then handed to a local courier for the final leg to your home. Because that last mile is done by a courier covering a fixed local round, deliveries often land in the evening or at weekends, and you'll usually get day-of notifications with a rough time window. International parcels are passed to partner carriers once they leave the UK, which is why overseas tracking can look different from the domestic scans.",
+  "services": [
+    {
+      "name": "Standard home delivery",
+      "blurb": "Evri's bread and butter: next-day and 2-3 day delivery of eCommerce parcels straight to the recipient's door, often with evening and weekend slots."
+    },
+    {
+      "name": "ParcelShop & locker drop-off and collection",
+      "blurb": "Send or collect parcels through thousands of local ParcelShops and out-of-home lockers hosted in shops, handy when you're not home for a courier."
+    },
+    {
+      "name": "eCommerce returns",
+      "blurb": "A big part of Evri's business is handling retailer returns, with print-in-store and paperless QR-code drop-offs at ParcelShops."
+    },
+    {
+      "name": "Send a parcel (C2C)",
+      "blurb": "Individuals can book and pay for parcel delivery directly through Evri to post items to friends, buyers, or marketplace customers."
+    },
+    {
+      "name": "International delivery",
+      "blurb": "Evri ships parcels from the UK to destinations across Europe and worldwide, handing off to local partner carriers for final delivery abroad."
+    },
+    {
+      "name": "Next Day & specified-day options",
+      "blurb": "Faster paid upgrades for senders who need a guaranteed next-day or chosen-day arrival rather than the standard service."
+    }
+  ],
+  "facts": {
+    "hq": "Leeds, United Kingdom",
+    "shippingTypes": [
+      "Standard home delivery",
+      "ParcelShop drop-off/collection",
+      "eCommerce returns",
+      "International"
+    ],
+    "trackingFormatNote": "Evri tracking numbers are typically 16 digits (sometimes shown in spaced groups). You may also see a longer barcode reference on the label; international parcels can carry a partner-carrier number once they leave the UK."
+  },
+  "trackingGuide": [
+    "Find your Evri tracking number in your retailer's dispatch email, the Evri 'on its way' text or email, or your order page (it's usually 16 digits).",
+    "Go to evri.com and use the 'Track your parcel' box on the homepage.",
+    "Enter the tracking number; if asked, add the delivery postcode to confirm it's your parcel.",
+    "Review the latest status and scan history, including the estimated delivery date and any time window for the day of delivery.",
+    "For real-time, day-of updates, watch for Evri's SMS or email notifications, which often include a live map and a tighter delivery window.",
+    "Or paste the same number into Parceler to track it alongside parcels from your other carriers in one place."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Evri tracking number look like?",
+      "a": "Most Evri (formerly Hermes) tracking numbers are 16 digits, sometimes displayed in spaced groups for readability. The label may also show a longer barcode reference, and parcels sent abroad can pick up a separate partner-carrier number once they leave the UK."
+    },
+    {
+      "q": "Why is my Evri tracking not updating?",
+      "a": "Gaps are most common between scans, for example after a parcel leaves a hub but before the local courier scans it for the day's round, or over a busy weekend. If there's been no movement for several days, the parcel may be delayed in transit or awaiting a sorting scan; it's worth checking again the next day before assuming it's lost."
+    },
+    {
+      "q": "How long does Evri delivery take?",
+      "a": "Standard Evri delivery is usually 2-3 working days, with next-day available as a paid upgrade. Actual timing depends on the retailer's chosen service and your local courier's round, which is why parcels often arrive in the evening or at the weekend."
+    },
+    {
+      "q": "What does 'out for delivery' mean on Evri?",
+      "a": "It means your parcel has been handed to the local courier who covers your area and is on their round for the day. You'll often get a text or email with a rough time window; if it doesn't arrive that day, the courier will normally try again the next working day."
+    },
+    {
+      "q": "Is Evri the same as Hermes?",
+      "a": "Yes. Evri is the rebranded name for Hermes UK, which changed in 2022. You may still see the Hermes name on older labels, emails, or third-party tracking, but it's the same network."
+    },
+    {
+      "q": "My Evri parcel says delivered but I don't have it. What should I do?",
+      "a": "Check the tracking for a 'left in safe place' or 'given to neighbour' note and a photo of where it was left, then look around your property and with neighbours. If you still can't find it, contact the retailer you bought from or Evri's support to raise it, ideally with the tracking number and the delivery photo to hand."
+    },
+    {
+      "q": "Does Evri handle international parcels and customs?",
+      "a": "Evri ships from the UK to Europe and other countries, then hands the parcel to a local partner carrier for final delivery. Customs handling depends on the destination country's rules; any duties or taxes are set by that country, not by Evri, and the tracking may switch to the partner carrier's number once it's abroad."
+    },
+    {
+      "q": "How do I contact Evri about a delivery?",
+      "a": "Evri's main support runs through evri.com, including a chatbot and help centre, with options to query a specific parcel using its tracking number. For purchases, it's often quickest to go through the retailer you ordered from, since they hold the account with Evri."
+    },
+    {
+      "q": "What is an Evri ParcelShop?",
+      "a": "ParcelShops are local drop-off and collection points hosted in convenience stores, newsagents, and supermarkets. You can use them to send parcels, drop off returns (often with just a QR code), or collect a parcel if you weren't home for the courier."
+    },
+    {
+      "q": "Can I track Evri and my other carriers in one place?",
+      "a": "Yes, that's the idea behind Parceler. Paste your Evri tracking number alongside numbers from other couriers and see all your parcels' statuses together, instead of logging into a different site for each one."
+    }
+  ],
+  "reviewed": true
+}

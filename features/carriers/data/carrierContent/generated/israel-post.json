@@ -1,0 +1,93 @@
+{
+  "slug": "israel-post",
+  "intro": "Israel Post (Doar Israel) is the national postal operator that handles everything from letters and bills to the flood of AliExpress and Amazon parcels Israeli shoppers order from abroad. If you're waiting on a package routed through Israel Post, tracking it tells you where it sits in the chain — overseas dispatch, the central exchange office, customs clearance, and finally your local branch or doorstep. Drop your tracking number into Parceler and we'll pull the latest scan without you needing to guess which system it lives in.",
+  "aboutLong": "Israel Post is the country's designated postal carrier, operating a nationwide network of post office branches and the Postal Bank alongside its mail and parcel services. For most Israeli consumers it's the default last-mile handler for low-cost international eCommerce — items bought from China, the US and Europe typically arrive in Israel, pass through Israel Post's international exchange/sorting facility, and then move into domestic delivery. The company has modernized heavily in recent years, leaning on automated parcel lockers and pickup points to cope with the surge in cross-border online shopping.\n\nA typical inbound parcel's journey looks like this: the foreign seller hands it to a local post or courier, it's flown to Israel, registered at the international processing center, screened by Israeli customs (where VAT or duty may apply above the de minimis threshold), and then sorted to the recipient's neighborhood branch, a self-service locker, or direct delivery. Domestic shipments and registered mail follow the same branch-and-sorting backbone. Because parcels often hand off between a foreign postal service and Israel Post mid-route, the tracking number you start with may only update at certain milestones — which is exactly where a unifying tracker helps.",
+  "services": [
+    {
+      "name": "Domestic mail & parcels",
+      "blurb": "Standard letters, registered mail and packages delivered to branches, lockers and addresses across Israel."
+    },
+    {
+      "name": "Registered mail (Rashum)",
+      "blurb": "Tracked, signature-backed mail used for official documents, contracts and anything needing proof of delivery."
+    },
+    {
+      "name": "International inbound eCommerce",
+      "blurb": "The main pipeline for AliExpress, Amazon and other overseas orders entering Israel, including customs handling."
+    },
+    {
+      "name": "EMS express international",
+      "blurb": "Israel Post's expedited cross-border courier option for faster, fully tracked international shipments."
+    },
+    {
+      "name": "Self-service parcel lockers & pickup points",
+      "blurb": "A growing network of automated lockers and counters letting recipients collect parcels on their own schedule."
+    },
+    {
+      "name": "Postal Bank & counter services",
+      "blurb": "Bill payment, money transfers and financial services offered at branches alongside mail handling."
+    }
+  ],
+  "facts": {
+    "hq": "Jerusalem, Israel",
+    "shippingTypes": [
+      "Domestic mail & parcels",
+      "Registered mail",
+      "International inbound/outbound",
+      "EMS express",
+      "Parcel lockers"
+    ],
+    "trackingFormatNote": "International items usually carry the 13-character UPU/S10 format — two letters, nine digits, then a two-letter ISO country code ending in 'IL' for Israeli-origin shipments (e.g. RR123456789IL). Inbound parcels often arrive under the sender country's code (e.g. ...CN or ...US). Domestic items may use a numeric barcode instead."
+  },
+  "trackingGuide": [
+    "Find your tracking number — for international items it's typically a 13-character code like RR123456789IL from your seller or shipping confirmation.",
+    "Go to israelpost.co.il and locate the parcel tracking box (חבילות / מעקב משלוחים) on the homepage.",
+    "Enter the tracking number exactly, with no spaces, and submit to see the latest scan and status.",
+    "Review the timeline — watch for milestones like arrival at the international processing center, customs handling, and dispatch to your branch or locker.",
+    "If the status shows the item is waiting at a branch or locker, note any pickup deadline and bring ID to collect it.",
+    "Prefer one place for everything? Paste the same number into Parceler to follow it without switching between the seller's and Israel Post's systems."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Israel Post tracking number look like?",
+      "a": "International shipments use the standard 13-character format: two letters, nine digits, and a two-letter country code (for example RR123456789IL). The 'IL' suffix marks an Israeli-origin item; parcels coming into Israel often end in the sender's country code instead, like CN or US. Domestic items may instead carry a longer numeric barcode."
+    },
+    {
+      "q": "Why is my Israel Post tracking not updating?",
+      "a": "Gaps are most common while a parcel is in transit between two postal systems — for example after a Chinese seller dispatches it but before it's registered at Israel's international processing center. It's normal to see no new scan for several days during the flight and handoff. If it's been stuck well past the expected delivery window with no movement, contact Israel Post or check whether it's being held for customs. Parceler will surface the latest scan from whichever system currently holds the data."
+    },
+    {
+      "q": "How long does Israel Post delivery take?",
+      "a": "Domestic mail and parcels usually arrive within a few business days. International eCommerce timelines vary widely: economy items from Asia can take a few weeks, while EMS express is much faster. Inbound delivery time also depends on customs — items pulled for inspection or VAT collection take longer."
+    },
+    {
+      "q": "Will I have to pay customs or VAT on an inbound parcel?",
+      "a": "It depends on the value. Israel applies VAT and sometimes purchase tax once a shipment's value exceeds the de minimis threshold, so low-cost orders often clear without charges while higher-value ones don't. If duty is due, Israel Post or the customs broker will notify you and the parcel is released once payment is settled. Always check the current threshold, as it can change."
+    },
+    {
+      "q": "My package is 'waiting at a branch' or in a locker — what do I do?",
+      "a": "That status means the item has been delivered to your local post office branch or an automated parcel locker for pickup. Bring an ID (and any locker code or notification sent to you) to collect it, and note the deadline — uncollected parcels are eventually returned to sender."
+    },
+    {
+      "q": "Can I track an inbound AliExpress or Amazon order with Israel Post?",
+      "a": "Often yes, once the item enters Israel and is registered by Israel Post. Early on, the number may only update in the seller's or origin country's tracking. Parceler is handy here because it follows the same number across the foreign postal leg and the Israel Post leg, so you don't have to check two sites."
+    },
+    {
+      "q": "What does 'customs clearance' or 'held by customs' mean on my tracking?",
+      "a": "It means Israeli customs is reviewing the shipment — verifying its declared contents and value and deciding whether VAT or duty applies. Most parcels pass through quickly, but some are held pending inspection or payment. If you're asked to provide information or pay charges, the item won't be released until that's done."
+    },
+    {
+      "q": "How do I contact Israel Post about a delayed or missing parcel?",
+      "a": "Use the customer service channels on israelpost.co.il, including their phone line and online inquiry forms, and have your tracking number ready. For registered mail or insured parcels you can open a formal inquiry. Keep your sender's shipping confirmation in case you need proof of dispatch."
+    },
+    {
+      "q": "Does Israel Post deliver to my door or only to a branch?",
+      "a": "It varies by item type and area. Many parcels — especially low-cost international ones — are routed to a neighborhood branch or self-service locker for pickup rather than home delivery, while registered mail and certain services come to the door. Your tracking status will indicate whether it's out for delivery or waiting for collection."
+    },
+    {
+      "q": "Is the 'IL' at the end of my tracking number important?",
+      "a": "Yes — in the 13-character international format the final two letters are the country of origin. 'IL' means the item was sent from Israel, so you'd see that on outbound shipments. Inbound parcels keep their origin code (such as CN or US) even after Israel Post takes over delivery, which is why a single number can span both postal systems."
+    }
+  ],
+  "reviewed": true
+}

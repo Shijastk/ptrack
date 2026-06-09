@@ -1,0 +1,89 @@
+{
+  "slug": "ekart",
+  "intro": "Ekart Logistics is India's homegrown e-commerce delivery network, best known as the backbone behind Flipkart orders that land at doorsteps from metros to small towns. If you've bought something on Flipkart (or one of the marketplaces Ekart now serves), there's a good chance an Ekart rider is the one carrying your box the last mile. Drop your Ekart tracking ID below and Parceler pulls the latest scan so you don't have to dig through order pages.",
+  "aboutLong": "Ekart started life as Flipkart's in-house supply chain arm and grew into one of the largest logistics operations in India, handling massive daily order volumes across hundreds of cities and thousands of PIN codes. Built specifically for the realities of Indian e-commerce, it leans heavily on cash-on-delivery support, easy returns, and reach into Tier 2 and Tier 3 towns where many national couriers historically struggled. Over time Ekart opened up beyond just Flipkart, offering its fulfilment and delivery network to other sellers and marketplaces.\n\nA typical Ekart parcel moves from a seller's warehouse or a Flipkart fulfilment center into a regional sortation hub, then on to the local delivery center (often called a \"DC\" or hub) nearest the recipient. From there a field executive runs the last-mile drop, and you'll usually get an SMS or app notification with an OTP for cash-on-delivery or high-value items. Returns flow back through the same hubs in reverse, which is why a pickup can take a day or two to show movement.",
+  "services": [
+    {
+      "name": "E-commerce Last-Mile Delivery",
+      "blurb": "The core of Ekart's business: delivering online marketplace orders to homes across India, including deep reach into smaller towns."
+    },
+    {
+      "name": "Cash on Delivery (COD)",
+      "blurb": "Pay-on-arrival collection at the doorstep, a feature Ekart built around because COD is hugely popular with Indian shoppers."
+    },
+    {
+      "name": "Reverse Logistics & Returns",
+      "blurb": "Doorstep pickup and processing of returned or exchanged items, routed back through Ekart's hub network."
+    },
+    {
+      "name": "Fulfilment & Warehousing",
+      "blurb": "Storage, packing, and dispatch services for sellers who want Ekart to manage inventory and shipping end to end."
+    },
+    {
+      "name": "Third-Party Seller Shipping",
+      "blurb": "Pickup and delivery for businesses and marketplaces beyond Flipkart that plug into Ekart's network."
+    }
+  ],
+  "facts": {
+    "hq": "Bengaluru, Karnataka, India",
+    "countriesServed": "India (domestic)",
+    "shippingTypes": [
+      "E-commerce last-mile",
+      "Cash on delivery",
+      "Returns / reverse logistics",
+      "Fulfilment & warehousing"
+    ],
+    "trackingFormatNote": "Ekart tracking IDs are commonly labelled with an FMPC/FMPP prefix followed by a long string of digits (often 14-16 characters total). Flipkart orders also carry a separate Order ID, but the Ekart tracking/AWB number is what works for live shipment scans."
+  },
+  "trackingGuide": [
+    "Find your Ekart tracking ID (sometimes called AWB or shipment number) in your Flipkart order details, or in the SMS/email the seller sent you.",
+    "Go to ekartlogistics.com and locate the track shipment box on the homepage.",
+    "Paste your tracking ID into the field exactly as shown, with no extra spaces.",
+    "Submit to see the current status, the handling hub, and recent scan history.",
+    "If you bought on Flipkart, you can also track inside the Flipkart app under My Orders, which mirrors the Ekart status.",
+    "For one place to watch this alongside your other parcels, paste the same ID into Parceler and we'll keep refreshing it for you."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Ekart tracking number look like?",
+      "a": "Ekart shipment IDs are usually a prefix like FMPC or FMPP followed by a long run of digits, typically around 14-16 characters in total. This is different from your Flipkart Order ID. To track the actual parcel movement, use the Ekart AWB/tracking number rather than the Order ID."
+    },
+    {
+      "q": "Where do I find my Ekart tracking number?",
+      "a": "If you ordered on Flipkart, open My Orders and the shipment/tracking ID is shown in the order's tracking details. Other sellers usually send it by SMS or email once the parcel is picked up. If you only have a Flipkart Order ID, track through the Flipkart app, which links to the live Ekart status."
+    },
+    {
+      "q": "How long does Ekart delivery usually take?",
+      "a": "Within the same city or a metro, Ekart deliveries often arrive in 1-3 days. Cross-state or smaller-town deliveries typically run 3-7 days depending on the route and the seller's dispatch time. Festival peaks, weather, and remote PIN codes can add a day or two."
+    },
+    {
+      "q": "My Ekart tracking is not updating. What should I do?",
+      "a": "Scans can pause for a day while a parcel sits at a sortation hub or moves between cities, so a static status overnight is normal. If there's been no movement for 2-3 days, check with the seller or Flipkart first, since they raise the case with Ekart on your behalf. Parceler will keep polling the tracking so you see the moment a new scan appears."
+    },
+    {
+      "q": "Does Ekart handle international or customs shipments?",
+      "a": "Ekart is built for domestic delivery within India and does not run international courier or customs clearance the way a global carrier does. If your order is coming from overseas, a different international carrier handles the customs leg, and Ekart (or another local courier) may only step in for the final domestic delivery."
+    },
+    {
+      "q": "What does 'Out for Delivery' mean on Ekart?",
+      "a": "It means your parcel has reached the local delivery center and a field executive is carrying it on their route that day. You'll often get an SMS, and for cash-on-delivery or high-value orders you may be asked for an OTP at handover. If you miss the attempt, Ekart usually retries on the next working day."
+    },
+    {
+      "q": "How do I pay cash on delivery with Ekart?",
+      "a": "COD is collected at your door when the executive hands over the parcel. Many routes now also accept UPI or card at delivery, but keep exact cash ready in case digital payment isn't available for your shipment. The amount due matches what your order page showed at checkout."
+    },
+    {
+      "q": "How do I contact Ekart about a delivery problem?",
+      "a": "For Flipkart orders, the fastest route is Flipkart customer support, since they coordinate directly with Ekart and can re-trigger a delivery or pickup. Ekart also lists support contact options on ekartlogistics.com. Have your tracking ID and order details ready to speed things up."
+    },
+    {
+      "q": "Can I track an Ekart return or pickup?",
+      "a": "Yes. When you request a return or exchange, Ekart generates a pickup that you can track the same way as a delivery, using the return shipment ID. It can take a day or two to show the first scan after the executive collects the item, since it travels back through the hub network."
+    },
+    {
+      "q": "Can I track Ekart and my other couriers in one place?",
+      "a": "Yes, that's exactly what Parceler is for. Paste your Ekart tracking ID and we'll pull live status, then add your other shipments from different carriers so everything sits on a single page instead of separate apps and websites."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "seur",
+  "intro": "SEUR is one of Spain's oldest and best-known express couriers, the company many Spaniards still think of first when an online order is on its way. If you're tracking a SEUR parcel, paste your number below and Parceler pulls the latest movement straight from SEUR's network, including the international legs handled through its DPD partners.",
+  "aboutLong": "Founded in Spain back in 1942, SEUR pioneered express courier service in the country and grew into one of its largest parcel and logistics operators. Today it's part of GeoPost/DPDgroup, the international parcel arm of France's La Poste, which means a SEUR label you receive at home is often the Spanish end of a wider European DPD movement. Beyond standard parcels, SEUR runs a dense pickup-point network (SEUR Pickup) and handles a heavy volume of eCommerce deliveries for retailers across the Iberian Peninsula.\n\nWhen you order from a Spanish or European store, the parcel typically enters SEUR's hub network, sorts through a regional center, and is assigned to a local delivery route or a nearby pickup point. International items arriving into Spain are frequently injected via DPD and then completed on the last mile by SEUR couriers, which is why a single shipment can show both DPD and SEUR scans along the way.",
+  "services": [
+    {
+      "name": "SEUR 24 (Next-Day Express)",
+      "blurb": "SEUR's flagship next-business-day delivery for parcels sent within Spain, the service that built the company's reputation."
+    },
+    {
+      "name": "SEUR 48 / Standard",
+      "blurb": "A more economical two-day option for domestic shipments where speed is less critical than cost."
+    },
+    {
+      "name": "SEUR Pickup",
+      "blurb": "Delivery to and collection from thousands of partner shops and lockers across Spain and Portugal for shoppers who aren't home during the day."
+    },
+    {
+      "name": "International (via DPD network)",
+      "blurb": "Cross-border shipping across Europe and worldwide, handed off to the DPDgroup network that SEUR belongs to."
+    },
+    {
+      "name": "eCommerce & Returns",
+      "blurb": "Integrated delivery, returns and cash-on-delivery solutions used by online retailers shipping to Iberian customers."
+    },
+    {
+      "name": "Frío (Temperature-Controlled)",
+      "blurb": "Refrigerated and cold-chain transport for pharmaceuticals, food and other temperature-sensitive goods."
+    }
+  ],
+  "facts": {
+    "founded": "1942",
+    "hq": "Madrid, Spain",
+    "countriesServed": "Spain and Portugal domestically, with international reach via the DPDgroup network across Europe and beyond",
+    "shippingTypes": [
+      "Domestic express (next-day)",
+      "Standard parcel",
+      "Pickup-point delivery",
+      "International / cross-border",
+      "Temperature-controlled"
+    ],
+    "trackingFormatNote": "SEUR tracking references are commonly numeric and are often shown as a long shipment number; international items moving through the DPD network may instead carry a 14-digit DPD parcel number. Format can vary by service and sender."
+  },
+  "trackingGuide": [
+    "Find your SEUR tracking number in the shipping confirmation email or SMS from the store you bought from (it may be labelled 'número de seguimiento' or 'expedición').",
+    "Go to seur.com and locate the tracking box on the homepage (look for 'Localizador' or 'Seguir mi envío').",
+    "Enter your tracking or shipment number and submit to see the latest status and scan history.",
+    "If your item came from outside Spain, also try the same number on the DPD tracker, since international legs are handled through the DPD network.",
+    "Or paste the number into Parceler to follow SEUR and any DPD hand-off in one place without switching between sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does a SEUR tracking number look like?",
+      "a": "SEUR shipments usually carry a numeric shipment/expedición number, while parcels moving internationally through the DPD network often show a 14-digit DPD parcel number instead. If your number doesn't work on seur.com, try it on the DPD tracker, or just paste it into Parceler and we'll route it to the right network automatically."
+    },
+    {
+      "q": "How long does SEUR delivery take in Spain?",
+      "a": "SEUR 24 is designed for next-business-day delivery within mainland Spain, while SEUR 48 standard typically takes about two business days. Deliveries to the Balearics, Canary Islands or remote areas can take longer, and customs on island/international items adds time."
+    },
+    {
+      "q": "Why is my SEUR tracking not updating?",
+      "a": "Scans pause between sorting steps, so it's normal to see no movement overnight, on weekends, or while a parcel waits at a hub. If nothing changes for more than two to three business days, contact SEUR or the seller. Parceler keeps polling for you so you don't have to refresh the page yourself."
+    },
+    {
+      "q": "My order is from another country — why do I see both DPD and SEUR scans?",
+      "a": "SEUR is part of DPDgroup, so international parcels often travel on DPD's network and are delivered on the last mile in Spain by SEUR. Seeing both names is expected and means your parcel was handed off for local delivery."
+    },
+    {
+      "q": "How do I track a SEUR parcel held in customs?",
+      "a": "For items entering Spain from outside the EU, the status may show a customs hold while duties or paperwork are processed. SEUR or its broker will usually contact you if payment or documents are needed; once cleared, tracking resumes with onward delivery scans."
+    },
+    {
+      "q": "What is SEUR Pickup and can I track to a pickup point?",
+      "a": "SEUR Pickup lets parcels be delivered to a partner shop or locker for collection at your convenience. Tracking will show 'available for collection' (or similar) at the chosen point, along with the address and collection deadline."
+    },
+    {
+      "q": "What does 'en reparto' or 'out for delivery' mean on SEUR tracking?",
+      "a": "'En reparto' means the parcel is loaded on a courier's van and scheduled for delivery that day. If you miss the courier, SEUR typically reattempts or diverts the parcel to a nearby pickup point."
+    },
+    {
+      "q": "How do I contact SEUR about a delivery problem?",
+      "a": "You can reach SEUR through the customer support and chat options on seur.com, or via your tracking page where contact and incident links appear. Have your shipment number ready, as the agent will need it to locate your parcel."
+    },
+    {
+      "q": "Can I change the delivery date or address of a SEUR parcel?",
+      "a": "For many shipments SEUR offers delivery options (reschedule, redirect to a pickup point, or leave with a neighbour) through its site or the notification it sends you. Availability depends on the service the sender chose and how far along the parcel is."
+    },
+    {
+      "q": "Why use Parceler instead of seur.com directly?",
+      "a": "If you're tracking parcels from several stores and carriers, Parceler shows them all on one screen and follows the DPD-to-SEUR hand-off automatically, so you don't have to guess which site to check for each number."
+    }
+  ],
+  "reviewed": true
+}

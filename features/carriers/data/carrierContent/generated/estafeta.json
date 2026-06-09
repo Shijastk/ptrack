@@ -1,0 +1,84 @@
+{
+  "slug": "estafeta",
+  "intro": "Estafeta is one of Mexico's homegrown logistics heavyweights, the orange-and-white trucks and planes you'll spot crisscrossing the country to move everything from documents to eCommerce orders. If you've bought from a Mexican online store or shipped within Mexico, there's a good chance Estafeta carried your parcel. Drop your tracking number here and Parceler pulls the latest scan so you don't have to dig through the carrier's portal.",
+  "aboutLong": "Estafeta Mexicana is a Mexico City-based courier and logistics company that has built one of the most extensive domestic delivery networks in the country, reaching cities, towns, and rural ZIP codes that many international carriers route through partners. It runs its own air fleet alongside a large ground operation, which is how it manages next-day and time-definite express service across Mexico's long geography. Beyond classic courier work, Estafeta has leaned heavily into eCommerce fulfillment, warehousing, and last-mile delivery as online shopping in Mexico has boomed.\n\nMost shoppers encounter Estafeta when a Mexican retailer or marketplace hands off their order for domestic delivery, or when an international shipment crosses into Mexico and Estafeta handles the final legs. A parcel typically gets scanned at an origin branch (sucursal), moves through a regional sorting hub by ground or air, clears customs if it arrived from abroad, and is then assigned to a local route for delivery to the recipient's door or a nearby pickup point.",
+  "services": [
+    {
+      "name": "Día Siguiente (Next-Day Express)",
+      "blurb": "Time-definite next-business-day delivery between major Mexican cities, relying on Estafeta's own air network to bridge long distances."
+    },
+    {
+      "name": "Dos Días / Terrestre (Ground)",
+      "blurb": "More economical multi-day ground service for domestic parcels where speed is less critical than cost."
+    },
+    {
+      "name": "International Shipping",
+      "blurb": "Inbound and outbound cross-border shipments, often in partnership with global carriers, with Estafeta handling Mexican customs clearance and final delivery."
+    },
+    {
+      "name": "eCommerce & Fulfillment",
+      "blurb": "Warehousing, order processing, and last-mile delivery built specifically for online retailers selling into the Mexican market."
+    },
+    {
+      "name": "Freight & LTL",
+      "blurb": "Palletized and heavier cargo movement for business customers that outgrow standard parcel service."
+    }
+  ],
+  "facts": {
+    "hq": "Mexico City, Mexico",
+    "shippingTypes": [
+      "Next-day express",
+      "Ground / multi-day",
+      "International",
+      "eCommerce fulfillment",
+      "Freight"
+    ],
+    "trackingFormatNote": "Estafeta domestic tracking numbers (guías) are commonly all-numeric and around 10-30 digits depending on the product. International shipments handed off via partner carriers may instead carry that partner's format."
+  },
+  "trackingGuide": [
+    "Find your Estafeta tracking number (número de guía) on your shipping confirmation, the seller's order page, or the printed waybill.",
+    "Go to estafeta.com and locate the 'Rastreo' / tracking box, usually near the top of the homepage.",
+    "Paste in your guía number (you can often enter several at once, separated by commas) and submit.",
+    "Read the status timeline to see the latest scan, location, and any delivery or exception notes.",
+    "Or skip the carrier site and enter the same number into Parceler to see the status alongside any other carriers in the same place."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Estafeta tracking number look like?",
+      "a": "Domestic Estafeta guías are typically all numbers, generally in the 10-to-30-digit range depending on the service. If your order shipped internationally and was handed to Estafeta for Mexican delivery, you may instead have a tracking code in the originating carrier's format - paste whichever number you have into Parceler and we'll try to resolve it."
+    },
+    {
+      "q": "How long does Estafeta delivery take?",
+      "a": "It depends on the service. Día Siguiente targets next business day between major cities, while ground (Dos Días/Terrestre) usually runs two or more business days. Remote or rural destinations and international shipments clearing customs can take longer than the headline transit time."
+    },
+    {
+      "q": "Why is my Estafeta tracking not updating?",
+      "a": "Gaps are normal between major scan points, especially while a parcel is in transit between hubs or sitting in customs. A status can also stall over weekends and Mexican holidays. If there's been no movement for several business days, contact Estafeta with your guía number to confirm there's no exception."
+    },
+    {
+      "q": "How does Estafeta handle customs on international shipments?",
+      "a": "For parcels arriving from abroad, Estafeta (or its customs broker) processes the shipment through Mexican customs, which may involve duties, taxes, or extra documentation before release. You'll often see a customs-related status in the tracking, and clearance time varies by the contents and declared value."
+    },
+    {
+      "q": "What does 'en tránsito' or 'en ruta de entrega' mean?",
+      "a": "'En tránsito' means your parcel is moving through Estafeta's network between facilities, and 'en ruta de entrega' (out for delivery) means it's on a vehicle for delivery that day. If you see a delivery exception or 'domicilio no localizado' (address not found), the courier couldn't complete delivery and may reattempt or hold it at a branch."
+    },
+    {
+      "q": "Can I pick up my Estafeta package at a branch?",
+      "a": "Yes. If delivery isn't completed or you prefer it, parcels can often be held for pickup at an Estafeta branch (sucursal). The tracking status or a notice will usually tell you which location and how long they'll hold it before returning it to sender."
+    },
+    {
+      "q": "How do I contact Estafeta about a delayed or lost parcel?",
+      "a": "Use the customer service options on estafeta.com, including their phone lines and online help, and have your guía number ready. For business or eCommerce volume, Estafeta also offers dedicated account support."
+    },
+    {
+      "q": "Can I track an Estafeta package without going to estafeta.com?",
+      "a": "Yes - that's the point of Parceler. Enter your Estafeta guía here and we'll fetch the latest status, which is handy when you're also tracking shipments from other carriers and want everything in one view."
+    },
+    {
+      "q": "Does Estafeta deliver outside of Mexico?",
+      "a": "Estafeta's core strength is domestic Mexican delivery, but it also handles international shipments inbound and outbound, frequently working with global partner carriers for the portions outside Mexico while managing the Mexican side itself."
+    }
+  ],
+  "reviewed": true
+}

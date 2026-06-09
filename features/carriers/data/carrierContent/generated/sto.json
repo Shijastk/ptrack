@@ -1,0 +1,85 @@
+{
+  "slug": "sto",
+  "intro": "STO Express (申通快递) is one of China's original \"Tongda\" couriers, the cluster of Shanghai-area delivery firms that grew up alongside the country's e-commerce boom. If you've bought something on Taobao, Tmall, or a cross-border marketplace, there's a good chance an STO van handled the last leg. Drop your tracking number below and Parceler will pull the latest scans without making you hunt across Chinese-language pages.",
+  "aboutLong": "Founded in 1993 in Shanghai, STO Express (Shentong Express) is one of the pioneers of China's private parcel industry and a core member of the \"Tongda\" group of carriers (alongside YTO, ZTO, and Yunda) that handle the bulk of domestic e-commerce shipments. The company runs an enormous franchise-and-hub network across mainland China, with sortation centers feeding thousands of local delivery branches. Alibaba's logistics arm, Cainiao, holds a stake in STO, which is part of why so many marketplace orders flow through its system.\n\nMost STO parcels start when a seller hands a package to a local branch, where it's scanned and trucked to a regional sorting hub. From there it moves hub-to-hub across the country before reaching the destination branch and a courier who completes the final delivery. For international and cross-border orders, STO works with forwarders and partner postal/express networks, so a shipment may switch to a local carrier once it clears customs in the destination country — which is exactly where a unified tracker helps you follow the handoff.",
+  "services": [
+    {
+      "name": "Domestic Express (China)",
+      "blurb": "STO's bread and butter: standard intra-China parcel delivery linking online sellers to buyers through its hub-and-branch network."
+    },
+    {
+      "name": "E-commerce Fulfillment",
+      "blurb": "High-volume pickup and delivery for Taobao, Tmall, Pinduoduo and other marketplace sellers, tightly integrated with Cainiao logistics."
+    },
+    {
+      "name": "Cross-border / International",
+      "blurb": "International parcel handling for outbound China shipments, typically handed to partner carriers or postal networks for last-mile delivery abroad."
+    },
+    {
+      "name": "Cold Chain & Specialty",
+      "blurb": "Temperature-controlled and specialized handling options for goods that need more than standard ground transport."
+    },
+    {
+      "name": "Warehousing & Supply Chain",
+      "blurb": "Storage, sorting and distribution services for business shippers who want STO to manage inventory closer to their customers."
+    }
+  ],
+  "facts": {
+    "founded": "1993",
+    "hq": "Shanghai, China",
+    "shippingTypes": [
+      "Domestic express",
+      "E-commerce parcels",
+      "Cross-border/international",
+      "Cold chain"
+    ],
+    "trackingFormatNote": "STO Express tracking numbers are typically all-numeric and commonly 12-15 digits long. Cross-border shipments routed through partner or postal networks may instead show a different format (for example, a 13-character code ending in CN), depending on how the parcel was lodged.",
+    "supportHours": "STO's domestic customer service hotline in China (95543) generally operates daily, though hours can vary by region and franchise branch."
+  },
+  "trackingGuide": [
+    "Find your STO Express tracking number on your order confirmation, shipping notice, or the parcel label (it's usually the long numeric code).",
+    "Go to STO's official site at sto.cn and look for the tracking ('查询' / order query) box on the homepage.",
+    "Enter your tracking number exactly as shown, with no spaces, and submit to see the scan history.",
+    "If the page is in Chinese, use your browser's translate feature, or simply paste the same number into Parceler for an English timeline.",
+    "For cross-border orders, also check the destination-country carrier the parcel was handed to — Parceler stitches both legs together so you don't have to switch sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does an STO Express tracking number look like?",
+      "a": "Domestic STO numbers are usually a single string of digits, commonly 12 to 15 characters with no letters. If your code looks different — for instance a mix of letters and numbers ending in CN — your order was likely sent cross-border through a partner or postal network, and you may need to track it on both STO and the receiving carrier."
+    },
+    {
+      "q": "Why is my STO Express tracking not updating?",
+      "a": "Gaps are normal between major scans. A parcel can sit on a long-haul truck between sorting hubs for a day or two without a new event, and updates often lag during peak periods like Singles' Day (11.11) or Chinese New Year, when volumes spike and many branches slow down. If there's no movement for several days, contact the branch that last scanned it."
+    },
+    {
+      "q": "How long does STO Express delivery take?",
+      "a": "Within mainland China, typical STO deliveries land in roughly 2-4 days, faster between major cities and slower to remote areas. Cross-border parcels take much longer — often 1-4 weeks — because of international transit, customs clearance, and the handoff to a local carrier in the destination country."
+    },
+    {
+      "q": "My STO Express parcel is going internationally — how do I track it through customs?",
+      "a": "For outbound China orders, STO's scans usually stop once the parcel leaves the country and is transferred to a partner or postal service. After that, customs status and final delivery appear under the destination carrier's tracking. Parceler is handy here because it can follow the parcel across both networks from one page."
+    },
+    {
+      "q": "Is STO Express the same as ZTO, YTO, or Yunda?",
+      "a": "No — they're separate companies, but they're all part of the same 'Tongda' family of Shanghai-area couriers that emerged with China's e-commerce growth. They have similar names and overlapping franchise-style models, so it's easy to mix them up. Always double-check which one your seller actually used."
+    },
+    {
+      "q": "What does 'in transit' or a hub scan mean on STO tracking?",
+      "a": "A hub or sorting-center scan means your parcel has reached a regional facility and is being routed toward the next stop or your destination branch. 'In transit' simply means it's moving between facilities. The status you want to see is the destination-branch arrival, followed by an out-for-delivery scan."
+    },
+    {
+      "q": "Can I track STO Express in English?",
+      "a": "STO's own site (sto.cn) is primarily in Chinese, so you'd normally rely on browser translation. To skip that, paste your tracking number into Parceler and you'll get the same scan history presented in English on a single timeline."
+    },
+    {
+      "q": "How do I contact STO Express about a problem?",
+      "a": "In China, STO operates a customer service hotline (95543), and individual franchise branches often have their own local contact details on the parcel slip. For a specific delivery issue, reaching out to the branch that last scanned your package is usually the fastest route."
+    },
+    {
+      "q": "My tracking shows delivered but I didn't get my parcel — what now?",
+      "a": "First check with neighbors, building reception, or a parcel locker, since STO couriers sometimes leave items there. If it's genuinely missing, contact the delivering branch right away with your tracking number, as they can confirm where and to whom it was handed off."
+    }
+  ],
+  "reviewed": true
+}

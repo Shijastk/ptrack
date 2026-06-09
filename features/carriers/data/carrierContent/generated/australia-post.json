@@ -1,0 +1,88 @@
+{
+  "slug": "australia-post",
+  "intro": "Australia Post is the country's national postal service, and odds are if you've ordered something to an Australian address, it touched their network at some point. Whether your parcel is a domestic Express Post envelope or an overseas order clearing customs, you can follow it with a single tracking ID. Drop that number into Parceler and we'll pull the latest scan for you, no app or login required.",
+  "aboutLong": "Australia Post (officially the Australian Postal Corporation) traces its roots back to the colonial postal services of the early 1800s and was established in its modern Commonwealth form in the mid-20th century. It runs one of the largest delivery networks in the country, with thousands of post offices, street posting boxes, and parcel lockers spanning everything from inner-city Sydney to remote outback towns. Beyond letters and parcels, it owns the StarTrack freight brand and operates MyPost and Parcel Collect services that let people redirect deliveries to a nearby pickup point.\n\nFor most shoppers, an Australia Post parcel arrives because an online retailer chose them as the carrier, or because an international shipment was handed off to Australia Post for the final domestic leg. Items move from a sorting facility to a local delivery centre, then out with a postie or contractor; if you're not home, smaller parcels go in the box or a card is left, while signature items head to your local post office or a Parcel Locker for collection.",
+  "services": [
+    {
+      "name": "Parcel Post",
+      "blurb": "The standard domestic option for sending parcels across Australia, with tracking included and typical delivery in a few business days depending on distance."
+    },
+    {
+      "name": "Express Post",
+      "blurb": "Australia Post's fastest guaranteed domestic service, delivering next business day between major metro areas within the Express Post network."
+    },
+    {
+      "name": "International Post (Standard, Economy & Express)",
+      "blurb": "Tiered options for sending parcels overseas, ranging from budget economy sea/air freight to tracked international express to most countries."
+    },
+    {
+      "name": "StarTrack",
+      "blurb": "Australia Post's road and air freight arm for larger consignments and business logistics, often used for bulky or palletised goods."
+    },
+    {
+      "name": "Parcel Collect & Parcel Lockers",
+      "blurb": "Lets recipients redirect deliveries to a 24/7 parcel locker or a post office for pickup at a time that suits them."
+    },
+    {
+      "name": "MyPost Deliveries",
+      "blurb": "A free account feature that consolidates incoming parcels, sends delivery notifications, and lets you set safe-drop and redirection preferences."
+    }
+  ],
+  "facts": {
+    "hq": "Melbourne, Victoria, Australia",
+    "shippingTypes": [
+      "Letters & mail",
+      "Domestic parcels",
+      "Express parcels",
+      "International parcels",
+      "Freight (StarTrack)"
+    ],
+    "trackingFormatNote": "Australia Post tracking IDs are commonly a 12-or-more-character alphanumeric code (for example starting with letters and ending in two letters like RA123456789AU style for international items, or strings beginning with prefixes such as 33 / AP / MB for domestic parcels). Lengths vary by product, so the safest approach is to copy the exact number from your sender's confirmation."
+  },
+  "trackingGuide": [
+    "Find your tracking number in the order confirmation email, shipping notification, or receipt from whoever sent the parcel.",
+    "Go to auspost.com.au and use the 'Track' search box at the top of the homepage (or open the AusPost app).",
+    "Paste your tracking ID into the box and select track to see the latest status and scan history.",
+    "For multiple parcels, sign in to a free MyPost account to see all your incoming deliveries in one place with notifications.",
+    "Prefer one dashboard across carriers? Enter the same number into Parceler and we'll fetch the Australia Post status alongside any other shipments you're tracking."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Australia Post tracking number look like?",
+      "a": "It's usually a 12-or-more-character mix of letters and numbers. International items often follow the universal format ending in 'AU' (like RA123456789AU), while domestic parcels frequently start with prefixes such as 33, AP, or MB. Always copy the exact code from your sender, since the length differs by product."
+    },
+    {
+      "q": "Why is my Australia Post tracking not updating?",
+      "a": "Scans only happen when a parcel passes through a sorting facility or delivery point, so gaps of a day or two are normal, especially over weekends or during peak periods like Christmas. If there's been no movement for several business days, it's worth contacting Australia Post or the sender, as the item may be awaiting a scan or held somewhere."
+    },
+    {
+      "q": "How long does Australia Post delivery take?",
+      "a": "Express Post is typically next business day between metro areas in its network, Parcel Post usually takes a few business days domestically, and remote or regional addresses take longer. International times vary widely by destination and service, from a few days for Express to several weeks for Economy."
+    },
+    {
+      "q": "My parcel is stuck in customs — what should I do?",
+      "a": "For international items, Australia Post handles the domestic leg but customs clearance is managed by the Australian Border Force, and parcels can pause there while duties, GST, or inspections are processed. You may be contacted to pay charges or supply documents; until that's cleared, tracking will sit on a customs status and there's little the carrier can do to speed it up."
+    },
+    {
+      "q": "What does 'awaiting collection' or 'carded' mean?",
+      "a": "It means delivery was attempted but the parcel needs to be picked up — often because it required a signature or didn't fit your mailbox. You'll usually have a card or notification telling you which post office or Parcel Locker is holding it, and there's a limited window (commonly around 10 business days) before it's returned to sender."
+    },
+    {
+      "q": "Can I track an Australia Post parcel without a tracking number?",
+      "a": "Tracking generally requires the ID issued at lodgement. If you don't have it, ask the sender or retailer, since they receive it at the time of postage. With a MyPost account linked to your address, some incoming parcels also appear automatically without you needing to enter the number."
+    },
+    {
+      "q": "How do I redirect my parcel or pick it up somewhere else?",
+      "a": "Use Parcel Collect to have items sent to a nearby post office or 24/7 Parcel Locker, or set delivery preferences and safe-drop instructions through a free MyPost account. These need to be arranged before or during delivery rather than after a failed attempt."
+    },
+    {
+      "q": "How do I contact Australia Post about a delayed or lost parcel?",
+      "a": "You can lodge an enquiry through the help section on auspost.com.au, the AusPost app, or by phone, and for retail orders it often helps to also contact the sender. Have your tracking number ready, as they'll need it to investigate."
+    },
+    {
+      "q": "Can I track Australia Post and other carriers in one place?",
+      "a": "Yes. Australia Post often handles only the local delivery leg of an international shipment, so a single order can span multiple carriers. Parceler lets you paste in one number and follow it end to end, and keep Australia Post parcels next to shipments from other carriers in a single view."
+    }
+  ],
+  "reviewed": true
+}

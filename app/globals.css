@@ -1,0 +1,367 @@
+@import "tailwindcss";
+
+@theme {
+  /* ========== COLORS ========== */
+  --color-orange: #F97316;
+  --color-orange-dark: #E15F09;
+  --color-orange-light: #FFF7F1;
+
+  /* Neutral scale */
+  --color-gray-50:  #FAFBFC;
+  --color-gray-100: #F4F6F8;
+  --color-gray-200: #E3E8EE;
+  --color-gray-300: #C1C9D2;
+  --color-gray-500: #697386;
+  --color-gray-700: #3C4257;
+  --color-gray-900: #1A1F36;
+
+  /* Legacy aliases retuned to gray scale */
+  --color-navy:   #1A1F36;
+  --color-slate:  #3C4257;
+  --color-muted:  #697386;
+  --color-border: #E3E8EE;
+  --color-bg:     #FAFBFC;
+
+  --color-green:    #15994A;
+  --color-green-bg: #E6F6EC;
+
+  /* ========== TYPOGRAPHY ========== */
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+
+  /* ========== RADIUS ========== */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+
+  /* ========== SHADOWS ========== */
+  --shadow-xs: 0 1px 2px rgba(16,24,40,0.04);
+  --shadow-sm: 0 1px 2px rgba(16,24,40,0.05);
+  --shadow-md: 0 2px 6px rgba(16,24,40,0.06);
+  --shadow-lg: 0 6px 20px rgba(16,24,40,0.08);
+
+  /* ========== Z-INDEX ========== */
+  --z-sticky: 100;
+  --z-modal: 998;
+
+  /* ========== ANIMATION TOKENS ========== */
+  --animate-fade-in: fadeIn 0.3s ease-in-out;
+  --animate-slide-up: slideUp 0.3s ease-out;
+}
+
+/* Global font — applies to every element automatically */
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: white
+  }
+}
+
+/* Required keyframes (still global CSS in v4) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes marquee-ltr {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.333%); }
+}
+
+@keyframes marquee-rtl {
+  from { transform: translateX(-33.333%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes loaderDot {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+/* ========== SCROLLBAR — thin, visible only while scrolling ========== */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+
+  html.is-scrolling * {
+    scrollbar-color: rgba(26, 31, 54, 0.28) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-button,
+  ::-webkit-scrollbar-corner {
+    display: none;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 999px;
+    transition: background-color 200ms ease;
+  }
+
+  html.is-scrolling ::-webkit-scrollbar-thumb {
+    background-color: rgba(26, 31, 54, 0.28);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(26, 31, 54, 0.45);
+  }
+}
+
+/* ========== PAGE TRANSITION (soft fade + 8px slide-up) ========== */
+::view-transition-old(page) {
+  animation: 150ms ease-out both page-fade-out;
+}
+::view-transition-new(page) {
+  animation: 220ms ease-out 120ms both page-fade-in;
+}
+
+@keyframes page-fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes page-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* ========== SCROLL REVEAL ========== */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition:
+      opacity 800ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+
+  /* Directional variants */
+  [data-reveal="up"]    { transform: translateY(40px); }
+  [data-reveal="down"]  { transform: translateY(-40px); }
+  [data-reveal="left"]  { transform: translateX(-48px); }
+  [data-reveal="right"] { transform: translateX(48px); }
+  [data-reveal="zoom"]  { transform: scale(0.92); }
+  [data-reveal="fade"]  { transform: none; }
+
+  /* Color-only reveal: no movement, no opacity change — just background color shift.
+     Override --reveal-from / --reveal-to inline to customise per section. */
+  [data-reveal="color"] {
+    opacity: 1;
+    transform: none;
+    background-color: var(--reveal-from, #334155);
+    transition: background-color 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal="color"].is-revealed {
+    background-color: var(--reveal-to, #0F172A);
+  }
+
+  [data-reveal]:not([data-reveal="color"]).is-revealed {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* ========== BLOG (headless WordPress) ARTICLE CONTENT ========== */
+.blog-content {
+  color: var(--color-slate);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.blog-content p,
+.blog-content ul,
+.blog-content ol,
+.blog-content figure,
+.blog-content blockquote,
+.blog-content pre,
+.blog-content table {
+  margin-top: 1.25rem;
+}
+.blog-content h2 {
+  margin-top: 2.5rem;
+  color: var(--color-navy);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.blog-content h3 {
+  margin-top: 2rem;
+  color: var(--color-navy);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.blog-content h4 {
+  margin-top: 1.5rem;
+  color: var(--color-navy);
+  font-size: 1.075rem;
+  font-weight: 600;
+}
+.blog-content a {
+  color: var(--color-orange);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.blog-content a:hover {
+  color: var(--color-orange-dark);
+}
+.blog-content ul,
+.blog-content ol {
+  padding-left: 1.5rem;
+}
+.blog-content ul {
+  list-style: disc;
+}
+.blog-content ol {
+  list-style: decimal;
+}
+.blog-content li {
+  margin-top: 0.5rem;
+}
+.blog-content img {
+  height: auto;
+  max-width: 100%;
+  border-radius: 0.75rem;
+}
+.blog-content figcaption {
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+.blog-content blockquote {
+  border-left: 3px solid var(--color-orange);
+  padding-left: 1rem;
+  color: var(--color-muted);
+  font-style: italic;
+}
+.blog-content pre {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: var(--color-gray-100);
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+.blog-content code {
+  border-radius: 0.25rem;
+  background: var(--color-gray-100);
+  padding: 0.125rem 0.375rem;
+  font-size: 0.9em;
+}
+.blog-content pre code {
+  background: transparent;
+  padding: 0;
+}
+.blog-content > :first-child {
+  margin-top: 0;
+}
+
+/* ========== LEGAL PAGES (Privacy / Terms) ========== */
+.legal-prose {
+  color: var(--color-slate);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.legal-prose > :first-child {
+  margin-top: 0;
+}
+.legal-prose p {
+  margin-top: 1.15rem;
+}
+.legal-prose strong {
+  color: var(--color-navy);
+  font-weight: 600;
+}
+.legal-prose a {
+  color: var(--color-orange);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-prose a:hover {
+  color: var(--color-orange-dark);
+}
+.legal-prose ul {
+  margin-top: 1rem;
+  padding-left: 1.35rem;
+  list-style: disc;
+}
+.legal-prose li {
+  margin-top: 0.6rem;
+  padding-left: 0.35rem;
+}
+.legal-prose li::marker {
+  color: var(--color-muted);
+}
+
+/* Ribbon "tab" section heading (17TRACK-style chamfered badge) */
+.legal-prose h2 {
+  display: inline-block;
+  margin-top: 2.75rem;
+  margin-bottom: 1.1rem;
+  padding: 0.5rem 1.6rem 0.5rem 1.1rem;
+  background: var(--color-gray-200);
+  color: var(--color-navy);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  clip-path: polygon(
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%,
+    0 12px
+  );
+}
+
+/* Inline highlight */
+.legal-prose mark {
+  background: var(--color-orange-light);
+  color: var(--color-navy);
+  padding: 0.05em 0.3em;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Highlighted callout box */
+.legal-callout {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid color-mix(in srgb, var(--color-orange) 28%, transparent);
+  border-radius: var(--radius-lg);
+  background: var(--color-orange-light);
+}
+.legal-callout p {
+  margin-top: 0;
+}
+.legal-callout svg {
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  color: var(--color-orange);
+}

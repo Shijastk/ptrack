@@ -1,0 +1,86 @@
+{
+  "slug": "royal-mail",
+  "intro": "Royal Mail is the UK's national postal service, and if you've ordered almost anything from a British shop you've probably had a parcel travel through its network. Whether your item is moving via tracked 24/48, Special Delivery, or an international service, you can follow it here on Parceler without hunting for the right tracking page. Just drop in your reference number and we'll pull the latest scan.",
+  "aboutLong": "Royal Mail traces its roots back to 1516, making it one of the oldest postal organisations in the world, and it remains the backbone of letter and parcel delivery across the United Kingdom. It runs a vast network of mail centres, delivery offices, and the familiar red post boxes and vans, reaching every UK address through the universal service obligation that requires it to deliver to all 30-plus million UK addresses six days a week. Alongside everyday post it handles a huge share of UK eCommerce parcels, with sister company Parcelforce Worldwide covering heavier and express freight.\n\nA typical Royal Mail parcel is collected or posted, sorted at a regional mail centre, trunked overnight to the centre nearest its destination, then handed to a local delivery office where a postie completes the final mile. Tracked items are scanned at these handover points, so the events you see usually jump from \"item accepted\" to \"received at hub\" to \"out for delivery\" rather than continuous GPS-style updates.",
+  "services": [
+    {
+      "name": "Tracked 24 & Tracked 48",
+      "blurb": "Royal Mail's mainstay domestic parcel services aiming for next-day or two-day delivery, with end-to-end tracking and optional signature on delivery."
+    },
+    {
+      "name": "Special Delivery Guaranteed",
+      "blurb": "A premium, fully tracked and insured service that targets delivery by 1pm the next working day, popular for valuables and time-critical documents."
+    },
+    {
+      "name": "International Tracked & Signed",
+      "blurb": "Cross-border services to most countries with tracking that hands off to the destination postal operator once the item leaves the UK."
+    },
+    {
+      "name": "Click & Drop / eCommerce shipping",
+      "blurb": "Online label creation and bulk shipping tools that let retailers and marketplace sellers print Royal Mail postage and feed tracking back to buyers."
+    },
+    {
+      "name": "Standard & First/Second Class post",
+      "blurb": "Everyday letter and small-parcel post; larger or upgraded items carry a tracking barcode while basic letters do not."
+    }
+  ],
+  "facts": {
+    "founded": "1516",
+    "hq": "London, United Kingdom",
+    "shippingTypes": [
+      "Domestic parcels",
+      "Letters and large letters",
+      "Express/guaranteed",
+      "International postal",
+      "eCommerce"
+    ],
+    "trackingFormatNote": "Royal Mail tracking references are typically 13 characters in the international S10 format: two letters, nine digits, then two letters ending in GB (for example AB123456789GB). Some domestic services use different barcode lengths."
+  },
+  "trackingGuide": [
+    "Find your tracking reference on your dispatch email, Click & Drop confirmation, post office receipt, or the parcel label - it usually ends in GB.",
+    "Go to royalmail.com and open the 'Track your item' box on the homepage (or the Tracking section).",
+    "Type or paste the reference into the track field and select track.",
+    "Review the timeline of scans, from 'item accepted' through to 'out for delivery' and 'delivered'.",
+    "To skip the carrier-specific page, paste the same number into Parceler and we'll fetch the latest Royal Mail status for you.",
+    "Sign in to a Royal Mail account or use the app if you want delivery notifications and to manage redelivery or safeplace options."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Royal Mail tracking number look like?",
+      "a": "Most Royal Mail tracked items use a 13-character code in the format two letters, nine digits, two letters - and the final two letters are almost always GB, for example AB123456789GB. You'll find it on your dispatch email or post office receipt."
+    },
+    {
+      "q": "Why isn't my Royal Mail tracking updating?",
+      "a": "Royal Mail scans parcels at handover points rather than continuously, so it's normal to see no movement for a day or two between 'accepted' and 'out for delivery'. If there are no scans at all 24-48 hours after posting, the seller may not have handed it over yet, or a lower-tier service may only update near delivery. Checking it on Parceler can help you see the most recent scan in one place."
+    },
+    {
+      "q": "How long does Royal Mail delivery take?",
+      "a": "Tracked 24 and Special Delivery aim for the next working day, Tracked 48 and Second Class typically take two to three working days, and First Class usually arrives within one to two days. International times vary widely by destination and customs."
+    },
+    {
+      "q": "Does my parcel need to clear customs with Royal Mail?",
+      "a": "Items sent to or from outside the UK go through customs, and you may see status like 'held at customs' or a request to pay import VAT, duty, and a handling fee before delivery. Royal Mail will usually send a 'Fee to pay' card or notification with instructions to release the item."
+    },
+    {
+      "q": "What does 'out for delivery' mean on Royal Mail tracking?",
+      "a": "It means the parcel has reached your local delivery office and is loaded onto a postie's round for that day. Most 'out for delivery' items arrive the same working day, often by early afternoon."
+    },
+    {
+      "q": "My Royal Mail parcel says delivered but I don't have it - what now?",
+      "a": "Check with neighbours and any safeplace you nominated, and look at the tracking for a signature or photo. If it's still missing, contact Royal Mail customer services; for purchases, the sender is your first point of contact since their contract is with Royal Mail."
+    },
+    {
+      "q": "Can I track a basic First or Second Class letter?",
+      "a": "No - standard letters and large letters without an added tracked service don't carry a trackable barcode. Only Tracked, Signed For, Special Delivery, and similar services produce scan events you can follow."
+    },
+    {
+      "q": "How do I contact Royal Mail about a delayed or lost item?",
+      "a": "Use the Help section on royalmail.com to start an enquiry or claim, or call Royal Mail customer services. Have your tracking reference and postcode ready, as claims for lost items generally need to wait until the item is officially considered delayed."
+    },
+    {
+      "q": "Can I track Royal Mail and other carriers in one place?",
+      "a": "Yes. Parceler unifies tracking across Royal Mail and many other carriers, so if your order is passed between Royal Mail and a partner service you can follow the whole journey from a single page using the same reference number."
+    }
+  ],
+  "reviewed": true
+}

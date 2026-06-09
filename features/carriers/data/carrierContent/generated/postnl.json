@@ -1,0 +1,88 @@
+{
+  "slug": "postnl",
+  "intro": "PostNL is the Netherlands' national postal and parcel carrier, and if you've ordered from a Dutch webshop or had something shipped from the Netherlands, there's a good chance it's moving through PostNL's network. Their barcodes typically start with a \"3S\" prefix, and that's usually your first clue that PostNL is handling the delivery. Drop your tracking number here and Parceler will pull the latest scans, so you don't have to remember whether the package is on postnl.nl or being handed off to a partner carrier abroad.",
+  "aboutLong": "PostNL traces its roots back to the centuries-old Dutch postal service and today operates as the dominant mail and parcel company in the Netherlands, with a sizable presence in Belgium as well. Beyond letters, it has reinvented itself around eCommerce: it runs a dense network of automated sorting centres and thousands of PostNL points (parcel pickup locations in supermarkets, tobacconists, and other shops) plus parcel lockers, which is how many recipients collect packages when they're not home.\n\nA typical PostNL parcel is collected from a webshop or drop-off point, routed through a regional sorting centre, and then delivered to your door or to a nearby PostNL point. For cross-border shipments, PostNL hands off to or receives from foreign postal operators, which is why an international package often shows PostNL scans on one leg and a different carrier's scans on the other — exactly the kind of fragmented trail Parceler stitches back together.",
+  "services": [
+    {
+      "name": "Domestic parcel delivery",
+      "blurb": "Standard next-day-style parcel delivery across the Netherlands, the backbone of PostNL's eCommerce business."
+    },
+    {
+      "name": "PostNL points & parcel lockers",
+      "blurb": "Pickup and drop-off at thousands of in-store service points and automated lockers for when you're not home."
+    },
+    {
+      "name": "Mail & letters",
+      "blurb": "PostNL remains the Netherlands' universal postal service for stamped and bulk mail."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Cross-border parcels to and from Europe and beyond, handed off between PostNL and partner postal operators."
+    },
+    {
+      "name": "eCommerce & business logistics",
+      "blurb": "Fulfilment, returns handling, and bulk shipping solutions tailored to online retailers."
+    },
+    {
+      "name": "Same-day & evening delivery",
+      "blurb": "Time-window options including evening delivery in parts of the Netherlands for faster, more convenient drop-offs."
+    }
+  ],
+  "facts": {
+    "hq": "The Hague, Netherlands",
+    "shippingTypes": [
+      "Domestic parcels",
+      "Mail/letters",
+      "International parcels",
+      "Returns",
+      "Pickup points & lockers"
+    ],
+    "trackingFormatNote": "PostNL parcel barcodes commonly begin with \"3S\" followed by a string of letters and digits (e.g. 3SXXXX...). International items may instead use the UPU S10 format: two letters, nine digits, then \"NL\" (e.g. RR123456789NL)."
+  },
+  "trackingGuide": [
+    "Find your PostNL barcode/tracking number in your shipping confirmation email or the webshop's order page — it usually starts with \"3S\" or ends in \"NL\".",
+    "Go to postnl.nl (or postnl.post for English) and open the \"Track & Trace\" box on the homepage.",
+    "Enter your barcode along with the destination postcode, which PostNL often requires to show full delivery details.",
+    "Review the status timeline to see the latest scan, expected delivery window, and whether it's headed to your door or a PostNL point.",
+    "For a single view across PostNL and any handoff carrier, paste the same number into Parceler and we'll follow the whole journey."
+  ],
+  "faqs": [
+    {
+      "q": "What does a PostNL tracking number look like?",
+      "a": "Domestic PostNL parcels usually carry a barcode beginning with \"3S\" followed by a mix of letters and numbers. International registered items often use the UPU format instead — two letters, nine digits, and \"NL\" at the end, such as RR123456789NL. PostNL also frequently asks for the destination postcode alongside the barcode to display full details."
+    },
+    {
+      "q": "Why isn't my PostNL tracking updating?",
+      "a": "Tracking can sit still for a day or two right after a label is created but before the parcel is physically scanned at a sorting centre. Weekends, holidays, and international handoffs (where the parcel is between PostNL and a foreign postal operator) are the most common reasons for gaps. If there's been no movement for several days, it's worth contacting the sender or PostNL customer service."
+    },
+    {
+      "q": "How long does PostNL delivery take?",
+      "a": "Within the Netherlands, parcels are typically delivered the next business day after they're sorted, often including evening and Saturday delivery in many areas. International times vary widely depending on the destination country and customs, ranging from a couple of days within Europe to a week or more further afield."
+    },
+    {
+      "q": "My PostNL parcel went to a PostNL point instead of my home — why?",
+      "a": "If you're not home or delivery to your door isn't possible, PostNL often routes the parcel to a nearby PostNL point (a partner shop) or a parcel locker. You'll usually get a notification telling you which location to collect from and the deadline before it's returned to the sender."
+    },
+    {
+      "q": "Will I have to pay customs or import charges on a PostNL international parcel?",
+      "a": "For parcels arriving from outside the EU, you may owe VAT and import duties, and PostNL handles the customs clearance and collection on behalf of the authorities. If charges apply, PostNL will notify you and you typically pay online or on delivery before the parcel is released. Shipments within the EU generally don't incur these charges."
+    },
+    {
+      "q": "What does 'Sorted' or 'In transit' mean on PostNL tracking?",
+      "a": "\"Sorted\" means the parcel has been processed at a sorting centre and is on its way to the next stage, while \"In transit\" means it's moving between locations. The status you want to see is \"Out for delivery,\" which means it's on the van for that day, followed by \"Delivered.\""
+    },
+    {
+      "q": "Can I track a PostNL parcel without an account?",
+      "a": "Yes. You can use the Track & Trace box on postnl.nl with just the barcode and destination postcode — no login needed. For email notifications or to manage delivery preferences, a PostNL account or the app helps, and Parceler lets you follow it without any PostNL login at all."
+    },
+    {
+      "q": "How do I contact PostNL about a delayed or lost parcel?",
+      "a": "PostNL has a customer service section on postnl.nl with chat, a help centre, and phone options. Keep your barcode and postcode handy. If you bought from a webshop, the retailer is often the fastest route to a resolution since they're PostNL's direct customer and can file a claim."
+    },
+    {
+      "q": "Why do I see PostNL scans for a parcel shipped from another country?",
+      "a": "PostNL partners with postal operators worldwide, so an item posted abroad may travel under another carrier and then enter PostNL's network for the final leg in the Netherlands (or vice versa). That's why tracking can look fragmented — Parceler combines the scans from both carriers into one continuous timeline."
+    }
+  ],
+  "reviewed": true
+}

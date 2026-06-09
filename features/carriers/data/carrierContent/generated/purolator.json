@@ -1,0 +1,90 @@
+{
+  "slug": "purolator",
+  "intro": "Purolator is Canada's homegrown courier giant, and if you're shopping from a Canadian retailer or sending something coast to coast, there's a good chance it rides on Purolator's network. Every shipment carries a PIN (Purolator's name for a tracking number), and you can follow it from pickup to your doorstep. Parceler lets you drop that PIN in once and watch the whole journey without bouncing between sites.",
+  "aboutLong": "Purolator has been moving parcels across Canada since 1960 and grew into the country's largest courier focused squarely on the Canadian market. Headquartered in Mississauga, Ontario, it is majority-owned by Canada Post, which gives it deep reach into rural and remote postal codes that pure couriers often struggle to serve. Where global carriers treat Canada as one stop on a worldwide map, Purolator built its whole operation around it — a dense web of terminals, sortation hubs, and a large air and ground fleet tuned for next-day and ground delivery between Canadian provinces.\n\nWhen you buy from a Canadian online store, the retailer hands your package to Purolator, where it's scanned into the network with a PIN. From there it hops through regional sortation centres, moves by truck or air to the terminal nearest you, and is loaded onto a local delivery vehicle for the final leg. Cross-border and international shipments add a customs clearance step, where Purolator works with partners and brokers before the parcel re-enters the delivery stream toward the recipient.",
+  "services": [
+    {
+      "name": "Purolator Express",
+      "blurb": "Time-definite next-day and morning delivery across Canada, with guaranteed delivery windows for documents and packages."
+    },
+    {
+      "name": "Purolator Ground",
+      "blurb": "Cost-effective day-definite ground shipping for less time-sensitive parcels traveling within Canada."
+    },
+    {
+      "name": "Purolator Freight (LTL)",
+      "blurb": "Less-than-truckload and freight services for heavy, palletized, or oversized shipments that don't fit standard parcel handling."
+    },
+    {
+      "name": "International & Cross-Border",
+      "blurb": "Shipping to and from the U.S. and worldwide destinations, including customs clearance support for goods crossing the border."
+    },
+    {
+      "name": "eCommerce & Returns",
+      "blurb": "Fulfillment, delivery, and easy return solutions built for Canadian online retailers and their shoppers."
+    }
+  ],
+  "facts": {
+    "founded": "1960",
+    "hq": "Mississauga, Ontario, Canada",
+    "shippingTypes": [
+      "Express",
+      "Ground",
+      "Freight (LTL)",
+      "International / Cross-border",
+      "eCommerce & Returns"
+    ],
+    "trackingFormatNote": "Purolator calls its tracking number a PIN (Package Identification Number). It's commonly 12 digits (e.g. 608301544805) or three letters followed by nine numbers (e.g. VDM003751037)."
+  },
+  "trackingGuide": [
+    "Find your PIN (Purolator's tracking number) in your shipping confirmation email or on the retailer's order page — it's 12 digits or 3 letters plus 9 numbers.",
+    "Go to purolator.com and open the 'Track' box at the top of the page (or visit the Track a Package or Shipment section).",
+    "Enter your PIN — you can paste several at once to track multiple parcels together.",
+    "Select track to see the current status, scan history, estimated delivery date, and the destination terminal.",
+    "If you have a reference number instead of a PIN, switch the track box to search by reference number along with your account details.",
+    "Prefer not to juggle carrier sites? Paste your Purolator PIN into Parceler to see the same status alongside any other carriers you're tracking."
+  ],
+  "faqs": [
+    {
+      "q": "What is a Purolator PIN and where do I find it?",
+      "a": "PIN stands for Package Identification Number — it's simply Purolator's name for your tracking number. You'll find it in your shipping confirmation email, on your receipt if you shipped at a counter, or on the retailer's order details page. It's usually 12 digits, or three letters followed by nine numbers."
+    },
+    {
+      "q": "What does a Purolator tracking number look like?",
+      "a": "Two formats are common: an all-numeric PIN like 608301544805 (12 digits), or an alphanumeric one like VDM003751037 (three letters plus nine digits). If yours looks different, double-check you copied the full number with no spaces."
+    },
+    {
+      "q": "How long does Purolator delivery take?",
+      "a": "It depends on the service. Purolator Express is typically next-day or even by 9 or 10:30 a.m. for guaranteed options, while Purolator Ground is day-definite and varies by distance — often 1 to 7 business days depending on how far the parcel travels within Canada. Your tracking page shows the estimated delivery date for your specific shipment."
+    },
+    {
+      "q": "My Purolator tracking isn't updating — what's wrong?",
+      "a": "Scans can go quiet for a day or two while a parcel is in transit between terminals, especially over weekends or in bad weather. It's usually fine. If there's been no movement for several business days past the estimated delivery date, contact Purolator with your PIN. Parceler also surfaces the last confirmed scan and timestamp so you can tell at a glance whether it's truly stalled."
+    },
+    {
+      "q": "How do I track a Purolator international or cross-border shipment?",
+      "a": "Use the same PIN on purolator.com or in Parceler. For shipments crossing into or out of Canada, you'll see a customs clearance step in the history; once it clears, the parcel resumes its normal delivery scans toward the recipient."
+    },
+    {
+      "q": "Why is my Purolator package held at customs?",
+      "a": "International parcels must clear customs before delivery, which can pause tracking while duties, taxes, or paperwork are reviewed. If documentation or payment is needed, Purolator or its broker will usually reach out. Tracking resumes movement once the shipment is released."
+    },
+    {
+      "q": "What does 'on vehicle for delivery' mean on Purolator tracking?",
+      "a": "It means your parcel has been loaded onto a local delivery truck and is expected to arrive that same day. If it isn't delivered, the status typically updates to a delivery attempt or reschedule."
+    },
+    {
+      "q": "Does Purolator deliver on weekends?",
+      "a": "Standard Purolator delivery runs on business days. Saturday delivery is available in some areas and for certain services, but Sunday delivery is not part of the regular schedule. Check your tracking estimate for the expected date."
+    },
+    {
+      "q": "How do I contact Purolator about a delivery problem?",
+      "a": "You can reach Purolator's customer service by phone or through the support and chat options on purolator.com — have your PIN ready so they can look up the shipment quickly. For lost or damaged items, you may need to open a claim."
+    },
+    {
+      "q": "Can I track Purolator and other carriers in one place?",
+      "a": "Yes. Parceler unifies tracking, so you can paste your Purolator PIN alongside numbers from other carriers and follow everything from a single page instead of opening each carrier's website separately."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "japan-post",
+  "intro": "Japan Post (日本郵便, Japan Post Co.) is the national postal operator of Japan and the carrier behind most letters, EMS shipments, and small packets that move in and out of the country. If you bought something from a Japanese seller, ordered from a shop on Rakuten or Mercari, or are waiting on an EMS parcel, there's a good chance Japan Post handled the first or last leg. Drop your tracking number into Parceler and we'll follow it across Japan Post and any partner carrier that takes over abroad.",
+  "aboutLong": "Japan Post traces its roots to the modern postal system founded in 1871 and today operates as Japan Post Co. under the Japan Post Holdings group, running one of the densest post office networks in the world with roughly 24,000 branches across the country. Beyond domestic mail it is Japan's gateway for international parcels, offering EMS (Express Mail Service) alongside slower air and surface options that connect to destination postal operators worldwide.\n\nFor an international shipment, a package typically starts at a local post office or collection point in Japan, is processed through an outward office of exchange (often in Tokyo or Osaka), clears Japanese export customs, and then flies to the destination country where the national postal service or its delivery partner completes the final mile. Domestic parcels under the Yu-Pack brand move through Japan Post's regional sorting hubs and are usually delivered within a day or two.",
+  "services": [
+    {
+      "name": "EMS (Express Mail Service)",
+      "blurb": "Japan Post's fastest international option, with priority handling, customs paperwork built in, and full tracking to most countries."
+    },
+    {
+      "name": "Yu-Pack",
+      "blurb": "The domestic parcel service for shipping packages within Japan, with door-to-door delivery and time-slot options."
+    },
+    {
+      "name": "International ePacket / Small Packet",
+      "blurb": "Economical air services for lightweight international parcels, popular with eBay, Etsy, and cross-border eCommerce sellers."
+    },
+    {
+      "name": "Airmail & Surface (SAL) parcels",
+      "blurb": "Standard international parcel post by air or sea for senders who want lower cost over speed."
+    },
+    {
+      "name": "Letter Pack & Yu-Mail",
+      "blurb": "Flat-rate domestic envelopes and printed-matter mail for documents, books, and small flat items."
+    }
+  ],
+  "facts": {
+    "founded": "1871",
+    "hq": "Chiyoda, Tokyo, Japan",
+    "shippingTypes": [
+      "EMS international express",
+      "International ePacket / small packet",
+      "Airmail & surface (SAL) parcels",
+      "Domestic Yu-Pack parcels",
+      "Letter Pack / standard mail"
+    ],
+    "trackingFormatNote": "International items (EMS, ePacket, registered mail) use the universal UPU format: two letters, nine digits, then a country code of JP — for example EE123456789JP or RR123456789JP. Domestic Yu-Pack numbers are typically 11 or 12 digits with no letters."
+  },
+  "trackingGuide": [
+    "Find your tracking number — for international items it looks like XX000000000JP (two letters, nine digits, ending in JP); for domestic Yu-Pack it's an 11-12 digit number.",
+    "Go to japanpost.jp (or trackings.post.japanpost.jp) and look for the tracking / 追跡サービス box; you can switch the site to English from the language selector.",
+    "Enter your tracking number — you can paste several at once, separated by line breaks — and submit.",
+    "Read the scan history: it shows the posting office, dispatch from the outward office of exchange, departure from Japan, and arrival in the destination country.",
+    "Once the item leaves Japan, detailed updates usually come from the destination postal carrier — paste the same number into Parceler to see Japan Post and the receiving carrier together in one timeline."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Japan Post tracking number look like?",
+      "a": "International items follow the UPU pattern of two letters, nine digits, and the country code JP, such as EE123456789JP for EMS or RR123456789JP for registered mail. Domestic Yu-Pack parcels instead use an 11- or 12-digit number with no letters."
+    },
+    {
+      "q": "My Japan Post tracking isn't updating — what's wrong?",
+      "a": "The most common reasons are that the item is mid-flight between countries, is sitting in customs, or has been handed to the destination postal carrier which hasn't scanned it yet. International tracking often goes quiet for a few days after 'Dispatch from outward office of exchange' until the receiving country scans it. Parceler keeps watching both Japan Post and the destination carrier so you catch the next scan automatically."
+    },
+    {
+      "q": "How long does Japan Post EMS take to deliver internationally?",
+      "a": "EMS is the priority service and typically reaches major destinations in the US, Europe, and Asia in about 3 to 7 business days once it leaves Japan, though customs clearance and local delivery can add time. ePacket and standard airmail are cheaper but slower, often one to several weeks."
+    },
+    {
+      "q": "Why is my package stuck in customs?",
+      "a": "International parcels must clear export customs in Japan and import customs in the destination country, which can hold a shipment while duties or taxes are assessed or paperwork is reviewed. If it's held in the destination country, that country's customs or postal service handles it — Japan Post can't release it on the receiver's behalf."
+    },
+    {
+      "q": "What does 'Dispatch from outward office of exchange' mean?",
+      "a": "It means your item has cleared Japan's export processing center (the outward office of exchange, usually in Tokyo or Osaka) and is on its way out of the country. The next meaningful scan usually appears when it arrives in the destination country."
+    },
+    {
+      "q": "Can I track a Japan Post parcel after it leaves Japan?",
+      "a": "Yes. Japan Post's own site shows scans up to departure and sometimes import events, but once the destination postal carrier takes over, the best detail comes from that carrier. Entering your XX000000000JP number into Parceler links the Japan Post leg and the receiving carrier's leg into a single timeline."
+    },
+    {
+      "q": "How do I contact Japan Post about a delayed or lost item?",
+      "a": "You can use the customer service contact options on japanpost.jp, and for international items the sender may need to file an inquiry from the Japan side since the postal service originating the shipment usually opens the investigation. Keep your tracking number and posting receipt handy."
+    },
+    {
+      "q": "What is the difference between EMS, ePacket, and SAL?",
+      "a": "EMS is the fastest and fully tracked but costliest; ePacket is an economical tracked air service aimed at lightweight eCommerce parcels; SAL (surface air lifted) is a slower, cheaper option that mixes air and surface transport. Choice usually comes down to balancing speed against cost."
+    },
+    {
+      "q": "Does Japan Post deliver on weekends?",
+      "a": "Yes, Japan Post delivers parcels including on weekends in Japan, and Yu-Pack offers time-slot delivery and redelivery if you miss it. Standard letter mail delivery schedules have been scaled back in recent years, but parcel delivery still runs across the week."
+    },
+    {
+      "q": "Can I track multiple Japan Post numbers at once?",
+      "a": "Japan Post's tracking box lets you paste several numbers separated by line breaks. If you're juggling parcels from different sellers or carriers, Parceler lets you keep them all in one place and shows Japan Post alongside any partner carrier handling the delivery abroad."
+    }
+  ],
+  "reviewed": true
+}

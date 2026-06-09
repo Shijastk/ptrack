@@ -1,0 +1,93 @@
+{
+  "slug": "xpressbees",
+  "intro": "If you've ordered from a budget fashion app, a D2C brand, or a value marketplace in India, there's a good chance XpressBees is the one carrying the package to your door. It's one of the country's homegrown logistics players built almost entirely around e-commerce shipments, so most people meet it as the courier behind a \"your order has shipped\" SMS rather than a brand they chose. Drop your AWB number below to see exactly where that shipment is right now.",
+  "aboutLong": "XpressBees is an Indian third-party logistics company headquartered in Pune, Maharashtra, that grew out of the e-commerce boom of the last decade. It was originally connected to the FirstCry baby-products ecosystem before spinning into a standalone, full-stack supply-chain operator, and over time it scaled into one of the larger domestic parcel networks serving online sellers across the country. Its bread and butter is high-volume B2C deliveries for marketplaces, D2C brands, and quick-commerce players, with a heavy reliance on regional hubs and last-mile rider fleets that reach into smaller towns and pin codes beyond the major metros.\n\nA typical XpressBees parcel starts at a seller's warehouse or a marketplace fulfillment center, gets booked under an AWB (air waybill) number, then moves through a sorting hub to a delivery center near the recipient before a field executive runs the last mile. Cash-on-delivery is extremely common on its network, which is why you'll often see status updates around payment collection and out-for-delivery attempts. Because so many storefronts hand off to XpressBees behind the scenes, recipients frequently track the same shipment in two places — the seller's app and XpressBees itself — which is exactly the fragmentation Parceler is built to collapse into one view.",
+  "services": [
+    {
+      "name": "E-commerce B2C delivery",
+      "blurb": "Its core business — last-mile delivery of online orders for marketplaces and D2C brands, including doorstep handoff across metros and smaller pin codes."
+    },
+    {
+      "name": "Cash-on-delivery (COD)",
+      "blurb": "XpressBees handles COD collection at the door and remits payments back to sellers, a standard option on a large share of its shipments."
+    },
+    {
+      "name": "Reverse logistics / returns",
+      "blurb": "Pickup of returned and exchanged items from customers' homes back to the seller, a heavily used service given India's high e-commerce return rates."
+    },
+    {
+      "name": "Express surface and air shipping",
+      "blurb": "Time-definite movement of parcels across regions using a mix of surface line-haul and air for faster intercity delivery."
+    },
+    {
+      "name": "B2B and bulk logistics",
+      "blurb": "Heavier business-to-business consignments and part-truckload freight for enterprise shippers alongside the parcel network."
+    },
+    {
+      "name": "Cross-border / international",
+      "blurb": "International shipping lanes for exporters and sellers moving parcels beyond India, where customs clearance becomes part of the journey."
+    }
+  ],
+  "facts": {
+    "hq": "Pune, Maharashtra, India",
+    "shippingTypes": [
+      "E-commerce B2C",
+      "Cash-on-delivery",
+      "Reverse logistics / returns",
+      "Express surface & air",
+      "B2B freight"
+    ],
+    "trackingFormatNote": "XpressBees parcels travel under an AWB (air waybill) number, often a long numeric string (commonly around 12-14 digits). Sellers may also share an order-level reference, but the AWB is what XpressBees' own tracking expects."
+  },
+  "trackingGuide": [
+    "Find your AWB (air waybill) number — it's in the shipping confirmation SMS or email from the seller, or inside your order details on the marketplace app.",
+    "Go to xpressbees.com and look for the tracking box on the homepage (labelled Track or Track Your Shipment).",
+    "Paste the AWB number into the field and submit to pull up the latest scan and movement history.",
+    "Read the status timeline: look for booked, in-transit, reached destination hub, out for delivery, and delivered events.",
+    "If the seller only gave you an order ID and not an AWB, check the marketplace's own tracking page first to surface the XpressBees AWB, then use that here.",
+    "To watch it alongside parcels from other couriers, drop the same AWB into Parceler and skip jumping between sites."
+  ],
+  "faqs": [
+    {
+      "q": "What does an XpressBees tracking number look like?",
+      "a": "It's an AWB (air waybill) number — typically a long numeric string, often in the range of about 12 to 14 digits. You'll find it in the seller's shipping SMS/email or in your order details. If you only have a marketplace order ID, look up the AWB on the seller's tracking page first."
+    },
+    {
+      "q": "How long does XpressBees take to deliver?",
+      "a": "For domestic e-commerce orders, deliveries within the same city or region often land in 2-4 days, while shipments to smaller towns or across the country can take 4-7 days. Actual timing depends on the seller's dispatch speed and your pin code, so treat the marketplace's estimated delivery date as the better guide."
+    },
+    {
+      "q": "My XpressBees tracking isn't updating — what should I do?",
+      "a": "Status often sits still for a day or two while a parcel is moving on line-haul between hubs, since scans only happen at checkpoints. Give it 24-48 hours. If there's been no movement for several days or it shows a failed delivery attempt, contact the seller (who is XpressBees' direct customer) or reach XpressBees support with your AWB number."
+    },
+    {
+      "q": "What does 'out for delivery' mean on XpressBees?",
+      "a": "It means a delivery executive has the parcel loaded for your area and intends to attempt delivery that day. Keep your phone reachable — for COD orders you'll need the exact cash or digital payment ready, since a missed attempt usually pushes delivery to the next day."
+    },
+    {
+      "q": "Can I pay cash on delivery with XpressBees?",
+      "a": "Yes — COD is one of XpressBees' most common options because so many Indian online orders use it. The amount is set by the seller at checkout; the XpressBees executive collects it at your door and the company remits it back to the seller. Whether COD is available depends on the storefront, not the courier alone."
+    },
+    {
+      "q": "How do I track an XpressBees return pickup?",
+      "a": "Returns ride on the same AWB/reverse logistics flow. After you raise a return in the seller's app, an XpressBees executive is assigned to collect the item; you can track the pickup status the same way you tracked the delivery, using the reverse AWB the seller provides."
+    },
+    {
+      "q": "Does XpressBees handle international shipments and customs?",
+      "a": "XpressBees operates cross-border lanes for exporters and sellers moving parcels beyond India. On international shipments, customs clearance becomes a stage in the journey and can add delays — watch for status events mentioning customs or export/import processing, and keep any invoice or documentation the shipper asks for handy."
+    },
+    {
+      "q": "How do I contact XpressBees about a delivery problem?",
+      "a": "XpressBees offers customer support through its website (xpressbees.com) via its contact/support section, and most marketplaces also let you raise a complaint that routes to the courier. Because the seller is XpressBees' direct client, going through the seller's support often resolves order-specific issues fastest. Always have your AWB number ready."
+    },
+    {
+      "q": "Why did my order ship with XpressBees when I never chose it?",
+      "a": "You don't pick the courier — the seller or marketplace does, based on coverage and cost for your pin code. XpressBees is a behind-the-scenes logistics partner for many Indian online stores, so it commonly appears on orders you placed elsewhere."
+    },
+    {
+      "q": "Can I track XpressBees and other couriers in one place?",
+      "a": "Yes — paste your XpressBees AWB into Parceler and it shows the same movement history without you visiting xpressbees.com. If your shopping spans multiple sellers and carriers, Parceler keeps all of those shipments on one screen instead of scattered across different tracking pages."
+    }
+  ],
+  "reviewed": true
+}

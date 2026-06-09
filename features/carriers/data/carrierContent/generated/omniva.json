@@ -1,0 +1,89 @@
+{
+  "slug": "omniva",
+  "intro": "Omniva is Estonia's national postal operator, and for most shoppers it shows up the moment a Baltic webshop ships an order to one of its bright orange parcel lockers. Whether your package is heading to a locker in Tallinn, a courier drop in Latvia, or crossing a border into the wider EU, you can follow every scan with the tracking number Omniva assigns at handover. Paste that code here on Parceler and we'll pull the latest status without you having to remember which postal system is actually carrying it.",
+  "aboutLong": "Omniva is the trading name of Estonia's state-owned postal company, the successor to the historic Eesti Post (Estonian Post). It rebranded to Omniva in 2014 and is best known across the Baltic region for its extensive self-service parcel locker network, alongside traditional letter mail, courier delivery, and logistics services. Within Estonia it operates as the universal postal service provider, and it runs parcel machines and delivery operations in Latvia and Lithuania as well, making it a backbone carrier for cross-Baltic eCommerce.\n\nIn practice, an Omniva parcel usually starts when a sender drops it at a parcel locker, post office, or hands it to a courier. It moves through Omniva's sorting hub, then either lands in a destination parcel machine — where you get an SMS or email with a door code — or is delivered to your address by courier. For international items, the parcel is handed between Omniva and partner postal operators, which is why a tracking number that starts its life on omniva.ee can later appear in another country's postal system.",
+  "services": [
+    {
+      "name": "Parcel lockers (parcel machines)",
+      "blurb": "Omniva's signature service — a dense network of self-service lockers where recipients open a compartment with an SMS door code, available 24/7 in many locations."
+    },
+    {
+      "name": "Courier delivery",
+      "blurb": "Door-to-door delivery to homes and businesses, with time-window options and notifications when the courier is on the way."
+    },
+    {
+      "name": "Post office and letter mail",
+      "blurb": "As Estonia's universal postal provider, Omniva handles standard and registered letters, postcards, and over-the-counter services at post offices."
+    },
+    {
+      "name": "Baltic and international parcels",
+      "blurb": "Cross-border shipping between Estonia, Latvia, and Lithuania plus international delivery handed off to partner postal operators across the EU and beyond."
+    },
+    {
+      "name": "eCommerce and business logistics",
+      "blurb": "Bulk shipping, returns handling, and fulfilment integrations that let Baltic online shops route orders straight into Omniva's locker network."
+    }
+  ],
+  "facts": {
+    "hq": "Tallinn, Estonia",
+    "shippingTypes": [
+      "Parcel lockers",
+      "Courier delivery",
+      "Letter mail",
+      "International parcels"
+    ],
+    "trackingFormatNote": "Many Omniva international items follow the universal postal (UPU) S10 format: two letters, nine digits, and a country-code suffix of EE (for Estonia), e.g. RR123456785EE. Domestic and locker shipments may use a longer all-numeric barcode instead.",
+    "supportHours": "Customer support is generally available on weekdays during Estonian business hours; check omniva.ee for current times and the contact form."
+  },
+  "trackingGuide": [
+    "Find your tracking number — it's in the shipping or dispatch confirmation from the sender, or on the receipt if you posted the item yourself.",
+    "Go to omniva.ee (you can switch the site to English) and locate the parcel tracking box, usually on the homepage or under the tracking/shipments section.",
+    "Enter the tracking number exactly as given, including any letters and the EE suffix, then submit.",
+    "Read the status history — each line shows where and when the parcel was scanned, from acceptance through transit to 'arrived at parcel machine' or 'delivered'.",
+    "If it's in a parcel locker, watch for the SMS or email with your door code; the parcel waits a limited number of days before being returned.",
+    "Prefer one place for everything? Paste the same number into Parceler and we'll track it across Omniva and any partner carrier handling the international leg."
+  ],
+  "faqs": [
+    {
+      "q": "What does an Omniva tracking number look like?",
+      "a": "International Omniva items often use the standard postal S10 format: two letters, nine digits, and the country suffix EE, such as RR123456785EE. Domestic parcels and locker shipments can instead carry a longer numeric barcode. If yours doesn't have the EE suffix, it's likely a domestic or locker code rather than an international one."
+    },
+    {
+      "q": "How long does Omniva delivery take?",
+      "a": "Domestic parcels within Estonia typically reach a parcel locker or address within 1-2 business days. Deliveries between the Baltic states (Estonia, Latvia, Lithuania) usually take a few business days, and international items vary widely depending on the destination country and customs."
+    },
+    {
+      "q": "My Omniva tracking isn't updating — what should I do?",
+      "a": "Gaps are normal between major scans, especially over weekends or while a parcel sits in transit or at a sorting hub. International shipments can also go quiet during the handover between Omniva and the destination country's postal operator. Give it a couple of business days; if there's been no movement for a week, contact Omniva with your tracking number. Tracking the same number on Parceler can help because we surface scans from the partner carrier too."
+    },
+    {
+      "q": "How do I open an Omniva parcel locker?",
+      "a": "When your parcel arrives at the locker (parcel machine), Omniva sends an SMS and/or email with a door code. At the machine, choose the option to receive a parcel, enter the code or scan the barcode from the message, and the correct compartment opens automatically."
+    },
+    {
+      "q": "How long will Omniva hold my parcel in the locker?",
+      "a": "Parcels wait in the locker for a limited number of days (commonly around 7) before being returned to the sender or moved. The notification message usually states your deadline, so collect it promptly to avoid a return."
+    },
+    {
+      "q": "Will I have to pay customs or VAT on an Omniva international parcel?",
+      "a": "For items coming from outside the EU, customs duties and VAT can apply depending on the value and contents. Omniva or the customs authority will notify you if a payment or declaration is needed before the parcel can be released. Items moving within the EU and the Baltics generally clear without customs charges."
+    },
+    {
+      "q": "What's the difference between Omniva, Eesti Post, and Estonian Post?",
+      "a": "They're the same company. Omniva is the brand the Estonian national postal operator adopted in 2014; Eesti Post (Estonian Post) is its earlier and legal name. A tracking number may still be referenced under either name."
+    },
+    {
+      "q": "Can I track an Omniva parcel sent to Latvia or Lithuania?",
+      "a": "Yes. Omniva operates parcel lockers and delivery in all three Baltic states, so cross-Baltic shipments stay within its system and update under the same tracking number on omniva.ee — or here on Parceler."
+    },
+    {
+      "q": "My Omniva tracking number isn't recognized — why?",
+      "a": "It can take a while for a freshly created label to register in the system after the sender prints it, so try again later if the parcel was just shipped. Also double-check for typos, missing letters, or a missing EE suffix. If it still won't resolve days after dispatch, ask the sender to confirm the number."
+    },
+    {
+      "q": "Why does my Omniva parcel appear in another country's tracking system?",
+      "a": "International parcels are handed off between postal operators, so once an Omniva item reaches the destination country, the local post takes over the final scans. The Omniva number often still works, and Parceler links both legs so you can follow the whole journey in one place."
+    }
+  ],
+  "reviewed": true
+}

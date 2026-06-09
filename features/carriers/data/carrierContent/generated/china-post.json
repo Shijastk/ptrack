@@ -1,0 +1,89 @@
+{
+  "slug": "china-post",
+  "intro": "If you've ever bought something cheap from a Chinese seller on AliExpress, eBay, or Wish, there's a good chance China Post carried it part of the way to your door. As the state-owned postal operator for the world's biggest manufacturing hub, China Post handles an enormous share of low-cost cross-border parcels — which is exactly why so many shoppers find themselves staring at a tracking page wondering when their order will actually arrive. This page explains how China Post tracking works, what its numbers look like, and how to read updates without the guesswork.",
+  "aboutLong": "China Post (officially China Post Group) is the national postal service of the People's Republic of China, with roots going back to the Imperial Postal Service founded in 1896. Today it's one of the largest postal networks on the planet, running tens of thousands of branch offices across China and acting as the backbone for international mail leaving the country. Its logistics arm, EMS (China Post Express Mail Service), handles the faster courier-style shipments, while ordinary registered and small-packet mail moves through the standard postal channel.\n\nBecause China is the origin point for so much global e-commerce, China Post is most people's first encounter with cross-border shipping. A typical journey looks like this: the seller drops the parcel into China Post, it's processed at a sorting center, clears Chinese export customs, flies to the destination country, and is then handed off to the local postal carrier — USPS in the US, Royal Mail in the UK, Canada Post in Canada, and so on — for final delivery. That handoff is the reason tracking often goes quiet mid-journey and why a single tracking number can show events from two different postal systems.",
+  "services": [
+    {
+      "name": "EMS (Express Mail Service)",
+      "blurb": "China Post's premium courier service for faster domestic and international delivery, with fuller end-to-end tracking than ordinary mail."
+    },
+    {
+      "name": "Registered Air Mail",
+      "blurb": "The workhorse for cross-border e-commerce parcels — a trackable small-packet service that's slow but inexpensive, common on AliExpress and eBay orders."
+    },
+    {
+      "name": "ePacket",
+      "blurb": "A subsidized lightweight parcel service designed for cross-border online sellers shipping low-weight goods to countries like the US, offering tracking at a lower cost than EMS."
+    },
+    {
+      "name": "Ordinary Small Packet / Air Parcel",
+      "blurb": "Basic untracked or partially tracked international mail for very low-value items, the cheapest and slowest option."
+    },
+    {
+      "name": "Domestic Postal Delivery",
+      "blurb": "Standard letter and parcel delivery within China through China Post's vast nationwide branch and carrier network."
+    },
+    {
+      "name": "Postal Savings & Logistics",
+      "blurb": "Beyond mail, China Post operates banking and broader logistics and warehousing services, though shoppers mainly interact with its parcel side."
+    }
+  ],
+  "facts": {
+    "founded": "1896",
+    "hq": "Beijing, China",
+    "shippingTypes": [
+      "EMS express",
+      "Registered air mail",
+      "ePacket",
+      "Ordinary small packet",
+      "Domestic parcel"
+    ],
+    "trackingFormatNote": "China Post international items usually follow the UPU S10 format: 13 characters made of 2 letters, 9 digits, and a 2-letter country suffix ending in CN (e.g. RR123456789CN or LX123456789CN). EMS items typically start with E (e.g. EA/EE...CN). The leading letters hint at service type — R for registered, L for small packet, E for express."
+  },
+  "trackingGuide": [
+    "Find your China Post tracking number — it usually ends in CN and looks like RR123456789CN. It's in your order confirmation or shipping email from the seller (AliExpress, eBay, etc.).",
+    "Go to the official China Post site at chinapost.com.cn, or use the English tracking portal at track.chinapost.com.cn.",
+    "Enter your number into the track/query box on the page and submit. The site can be slow or Chinese-only, so a translated browser view helps.",
+    "Read the latest event line — it shows whether the parcel is still in China, has departed for export, or has been handed to the destination country's postal service.",
+    "Once tracking shows the item left China, switch to checking your local carrier (USPS, Royal Mail, Canada Post, etc.) for delivery updates — or just paste the same number into Parceler, which pulls both legs into one timeline automatically."
+  ],
+  "faqs": [
+    {
+      "q": "What does a China Post tracking number look like?",
+      "a": "International items are typically 13 characters in the UPU format: two letters, nine digits, then a country code that ends in CN, for example RR123456789CN. The starting letters indicate the service — R for registered mail, L for small packet/ePacket, and E for EMS express shipments."
+    },
+    {
+      "q": "Why is my China Post tracking not updating?",
+      "a": "Long quiet stretches are normal with China Post, especially for cheap registered or ePacket items. The most common reasons are the parcel sitting at a Chinese export sorting center, being in transit on a flight (no scans mid-air), or having been handed to your local postal carrier without a clean status update. If it's been more than a week or two with no movement, try tracking the same number on your destination carrier's site as well."
+    },
+    {
+      "q": "How long does China Post take to deliver internationally?",
+      "a": "It varies widely by service. EMS express usually arrives in roughly 7–15 days. Registered air mail and ePacket commonly take about 2–4 weeks, and ordinary small packets can stretch to 4–8 weeks or longer during peak seasons. Customs processing and the local-carrier handoff add unpredictable time on top."
+    },
+    {
+      "q": "Why did my China Post tracking stop after it left China?",
+      "a": "Once a parcel leaves China, China Post often stops scanning it and the destination country's postal service takes over. The same tracking number frequently keeps working on the local carrier's system (USPS, Royal Mail, Canada Post, etc.), so check there. Parceler links these two legs automatically so you don't have to figure out which site to use."
+    },
+    {
+      "q": "Is my package stuck in customs?",
+      "a": "A status like 'export customs' or 'import customs clearance' means it's being processed, which is routine and usually clears within a few days. Genuine holds are rarer and typically involve a request for paperwork or duties. Low-value e-commerce items usually pass through with little delay."
+    },
+    {
+      "q": "What's the difference between China Post and China EMS?",
+      "a": "EMS is China Post's faster, premium express service with more reliable end-to-end tracking, while 'China Post' more often refers to the cheaper registered mail and small-packet services that dominate budget e-commerce. EMS numbers usually start with E and ordinary registered numbers with R or L."
+    },
+    {
+      "q": "Can I track a China Post parcel in English?",
+      "a": "Yes. China Post offers an English tracking portal at track.chinapost.com.cn, though it can be slow and sometimes reverts to Chinese. Using a browser with translation, or pasting your number into Parceler, gives you a cleaner English-language view of the same events."
+    },
+    {
+      "q": "My China Post item says delivered but I didn't get it — what do I do?",
+      "a": "A 'delivered' scan on an international item is usually applied by the local carrier, not China Post. Check with neighbors, your mailbox, and any safe-drop location first, then contact your destination postal carrier (for example USPS) since they performed the final delivery. China Post itself can't resolve a last-mile issue in another country."
+    },
+    {
+      "q": "How do I contact China Post about a parcel?",
+      "a": "China Post's domestic customer service hotline is 11183, available within China. For international parcels, China Post generally directs the sender to file inquiries, so if you're the buyer it's usually faster to ask your seller to open a trace or to contact your local postal carrier once the item has reached your country."
+    }
+  ],
+  "reviewed": true
+}

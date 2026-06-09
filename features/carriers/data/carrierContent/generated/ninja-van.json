@@ -1,0 +1,88 @@
+{
+  "slug": "ninja-van",
+  "intro": "Ninja Van is the last-mile carrier behind a huge share of Southeast Asia's online orders, so if you've bought something from Shopee, Lazada, TikTok Shop or a local seller, there's a good chance a Ninja Van rider is bringing it. Tracking numbers usually start with a country prefix and a string of digits, and updates can hop between sorting hubs and your local depot before the rider scans your door. Paste your number here on Parceler to follow it without hunting for the right country site.",
+  "aboutLong": "Ninja Van started in Singapore in 2014 and grew quickly into one of the largest tech-driven logistics networks in Southeast Asia, with operations across Singapore, Malaysia, Indonesia, Thailand, Vietnam, and the Philippines. Rather than competing as a traditional courier, it built its business around eCommerce last-mile delivery, plugging directly into marketplaces and online sellers so the bulk of its volume is parcels heading to home addresses.\n\nA typical Ninja Van parcel is collected from a seller or marketplace warehouse, moved through a regional sorting hub, then handed to a local station that assigns it to a rider for the final drop. Because so much of its work is marketplace-driven, your tracking events often mirror the seller's fulfillment steps first (\"order picked up\", \"in sorting hub\", \"out for delivery\") before the rider scans completion at your door or a pickup point.",
+  "services": [
+    {
+      "name": "eCommerce last-mile delivery",
+      "blurb": "Ninja Van's core business is delivering online-shopping parcels from marketplaces and sellers straight to shoppers' doors across Southeast Asia."
+    },
+    {
+      "name": "Cash on delivery (COD)",
+      "blurb": "Riders collect payment on the doorstep, a heavily used option in markets like Indonesia, Vietnam and the Philippines where COD is still common."
+    },
+    {
+      "name": "Returns and exchanges",
+      "blurb": "Ninja Van handles reverse logistics, picking up items shoppers want to send back to sellers or marketplaces."
+    },
+    {
+      "name": "Cross-border delivery",
+      "blurb": "Ninja Van moves parcels between its Southeast Asian markets and from origins like China, clearing customs and routing them to local last-mile networks."
+    },
+    {
+      "name": "Bulky and B2B fulfillment",
+      "blurb": "Beyond small parcels, Ninja Van offers larger-item delivery and business shipping for sellers needing warehousing and distribution support."
+    }
+  ],
+  "facts": {
+    "founded": "2014",
+    "hq": "Singapore",
+    "shippingTypes": [
+      "eCommerce last-mile",
+      "Cross-border",
+      "Cash on delivery",
+      "Returns"
+    ],
+    "trackingFormatNote": "Ninja Van tracking IDs are commonly formatted with a country prefix followed by a long numeric string, for example IDs beginning with letters like SHIP, NV, or a two-letter country code plus digits. Marketplace orders may instead show the seller's order or waybill number, which still works on Ninja Van's tracker."
+  },
+  "trackingGuide": [
+    "Find your Ninja Van tracking number — it's on your order confirmation, the marketplace's shipping details, or the SMS/email Ninja Van sends when your parcel is picked up.",
+    "Go to ninjavan.co and choose your country, or open your local site directly (for example ninjavan.co/en-sg for Singapore).",
+    "Enter your tracking ID in the track box on the homepage and submit to see the latest scan and status history.",
+    "If your parcel came through a marketplace like Shopee or Lazada, you can also paste the same number here on Parceler to see Ninja Van's events alongside other carriers in one place.",
+    "Check the most recent event for clues — 'out for delivery' means a rider has it today, while 'in sorting hub' means it's still in transit between facilities."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Ninja Van tracking number look like?",
+      "a": "Most Ninja Van IDs are a country prefix or short letter code followed by a long run of digits. If you bought through a marketplace, the number on your order page is usually the same one Ninja Van's tracker accepts, so try that first."
+    },
+    {
+      "q": "How long does Ninja Van delivery take?",
+      "a": "Within-country deliveries typically land in 1-3 working days once the parcel is picked up, though remote areas and peak sale periods (like 9.9, 11.11, 12.12) can add a day or two. Cross-border shipments take longer because of customs and inter-country routing."
+    },
+    {
+      "q": "My Ninja Van tracking isn't updating — what should I do?",
+      "a": "Status often sits still while a parcel waits in a sorting hub or between scans, which is normal for a day or so. If there's been no movement for several days, it can mean a missed scan, an address issue, or a delay at a hub — contact Ninja Van's local support with your tracking ID, and use Parceler to keep an eye on it without refreshing multiple sites."
+    },
+    {
+      "q": "What does 'out for delivery' mean on Ninja Van?",
+      "a": "It means a rider has loaded your parcel for delivery that day. You'll usually get it within working hours, and in many markets the rider may call or message before arriving, especially for COD orders."
+    },
+    {
+      "q": "Does Ninja Van handle customs for international parcels?",
+      "a": "Yes — for cross-border shipments Ninja Van (or its partners) processes customs clearance before the parcel enters the local last-mile network. Clearance delays are the most common reason an international parcel sits at a 'customs' or 'in transit' status for a while."
+    },
+    {
+      "q": "Can I pay cash on delivery with Ninja Van?",
+      "a": "In several Ninja Van markets, yes. COD is widely supported in Indonesia, Vietnam, the Philippines and elsewhere, and the rider collects the amount when handing over your parcel. Whether it's available depends on the seller's chosen options."
+    },
+    {
+      "q": "What happens if I miss my Ninja Van delivery?",
+      "a": "Riders generally reattempt delivery, often the next working day, and some markets let you reschedule or redirect to a pickup point via Ninja Van's site or app. Check your tracking for a 'delivery failed' note explaining the reason."
+    },
+    {
+      "q": "How do I contact Ninja Van about my parcel?",
+      "a": "Ninja Van support is country-specific — use the contact, chat, or help center on your local ninjavan.co site, and have your tracking ID ready. For marketplace orders, raising the issue through the marketplace's order support can sometimes be faster."
+    },
+    {
+      "q": "Why does my tracking number work on Ninja Van but show a marketplace name too?",
+      "a": "Ninja Van is the carrier doing the physical delivery, while the marketplace (Shopee, Lazada, TikTok Shop, etc.) manages the order. The early scans often reflect the seller's fulfillment, then Ninja Van's events take over once it picks up the parcel — Parceler shows both sides in one timeline."
+    },
+    {
+      "q": "Which countries does Ninja Van deliver to?",
+      "a": "Ninja Van operates across Southeast Asia, including Singapore, Malaysia, Indonesia, Thailand, Vietnam and the Philippines, and moves cross-border parcels between these markets and from origins like China."
+    }
+  ],
+  "reviewed": true
+}

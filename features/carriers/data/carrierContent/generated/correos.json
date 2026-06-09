@@ -1,0 +1,89 @@
+{
+  "slug": "correos",
+  "intro": "Correos is Spain's national postal operator, and if you've bought something from a Spanish seller — or shopped on a marketplace that fulfils from Spain — there's a good chance your package travels its last leg with Correos. It handles everything from a simple letter to international eCommerce parcels clearing Spanish customs. Drop your Correos tracking number into Parceler to follow the journey without bouncing between sites.",
+  "aboutLong": "Correos (full name Sociedad Estatal Correos y Telégrafos) is the state-owned postal company of Spain, with roots going back centuries to the Spanish royal mail. Today it runs one of the densest delivery networks in the country, reaching every Spanish municipality including the Balearic and Canary Islands, Ceuta and Melilla, through thousands of post offices and a fleet of carriers. Alongside the letter post that it's historically known for, Correos has grown into a major parcel and eCommerce player, partly through its Correos Express subsidiary for faster domestic shipping.\n\nFor most recipients, a Correos parcel either originates inside Spain or arrives from abroad through the international postal system (often via another country's post office, then handed to Correos for the final mile). Inbound international items pass through a Correos exchange and customs-processing facility, where any duties or VAT are assessed, before being routed to a local delivery office and out to your address or a nearby Correos pickup point.",
+  "services": [
+    {
+      "name": "Domestic parcel delivery (Paquete)",
+      "blurb": "Standard and premium parcel options within Spain, from economical Paq Estándar to faster Paq Premium with day-defined delivery."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Outbound and inbound cross-border parcels through the global postal network, including registered and tracked international services to and from Spain."
+    },
+    {
+      "name": "Correos Express",
+      "blurb": "The group's express courier arm for time-sensitive domestic deliveries, including next-day and same-day options in major Spanish cities."
+    },
+    {
+      "name": "eCommerce and returns",
+      "blurb": "Delivery to home, to Correos offices, or to Citypaq automated lockers, plus integrated returns solutions for online stores."
+    },
+    {
+      "name": "Registered mail and letters",
+      "blurb": "Traditional postal services including certified (certificado) letters and documents with tracking and proof of delivery."
+    },
+    {
+      "name": "Customs and international clearance",
+      "blurb": "Processing of inbound international parcels through Correos customs facilities, including duty and VAT collection before final delivery."
+    }
+  ],
+  "facts": {
+    "hq": "Madrid, Spain",
+    "shippingTypes": [
+      "Domestic parcels",
+      "International postal parcels",
+      "Express (Correos Express)",
+      "Registered mail",
+      "Letters and documents"
+    ],
+    "trackingFormatNote": "Correos tracking numbers commonly follow the universal UPU format: two letters indicating the service, nine digits, and ES for Spain (e.g. RR123456785ES or LX987654321ES). Domestic and eCommerce shipments may instead use a longer numeric reference."
+  },
+  "trackingGuide": [
+    "Find your tracking number — it's usually in your order confirmation or shipping email from the seller, or on the receipt if you posted the item yourself.",
+    "Go to correos.es (you can switch the site to English from the language selector if needed).",
+    "Locate the tracking box labelled 'Localizador / Seguimiento' on the homepage and enter your number.",
+    "Press the search button to see the latest status and the chain of scan events for your shipment.",
+    "If you'd rather not navigate the Spanish site, paste the same number into Parceler to get a unified, plain-language timeline.",
+    "For inbound international items, watch for a customs-processing status — that's often where the longest waits happen."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Correos tracking number look like?",
+      "a": "International items typically use the UPU style: two letters, nine digits, then ES for Spain, such as RR123456785ES. Domestic parcels and eCommerce orders can use a longer all-numeric reference instead. If your number ends in ES, it's almost certainly a Correos or Correos-handled international shipment."
+    },
+    {
+      "q": "Why is my Correos tracking not updating?",
+      "a": "Gaps are normal between scan points — a parcel can sit at a sorting or customs facility for a day or more without a new event. International items often go quiet during the handover between the origin country's post and Correos. If there's been no movement for several business days after it reached Spain, it's worth contacting Correos with your number."
+    },
+    {
+      "q": "How long does Correos delivery take?",
+      "a": "Domestic parcels within mainland Spain usually arrive in 2-5 business days, with premium and express options faster. The Canary Islands, Ceuta and Melilla can take longer. International delivery times vary widely depending on the origin country and customs, anywhere from under a week to several weeks."
+    },
+    {
+      "q": "My package is stuck in customs at Correos — what should I do?",
+      "a": "Inbound international parcels are assessed for duties and VAT at a Correos customs facility. If charges apply, Correos will normally notify you to pay before it can be released and delivered, so check for a payment request by SMS, email, or letter. Once paid, it moves on to your local delivery office."
+    },
+    {
+      "q": "What does 'En proceso de entrega' or 'out for delivery' mean?",
+      "a": "It means the parcel is on a delivery route and should arrive that day. If no one is home, Correos may leave a notice and hold it at a nearby post office, or attempt redelivery — the tracking will update with the next step."
+    },
+    {
+      "q": "Can I pick up my Correos parcel instead of waiting for delivery?",
+      "a": "Yes. Correos often delivers to a post office or a Citypaq automated locker, and missed deliveries are usually held at a local office for collection. The tracking status and any delivery notice will tell you where and how long you have to pick it up."
+    },
+    {
+      "q": "Who is Correos Express and why is it tracking my order?",
+      "a": "Correos Express is Correos's express courier subsidiary, used for faster domestic shipments. Some retailers ship via Correos Express rather than standard Correos, and it has its own tracking — Parceler can read both so you don't have to figure out which one your seller used."
+    },
+    {
+      "q": "How do I contact Correos about a delayed or lost parcel?",
+      "a": "You can reach Correos through the customer support section on correos.es, by phone, or in person at any Correos office. Have your tracking number ready, since that's what they'll use to investigate. For lost or damaged items there's a formal claims (reclamaciones) process on their site."
+    },
+    {
+      "q": "Can I track a Correos parcel without using the Spanish website?",
+      "a": "Yes — paste your Correos tracking number into Parceler and you'll get the same milestones in a clean, readable timeline, with no need to translate the correos.es interface or hunt for the right track box."
+    }
+  ],
+  "reviewed": true
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "dtdc",
+  "intro": "If you've shipped anything across India recently, chances are it moved on a DTDC waybill at some point. DTDC runs one of the country's largest delivery networks, reaching thousands of pin codes through a mix of company branches and franchise channel partners. Drop your consignment number into Parceler and we'll pull the latest scan, so you don't have to dig through DTDC's site whenever a parcel goes quiet.",
+  "aboutLong": "DTDC Express Limited is a Bengaluru-headquartered courier and logistics company founded in 1990 by Subhasish Chakraborty. It grew on the back of a franchise-driven model that let it push into smaller towns and semi-urban pin codes long before most rivals, and that channel-partner network is still a defining feature of how DTDC reaches addresses across India. GeoPost (the parcel arm of France's La Poste / DPDgroup) is a major shareholder with a significant minority stake of roughly 40 percent, while founder Subhasish Chakraborty retains majority control of the company.\n\nIn practice, a DTDC parcel is picked up or dropped at a branch or franchise, bagged to a regional hub, line-hauled to the destination city, and then handed to a last-mile partner for delivery against the consignment (CN) number on the docket. That CN number is the single thread that ties every scan together, which is why it's the only thing you need to follow a shipment from booking to doorstep.",
+  "services": [
+    {
+      "name": "DTDC Domestic Express",
+      "blurb": "Time-definite and economy parcel delivery across India's pin codes through DTDC's branch and franchise network."
+    },
+    {
+      "name": "DTDC International / Cross-border",
+      "blurb": "Outbound and inbound international shipping to and from India, often moving through DTDC's tie-ups and the wider DPDgroup network for overseas legs."
+    },
+    {
+      "name": "DTDC PLUS (Premium Express)",
+      "blurb": "DTDC's priority service tier for faster, time-sensitive consignments where guaranteed transit matters."
+    },
+    {
+      "name": "E-commerce & Reverse Logistics",
+      "blurb": "Pickup, delivery, cash-on-delivery and returns handling for online sellers and marketplaces shipping to Indian buyers."
+    },
+    {
+      "name": "Cargo & Freight",
+      "blurb": "Heavier and bulk consignments handled as surface or air cargo for business and B2B movements."
+    }
+  ],
+  "facts": {
+    "founded": "1990",
+    "hq": "Bengaluru, Karnataka, India",
+    "shippingTypes": [
+      "Domestic express",
+      "International",
+      "Premium express (DTDC PLUS)",
+      "E-commerce / reverse logistics",
+      "Cargo & freight"
+    ],
+    "trackingFormatNote": "DTDC consignment (CN) numbers are usually alphanumeric, commonly around 9 characters such as a letter prefix followed by digits (for example D12345678), though some bookings and e-commerce reference numbers can differ in length and format."
+  },
+  "trackingGuide": [
+    "Find your DTDC consignment number (CN) — it's printed on the docket, the booking SMS, or the seller's shipping confirmation email.",
+    "Go to dtdc.in and look for the 'Track' box on the homepage (also available under the Track / Tracking menu).",
+    "Choose to track by consignment number, paste in your CN, and submit to pull the current status and scan history.",
+    "If you have several shipments, DTDC lets you enter multiple consignment numbers at once, separated by commas.",
+    "Or skip the hunting and enter the same number into Parceler, which fetches DTDC's scans and keeps watching the parcel for you."
+  ],
+  "faqs": [
+    {
+      "q": "What does a DTDC tracking (consignment) number look like?",
+      "a": "Most DTDC CN numbers are alphanumeric and roughly 9 characters long — typically a letter or two followed by digits, like D12345678. E-commerce order references can look different, so always use the consignment number on the docket or in the carrier's SMS for the most reliable result."
+    },
+    {
+      "q": "How long does DTDC delivery usually take?",
+      "a": "Domestic metro-to-metro express parcels often arrive in about 2-4 days, while deliveries to smaller towns or remote pin codes can take longer. Premium tiers like DTDC PLUS are faster, and international shipments depend on customs and the destination country, so transit can run anywhere from several days to a couple of weeks."
+    },
+    {
+      "q": "Why is my DTDC tracking not updating?",
+      "a": "Scans can stall for a few reasons: the parcel is sitting in line-haul between hubs, it's at a franchise that hasn't scanned yet, or it's a fresh booking that hasn't entered the network. A gap of a day or two is common, especially over weekends or holidays. If it's frozen for several days, contact the origin branch or DTDC customer care with your CN number."
+    },
+    {
+      "q": "What does 'In Transit' or 'Out for Delivery' mean on DTDC?",
+      "a": "'In Transit' means your parcel is moving between DTDC facilities and hasn't reached the destination hub yet. 'Out for Delivery' means it's with the last-mile agent for that day and should arrive within hours. 'Undelivered' or a similar exception usually points to a failed attempt, an address issue, or the recipient being unavailable."
+    },
+    {
+      "q": "How do I handle DTDC customs for an international shipment?",
+      "a": "For inbound international parcels, customs clearance happens at the port of entry and any duties or taxes must be paid before the parcel is released for domestic delivery in India. If tracking shows the shipment held at customs, DTDC or its clearing partner will usually reach out for documents or payment — keep your invoice and ID handy to avoid delays."
+    },
+    {
+      "q": "Can I track multiple DTDC parcels at once?",
+      "a": "Yes. On dtdc.in you can enter several consignment numbers separated by commas in the track box. If you regularly juggle multiple shipments, Parceler lets you keep them all in one place and watches each CN for status changes instead of you re-checking manually."
+    },
+    {
+      "q": "How do I contact DTDC about a delayed or lost parcel?",
+      "a": "Start with the branch or franchise that booked the shipment, since they can see internal notes on your CN. DTDC also has central customer support and a complaint/grievance process on dtdc.in. Have your consignment number, booking date, and origin/destination ready, as that's the first thing they'll ask for."
+    },
+    {
+      "q": "My DTDC parcel says delivered but I didn't receive it — what now?",
+      "a": "Check whether a family member, neighbour, or building reception accepted it, since last-mile agents sometimes leave parcels with an available person. If it's genuinely missing, raise it with DTDC quickly using your CN number and ask for the delivery proof (POD), including the name of who signed for it."
+    },
+    {
+      "q": "Can I track a DTDC shipment without the consignment number?",
+      "a": "It's difficult — the CN number is the key that links every scan. If you've lost it, check your booking SMS, the email from the seller, or ask whoever shipped the parcel. Without it, DTDC generally can't look up your specific shipment."
+    },
+    {
+      "q": "Does Parceler work for DTDC tracking?",
+      "a": "Yes. Parceler reads DTDC's consignment scans and shows them in a clean timeline, so you can follow a parcel without bouncing between the carrier's site and a seller's order page — handy when a shipment hands off between DTDC and another network."
+    }
+  ],
+  "reviewed": true
+}

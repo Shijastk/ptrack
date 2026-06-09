@@ -1,0 +1,91 @@
+{
+  "slug": "viettel-post",
+  "intro": "Viettel Post is one of Vietnam's largest delivery networks, born out of the military-run telecom giant Viettel, and it moves everything from cross-province eCommerce orders to international shipments. If you bought something on a Vietnamese marketplace or sent a parcel within Vietnam, there's a good chance it rode on Viettel Post's network. Drop your tracking code below to see where it is right now.",
+  "aboutLong": "Viettel Post (Tong Cong ty Co phan Buu chinh Viettel) grew out of Viettel, the telecommunications and technology group operated by Vietnam's Ministry of National Defence. It leans on that parent company's nationwide infrastructure and reach, which is part of why it has one of the densest last-mile footprints in the country, with collection points and couriers covering all 63 provinces and cities. It's a familiar name to anyone shipping through Vietnamese eCommerce platforms, and it also runs sorting hubs and automated facilities to handle the surge in online-order volume.\n\nA typical parcel starts at a Viettel Post post office or is collected from a seller, gets consolidated at a regional sorting center, then routes by road (or air for long-haul domestic and express lanes) toward the destination province before a local courier handles the final delivery. International parcels add a customs clearance leg at the border or airport. Throughout that journey the same tracking code follows the shipment, and you can watch the scans on Viettel Post's own site or pull them into Parceler if you'd rather keep all your carriers in one place.",
+  "services": [
+    {
+      "name": "Domestic eCommerce delivery",
+      "blurb": "The backbone of its business: picking up marketplace and online-store orders from sellers and delivering them to buyers across all 63 provinces."
+    },
+    {
+      "name": "Express delivery",
+      "blurb": "Faster intercity and intracity service for time-sensitive parcels, often using air lanes between major hubs like Hanoi, Da Nang, and Ho Chi Minh City."
+    },
+    {
+      "name": "Standard / economy shipping",
+      "blurb": "Cost-effective ground delivery for less urgent parcels moving between provinces."
+    },
+    {
+      "name": "International shipping",
+      "blurb": "Outbound and inbound cross-border parcels with customs handling, connecting Vietnam to destinations across Asia and beyond."
+    },
+    {
+      "name": "Cash on delivery (COD)",
+      "blurb": "Collection of payment from the recipient at the doorstep, a feature heavily relied on by Vietnamese online sellers."
+    },
+    {
+      "name": "Logistics & fulfillment",
+      "blurb": "Warehousing, sorting, and fulfillment services for businesses scaling their eCommerce operations."
+    }
+  ],
+  "facts": {
+    "hq": "Hanoi, Vietnam",
+    "countriesServed": "Primarily Vietnam, with international services to numerous countries",
+    "shippingTypes": [
+      "Domestic eCommerce",
+      "Express",
+      "Standard/economy",
+      "International",
+      "COD"
+    ],
+    "trackingFormatNote": "Viettel Post tracking codes are usually long numeric strings (often around 11-15 digits). Some shipments, particularly international or those routed through partner networks, may instead carry alphanumeric codes.",
+    "supportHours": "Customer hotline 1900 8095 (availability varies; check viettelpost.com.vn for current hours)"
+  },
+  "trackingGuide": [
+    "Find your tracking code on your order confirmation, the seller's shipping notification, or the receipt from the Viettel Post counter.",
+    "Go to viettelpost.com.vn (you can switch the site to English if Vietnamese isn't your preference).",
+    "Enter the code in the tracking / 'Tra cuu' box on the homepage, usually near the top of the page.",
+    "Submit to see the scan history: pickup, sorting-center arrivals, departures, out-for-delivery, and the final delivered status.",
+    "If the result page is in Vietnamese, use your browser's translate feature to read the status descriptions.",
+    "Or paste the same code into Parceler to follow it in English alongside any other carriers in your order."
+  ],
+  "faqs": [
+    {
+      "q": "What does a Viettel Post tracking number look like?",
+      "a": "Most are long numeric codes, commonly in the 11-to-15-digit range, printed on your shipping label or sent in the seller's notification. International or partner-routed parcels can sometimes carry alphanumeric codes instead, so go by whatever string the sender gave you."
+    },
+    {
+      "q": "Why isn't my Viettel Post tracking updating?",
+      "a": "Fresh labels often take several hours to a day to show their first scan after pickup, and parcels can sit between scans while moving between sorting hubs. During holidays and big sale events (like 11.11 or Tet) volumes spike and updates slow down. If there's been no movement for several days, contact Viettel Post or the seller. Parceler will surface new scans automatically once the carrier posts them."
+    },
+    {
+      "q": "How long does Viettel Post delivery take?",
+      "a": "Within the same city it can be one to two days; between provinces it's typically two to five days depending on distance and the service level chosen. Express options are faster, while economy shipping to remote areas takes longer. International delivery times vary widely by destination and customs."
+    },
+    {
+      "q": "Can I track a Viettel Post international shipment?",
+      "a": "Yes. Use the same Viettel Post code on viettelpost.com.vn. Once a parcel crosses into the destination country it may be handed to a local postal or courier partner, at which point updates can come from that partner. Parceler can be handy here because it stitches the journey together across carriers."
+    },
+    {
+      "q": "What does my Viettel Post status mean?",
+      "a": "Statuses generally follow the parcel's path: collected/picked up, arrived at sorting center, in transit, out for delivery, and delivered. Many status lines appear in Vietnamese on the official site, so a browser translation or Parceler's English view helps decode them."
+    },
+    {
+      "q": "How do I contact Viettel Post about a delivery?",
+      "a": "The main customer hotline is 1900 8095, and you can also reach out through the channels listed on viettelpost.com.vn or the Viettel Post app. If you bought from a marketplace, contacting the seller is often the quickest route since they hold the shipment account."
+    },
+    {
+      "q": "My Viettel Post parcel is stuck in customs. What should I do?",
+      "a": "Customs clearance for international parcels can add days, and sometimes the recipient needs to provide ID, pay duties, or confirm details before release. Watch the tracking for a customs status, and if it stalls, contact Viettel Post or the courier handling the destination leg to find out what's needed."
+    },
+    {
+      "q": "I have a COD order with Viettel Post. How does that work?",
+      "a": "With cash on delivery, the courier collects the agreed amount from you when the parcel arrives, then remits it back to the seller. Make sure you have the right payment ready, and keep the tracking handy so you know roughly when the courier will show up."
+    },
+    {
+      "q": "Can I track multiple Viettel Post parcels at once?",
+      "a": "Viettel Post's site checks one code at a time. If you're juggling several orders, or several different carriers, Parceler lets you keep them all on one screen and notifies you as each one updates."
+    }
+  ],
+  "reviewed": true
+}
